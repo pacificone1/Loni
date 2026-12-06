@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Loni · powered by Second Look · Mockup v0.37</title>
+<title>Loni · powered by Second Look · Mockup v0.39</title>
 <style>
 :root{
   --ink:#311847; --ink2:#4A3E4F; --muted:#6E5E6B; --line:#ECE2E6; --bg:#FBF7F5; --card:#fff;
@@ -1368,6 +1368,121 @@ body.dark .cmtab{background:#231432}
 .cvx .otiles{grid-template-columns:1fr 1fr}
 body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#231432;color:inherit}body.dark .pth.best{background:#1F2A24}body.dark .agend,body.dark .catban{background:#231432}
 
+
+/* v0.38 contact card */
+.ccbtn.ctbtn2{margin-left:0;order:4}
+@media (max-width:760px){.ccbtn.ctbtn2::before{content:'☎'}}
+.ctsync{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 12px}
+.ctsync span{font-size:12px;border-radius:999px;padding:3px 10px;background:#E7F5EE;color:#1F7A4D;font-weight:600}
+.ctsync span.off{background:#F3EEF4;color:#7A6A7E}
+.ctg{display:grid;grid-template-columns:150px 1fr auto;gap:8px 12px;align-items:center}
+.ctg .k{color:var(--muted);font-size:12px}
+.ctg .v{font-weight:600;word-break:break-word}
+.ctg button{font-size:11px;padding:3px 8px}
+.ctro{margin-top:12px;font-size:12px;color:var(--muted);background:#F7F2F7;border-radius:10px;padding:8px 10px}
+body.dark .ctro{background:#2A1A3A}
+@media (max-width:900px){.ctg{grid-template-columns:110px 1fr auto}}
+
+/* v0.38 history with this borrower */
+.hxa{border:1px solid #E9C9DD;background:linear-gradient(90deg,#FFF6FA,#FBF3FF);border-radius:14px;padding:12px 14px;margin:0 0 14px}
+body.dark .hxa{background:#2A1A3A;border-color:#4A3460}
+.hxa .hxh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.hxa .hxh b{font-size:14px}
+.hxa table{width:100%;margin-top:8px;font-size:13px}
+.hxa .hxn{margin-top:8px;font-size:13px}
+
+/* v0.38 estimated value */
+.evrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0}
+.evrow .k{font-size:12px;color:var(--muted)}.evrow .v{font-size:18px;font-weight:700;margin-top:2px}
+.evl{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.evlk{border:1px dashed #CDBBD0;border-radius:999px;padding:3px 10px;font-size:12px;color:#9B8AA0;cursor:not-allowed}
+@media (max-width:700px){.evrow{grid-template-columns:1fr}}
+
+/* v0.38 broker notes */
+.bnadd{display:flex;gap:8px;align-items:flex-end;margin-top:8px}
+.bnadd textarea{flex:1;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;resize:vertical}
+body.dark .bnadd textarea{background:#231432;color:#F4EAF3;border-color:#4A3460}
+.bn{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.bn .bt{font-weight:600}
+.bn .bm{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px;font-size:12px}
+.bn .where{background:#F3E8F7;color:#7E1463;border-radius:999px;padding:2px 9px;font-weight:600}
+body.dark .bn .where{background:#3A2350;color:#F09ACD}
+.bn .prop{margin-top:8px;border-left:3px solid #E09F7D;padding:6px 10px;background:#FFF8F2;border-radius:6px;font-size:13px}
+body.dark .bn .prop{background:#2A1A3A}
+.bn .warn{margin-top:6px;color:#9A6208;font-size:12px}
+.bn button{font-size:12px;padding:3px 10px}
+
+/* v0.38 agency track */
+.ntabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.ntabs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.ntabs button.on{background:var(--plum);color:#fff;border-color:var(--plum)}
+body.dark .ntabs button{background:#231432;color:#F4EAF3;border-color:#4A3460}
+body.dark .ntabs button.on{background:#C42A8E}
+.trkb{font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.trkb.ag{background:#E5F0FB;color:#1D5C99}.trkb.nq{background:#F7E6F1;color:#7E1463}
+table.ngt tr.best td{background:#F2FAF5}
+body.dark table.ngt tr.best td{background:#1E2A22}
+table.ngt tr.nf td{color:var(--muted)}
+table.ngt tr.grp td{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}
+.conf{font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.conf.hi{background:#E7F5EE;color:#1F7A4D}.conf.md{background:#FFF3DF;color:#9A6208}.conf.lo{background:#FDE8E8;color:#B3261E}
+
+/* v0.38 uncertainty */
+.unsure{border-color:#F2C7A3;background:#FFFAF5}
+body.dark .unsure{background:#2A1A3A;border-color:#6A4A3A}
+.unov{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;margin-top:10px}
+.unov select,.unov input{display:block;margin-top:4px;border:1px solid var(--line);border-radius:8px;padding:6px 8px;font:inherit;min-width:90px;width:100%}
+.srcs .conf{margin-left:auto}
+
+/* v0.38 pilot scorecard */
+.pscg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:6px}
+.pscg>div{border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.pscg .k{font-size:12px;color:var(--muted)}.pscg .v{font-size:22px;font-weight:800;margin:2px 0}.pscg .d{font-size:12px}
+.phl{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:14px 0}
+.phlg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0}
+.phlg b{display:block;font-size:20px}.phlg span{font-size:12px;color:var(--muted)}
+@media (max-width:800px){.pscg,.phlg{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.pscg,.phlg{grid-template-columns:1fr}}
+
+/* v0.38 Not yet pipeline */
+.nyg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.ny{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff}
+body.dark .ny{background:#231432;border-color:#4A3460}
+.ny.nyok{border-color:#7BC39A;box-shadow:0 0 0 2px rgba(31,122,77,.12)}
+.ny .top2{display:flex;align-items:center;gap:8px}.ny .nm{font-weight:700;font-size:15px}
+.ny .need{margin-top:6px;font-size:13px}.ny .pb{height:6px;border-radius:6px;background:#F0E6EF;margin:8px 0 4px;overflow:hidden}
+.ny .pb i{display:block;height:100%;background:linear-gradient(90deg,#E09F7D,#C42A8E)}
+.ny .when{font-size:12px;color:var(--muted)}
+.ny .row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.ny .row button{font-size:12px;padding:4px 10px}
+
+
+.hsteps{grid-column:1/-1}.hsteps ol{margin:4px 0 6px;padding-left:20px}.hsteps li{margin:3px 0}
+
+.draft .dfile{font-size:12px;font-weight:400;margin-top:3px;color:var(--ink2)}
+
+.dsec{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#7E1463}
+.dsec span{width:20px;height:20px;border-radius:50%;background:#7E1463;color:#fff;display:grid;place-items:center;font-size:11px;letter-spacing:0}
+body.dark .dsec{color:#F09ACD}
+details.explore{padding:0}details.explore>summary{cursor:pointer;padding:14px 18px;list-style:none}details.explore>summary::-webkit-details-marker{display:none}
+details.explore>summary::before{content:'▸ ';color:#7E1463}details.explore[open]>summary::before{content:'▾ '}
+details.explore>.card{margin:0 14px 14px}
+.tg{display:inline-block;font-size:11px;border-radius:6px;padding:1px 7px;margin:1px 3px 2px 0;font-weight:600}
+.tg.ok{background:#E7F5EE;color:#1F7A4D}.tg.w{background:#FFF3DF;color:#9A6208}
+body.dark .tg.ok{background:#1E2A22;color:#8FD3AE}body.dark .tg.w{background:#3A2C14;color:#F2C57A}
+.tcons{font-size:12px;font-weight:700;color:#1F7A4D}.tcons.w{color:#9A6208}
+.rcpt{border:1px solid #CFE6D8;background:#F4FBF7;border-radius:10px;padding:8px 10px;margin-top:8px;font-size:13px}
+.rcpt>div{margin:2px 0}.rcpt b{display:inline-block;min-width:118px;color:#1F7A4D}
+body.dark .rcpt{background:#1E2A22;border-color:#2F4A3A}
+.stale{border:1px solid #F2C7A3;background:#FFF8F2;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:13px}
+body.dark .stale{background:#2A1A3A}
+
+.bn .stg{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.bn .stg span{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted)}
+.bn .stg span.on{border-color:#7BC39A;color:#1F7A4D;background:#F2FAF5}
+body.dark .bn .stg span.on{background:#1E2A22}
+
+.rv.lim{font-size:12px;color:#9A6208;white-space:nowrap}
+
 @media print{
   body.fbprint .app,body.fbprint #fbPanel,body.fbprint .ovl,body.fbprint #toast,body.fbprint .mtabs{display:none!important}
   body.fbprint #fbPrint{display:block!important;font-family:Inter,system-ui,sans-serif;color:#311847}
@@ -1437,12 +1552,23 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
     <div class="ft"><span>Figures are the broker's estimates for underwriting review. The lender makes the credit decision.</span><span>Page 2 of 2</span></div>
   </div>
 </div>
+<div id="ctM" class="ovl" hidden><div class="imc" style="max-width:620px"><div class="hh"><strong id="ctTitle">Contact details</strong><span class="sp"></span><button class="ghost" data-act="ctClose">✕</button></div><div id="ctBody"></div></div></div>
+<div id="agM" class="ovl" hidden><div class="imc" style="max-width:760px"><div class="hh"><strong id="agTitle">Agency lender</strong><span class="sp"></span><button class="ghost" data-act="agClose">✕</button></div><div id="agBody"></div></div></div>
 <div id="helpView" hidden><div class="hcard">
   <div class="hh"><strong>Help</strong><span class="sp"></span><button class="ghost" data-act="helpClose">✕ Close</button></div>
   <div class="hgrid">
    <div><h4>Getting around</h4><ul><li><b>Home</b>: your day, your numbers, where to start</li><li><b>Files</b>: open files and the history of closed files</li><li><b>Loni</b> (left): ask anything or tell her what to do</li><li><b>Steps bar</b> (top): click any finished step to see what happened</li><li>Quick search: press <kbd>⌘</kbd> <kbd>K</kbd></li></ul></div>
    <div><h4>How Loni works</h4><ul><li>Loni prepares; <b>you decide and you send</b>. Nothing goes out on its own.</li><li>Every result shows its source: published rule, written clarification, past outcome or Loni's inference.</li><li>Eligibility comes from lender rules, never from past outcomes alone.</li></ul></div>
-   <div><h4>Your data</h4><ul><li>Borrower documents always come through your POS.</li><li>Your Playbook belongs to your brokerage and is never shared with others.</li><li>Lender-portal passwords are never stored.</li></ul></div>
+   <div><h4>Your data</h4><ul><li>Borrower documents always come through your POS.</li><li>Borrower contact details come from your POS and CRM and are read-only in Loni.</li><li>Your notes on a file stay internal unless you include one in a cover letter.</li><li>Your Playbook belongs to your brokerage and is never shared with others.</li><li>Lender-portal passwords are never stored.</li></ul></div>
+   <div class="hsteps"><h4>The 7 steps, for non-QM and agency loans</h4><ol>
+     <li><b>Import</b>: the application and documents come from your POS. Loni checks purpose and occupancy, then the paths back to agency, cheapest first.</li>
+     <li><b>Integrity check</b> (optional): signs of editing, statement math, business lookups.</li>
+     <li><b>Pre-select</b>: one list across non-QM and agency lenders, ranked by borrower cost. The room-left meter shows how far the file sits inside each lender's limits; each lender's own income math is one click away.</li>
+     <li><b>Pre-underwrite</b>: income, DTI and reserves per lender. On the agency track: AUS readiness (DU or LPA).</li>
+     <li><b>Solve for yes</b> (optional): fixes and exceptions. On the agency track: the cure plan, each cure with its cost.</li>
+     <li><b>Package &amp; submit</b>: the borrower options sheet with the Regulation Z disclosure, the lender-choice record, and the package in the lender's page order.</li>
+     <li><b>Manage to closing</b>: rate locks and expiry dates, conditions, deadlines; one-click outcomes feed your Playbook.</li></ol>
+     <div class="small muted">Alongside every file: contact details, history with the borrower, your notes, the Not yet pipeline and the past-borrower watch.</div></div>
    <div><h4>Contact us</h4><ul><li>Email the Loni team: <a href="mailto:contact@hiloni.xyz">contact@hiloni.xyz</a> <a href="#" data-act="copyContact" class="small">copy</a></li><li>We answer within one business day</li><li><a href="#" data-act="helpTour">Replay the 2-minute tour</a></li></ul></div>
   </div></div></div>
 <nav class="mtabs" id="mtabs" aria-label="Main">
@@ -1514,7 +1640,7 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
     <div class="brandblk" title="Loni, by Second Look"><img alt="Loni" src="data:image/png;base64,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"><div class="pw">powered by <b>Second Look</b></div><span class="badge" id="needBadge" title="3 items need you today">3</span></div>
     <button class="file-chip" id="fileChip" title="Switch file"><span id="chipTxt"><strong>Marquez</strong> · Purchase · $680,000 · San Diego, CA</span> <span class="car">▼</span></button>
     <div class="viewtitle" id="viewTitle"></div>
-    <div class="ticker" id="ticker" aria-label="Indicative mortgage rates, illustrative"><div class="tk-lbl">Rates · illustrative</div><div class="tk-win"><div class="tk-run" id="tkRun"></div></div></div>
+    <div class="ticker" id="ticker" data-noshift aria-label="Indicative mortgage rates, illustrative"><div class="tk-lbl">Rates · illustrative</div><div class="tk-win"><div class="tk-run" id="tkRun"></div></div></div>
     
     <div class="top-actions">
       <button class="ghost" id="idsBtn" title="Show or hide our internal review annotations (idea, assumption and decision IDs). For the Second Look team, not for design partners">Review annotations: off</button>
@@ -1523,7 +1649,7 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
       <button class="ghost" id="helpBtn" title="Help">? Help</button>
       <button class="ghost owneronly" id="adminBtn" aria-haspopup="true">⚙ Admin</button>
       <span class="org" id="orgName">Pacific Brokerage</span><div class="avatar" id="avatar" title="Your account">JB</div>
-      <div id="userMenu" hidden><div class="who" id="umWho"></div><div class="umorg">Pacific Brokerage · NMLS #000000</div><div class="umcred"><b>730</b> credits left</div><button data-act="profile" id="umProfile">My profile</button><button data-act="billing" id="umBilling" class="owneronly">Billing &amp; credits</button><div class="umrole"><div class="small muted">View as (mockup)</div><div class="roles"><button data-role="owner">Owner</button><button data-role="lo">Loan officer</button></div></div><button id="signOut">Sign out</button></div>
+      <div id="userMenu" hidden><div class="who" id="umWho"></div><div class="umorg">Pacific Brokerage · NMLS #000000</div><div class="umcred"><b>730</b> credits left</div><button data-act="profile" id="umProfile">My profile</button><button data-act="billing" id="umBilling" class="owneronly">Billing &amp; credits</button><div class="umrole"><div class="small muted">View as (mockup)</div><div class="roles"><button data-role="owner">Administrator</button><button data-role="lo">Loan officer</button></div></div><button id="signOut">Sign out</button></div>
     </div>
     <div class="fmenu" id="fileMenu" role="menu">
       <input id="fileSearch" placeholder="Search files (name, lender, status…)">
@@ -1596,15 +1722,16 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
     <!-- CANVAS -->
     <div class="rsz" id="rsz" title="Drag to resize · double-click to reset"></div>
     <main class="canvas" id="canvas">
-     <div class="stepbar" id="stepbar"><span class="sbl" id="sbFile">Marquez</span><button class="ccbtn" data-act="ccOpen" title="Check the borrower credit score with Equifax">◎ Credit score</button><nav class="ribbon" aria-label="Loan file progress">
-      <button class="step done" data-s="01" title="01 Import"><span class="dot">✓</span><span class="lbl">Import</span></button><span class="sep"></span>
+     <div class="stepbar" id="stepbar"><span class="sbl" id="sbFile">Marquez</span><button class="ccbtn" data-act="ccOpen" title="Check the borrower credit score with Equifax">◎ Credit score</button><button class="ccbtn ctbtn2" id="ctBtn" data-act="ctOpen" title="Borrower contact details · synced from the POS and the CRM">☎ Contact</button><nav class="ribbon" aria-label="Loan file progress">
+      <button class="step done" data-s="01" title="01 Import · application and documents from the POS; purpose and occupancy check; paths back to agency"><span class="dot">✓</span><span class="lbl">Import</span></button><span class="sep"></span>
       <button class="step skipped" data-s="02" title="02 File integrity check (off for this file)"><span class="dot">02</span><span class="lbl">Integrity (off)</span></button><span class="sep"></span>
-      <button class="step done" data-s="03" title="03 Pre-select lenders"><span class="dot">✓</span><span class="lbl">Pre-select</span></button><span class="sep"></span>
+      <button class="step done" data-s="03" title="03 Pre-select lenders · one list across non-QM and agency, ranked by borrower cost, with room left"><span class="dot">✓</span><span class="lbl">Pre-select</span></button><span class="sep"></span>
       <button class="step current" data-s="04"><span class="dot">04</span><span class="lbl">Pre-underwrite</span></button><span class="sep"></span>
-      <button class="step" data-s="05" title="05 Solve for yes"><span class="dot">05</span><span class="lbl">Solve for yes</span></button><span class="sep"></span>
-      <button class="step" data-s="06" title="06 Package & submit"><span class="dot">06</span><span class="lbl">Package &amp; submit</span></button><span class="sep"></span>
-      <button class="step" data-s="07" title="07 Close"><span class="dot">07</span><span class="lbl">Manage to closing</span></button>
+      <button class="step" data-s="05" title="05 Solve for yes · fixes and exceptions; agency track: the cure plan"><span class="dot">05</span><span class="lbl">Solve for yes</span></button><span class="sep"></span>
+      <button class="step" data-s="06" title="06 Package &amp; submit · options sheet (Regulation Z), lender-choice record, package in the lender's page order"><span class="dot">06</span><span class="lbl">Package &amp; submit</span></button><span class="sep"></span>
+      <button class="step" data-s="07" title="07 Manage to closing · rate locks, conditions, deadlines, one-click outcomes"><span class="dot">07</span><span class="lbl">Manage to closing</span></button>
     </nav></div>
+     <div id="hxAlert" class="hxa" hidden></div>
      <div class="view" id="v-file">
       <div class="print-only" style="margin-bottom:10px">
         <div style="font-weight:700;letter-spacing:.14em;font-size:12px;color:#A01A7D">LONI · powered by Second Look</div>
@@ -1620,12 +1747,38 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
       <div class="scen" style="margin-bottom:10px"><strong>Scenario only · working file unchanged.</strong>&nbsp;The figures on this screen reflect a scenario on the Oct 14 wire. <span style="flex:1"></span><button class="btn sec" data-act="scenario">Discard scenario</button></div>
       <div class="banner"><strong>Second Look estimate. Not a lender decision.</strong> Figures follow each lender's published guidelines and your Playbook; final income, eligibility and pricing rest with the lender. Rates are indicative.</div>
 
-<section class="reco" id="reco">
+<div class="dsec"><span>1</span>What to do now</div>
+      <section class="reco" id="reco">
         <div class="ids"><span>SL-I-044</span><span>SL-I-048</span></div>
         <div class="ey">Recommended route · your call</div>
         <h3>Proceed with Crestview</h3>
         <div class="small">Meets every checked rule with no exception, which fits Elena's priority: a firm close by Jan 15. Harborline has a lower indicative rate (7.125% vs 7.375%); total cost not yet compared, and it depends on a FICO exception. <span class="src inf">Loni's inference</span></div>
         <div class="row"><button class="btn" data-act="toPackage">Take Crestview to Package &amp; submit</button><button class="btn sec" data-act="solve">Try Harborline in Solve for yes</button><button class="btn sec" data-act="evidence">Show evidence</button><button class="btn sec" data-act="optOpen">Borrower options sheet</button></div>
+      </section>
+      <div class="dsec"><span>2</span>What could block closing</div>
+      <section class="card blk" id="blockers"><div class="ids"><span>SL-I-156</span></div>
+        <div class="item"><span class="ic h">◆</span><div><div class="t">No appraisal cushion</div><div class="m">Elena borrows at Crestview's maximum LTV for her score (80% at 698). An appraisal even slightly under the price pushes the file over the limit: ask about the expected value before ordering.</div></div></div>
+        <div class="item"><span class="ic h">◆</span><div><div class="t">Rate not locked</div><div class="m">Lock once you approve the Crestview route; the price shown is today's indicative rate.</div></div></div>
+        <div class="small muted" style="margin-top:6px">Nothing else blocks Crestview: income, DTI 42.2%, reserves 13.4 months and credit meet every checked rule.</div>
+      </section>
+      <div class="dsec"><span>3</span>What supports the recommendation</div>
+      <details class="card explore" id="explore"><summary><b>Explore another option · Summit Ridge</b> <span class="small muted">· not needed for Crestview · open if a lower rate matters more to Elena than the close date</span></summary>
+      <section class="card unsure" id="unsure">
+        <div class="hrow"><h2>Loni isn't sure · Summit Ridge expense factor</h2><span class="sp"></span><span class="tg w">Rule treatment: needs AE confirmation</span></div>
+        <div class="small"><strong>Summit Ridge · expense factor for a graphic designer.</strong> Summit's Flex Guide gives 50% for "product" businesses and says nothing about service businesses like Elena's studio. I used 50% (generic). If Summit uses 30%, Elena's qualifying income rises from $14,796 to $20,714 and Summit no longer depends on the Oct 14 wire.</div>
+        <div id="unsureOut"></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px" id="unsureBtns"><button class="btn" data-act="unAsk">Draft a question to Dan Ortiz (Summit Ridge AE)</button><button class="ghost" data-act="unOv">Override with a reason</button></div>
+        <div class="unov" id="unOvBox" hidden><label class="small muted">Factor to use<select id="unVal"><option>30%</option><option selected>40%</option><option>50%</option></select></label><label class="small muted" style="flex:1">Your reason<input id="unWhy" placeholder="e.g. Dan confirmed 40% for creative services on the phone today"></label><button class="btn" data-act="unSave">Save override</button></div>
+      </section>
+      </details>
+      <section class="card" id="srcConf">
+        <div class="ids"><span>SL-I-156</span><span>SL-I-154</span></div>
+        <div class="hrow"><h2>Sources and what to check</h2><span class="sp"></span><span class="small muted">Evidence · rule treatment · pricing, for every lender on this file</span></div>
+        <div class="tscroll"><table class="hist"><tr><th>Lender</th><th>Rules · source, as of</th><th>Price · as of</th><th>What to check</th></tr>
+        <tr><td><strong>Crestview</strong></td><td>Guide v2026.10 · confirmed by you, Oct 2</td><td>Rate sheet today 8:30 AM</td><td><span class="tg ok">Evidence: statements complete</span><span class="tg ok">Rule: confirmed by you</span><span class="tg ok">Pricing: today, indicative</span><div class="tcons ">Ready to present</div></td></tr>
+        <tr><td><strong>Harborline</strong></td><td>Guide v2026.11 + bulletin 26-11 · Nov 14</td><td>Rate sheet today 8:30 AM</td><td><span class="tg ok">Evidence: complete</span><span class="tg w">Rule: FICO exception needed (your Playbook, not published)</span><span class="tg ok">Pricing: today, indicative</span><div class="tcons w">Exception required</div></td></tr>
+        <tr id="srcSummit"><td><strong>Summit Ridge</strong></td><td>Flex Guide v2026.11 · 1 rule to review</td><td>Rate sheet today 8:15 AM</td><td><span class="tg w">Evidence: letter for the Oct 14 wire missing</span><span class="tg w">Rule: expense factor needs AE confirmation</span><span class="tg ok">Pricing: today, indicative</span><div class="tcons w">Income may change</div></td></tr>
+        <tr><td><strong>Pacific Arch</strong></td><td>Guide v2026.10 · Second Look catalog</td><td><span class="fresh old">Stale · yesterday 8:30 AM</span></td><td><span class="tg ok">Evidence: complete</span><span class="tg ok">Rule: guide p.9</span><span class="tg w">Pricing: a day old</span><div class="tcons w">Refresh pricing before presenting</div></td></tr></table></div>
       </section>
       <section class="card" id="changed">
         <div class="ids"><span>SL-I-041</span><span>SL-I-010</span></div>
@@ -1670,6 +1823,15 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
           </div>
         </div>
         <details class="no-print" style="margin-top:10px"><summary>Agency diagnosis: not eligible (self-employed, no tax returns for 2025 yet)</summary><div class="small muted" style="margin-top:6px">Path back to agency: file 2025 tax returns showing $210,000+ net income, then rerun. Not worth pursuing before the January closing.</div></details>
+      </section>
+
+      <section class="card" id="bnCard">
+        <div class="ids"><span>SL-I-169</span></div>
+        <div class="hrow"><h2>Broker notes · what the MISMO file can't carry</h2><span class="sp"></span><span class="small muted">Internal by default · not written back to the POS</span></div>
+        <div class="small muted" style="margin:-2px 0 8px">Add context about Elena, her business or the deal. Loni files each note where it belongs (borrower story, income, conditions, cover letter) and tells you where. Notes that change income are proposals: you confirm, and numbers never change on their own.</div>
+        <div id="bnList"></div>
+        <div class="bnadd"><textarea id="bnIn" rows="2" placeholder="e.g. Elena signed a 2-year retainer with Studio Nine starting next month"></textarea><button class="btn" data-act="bnAdd">Add note</button></div>
+        <div class="small muted" style="margin-top:6px">Try: <a href="#" data-bnx="Elena signed a 2-year retainer with Studio Nine starting next month, at $9,000 a month.">2-year retainer</a> · <a href="#" data-bnx="The $46,200 wire from Studio Nine was a client prepayment for six months of brand work, under a signed contract.">the Oct 14 wire</a> · or tell Loni in the chat: "note: …"</div>
       </section>
 
       <!-- DECIDING DEPOSITS -->
@@ -1986,7 +2148,8 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
           <div class="pth"><div class="pt">Backup path · FHA manual underwrite</div><div class="pd">DTI above 43% needs 2 compensating factors; the file shows <strong>1 of 3</strong>: reserves ✕ · residual income ✓ · minimal payment shock ✕. Not eligible as filed.</div><div class="pc">—</div></div>
           <div class="pth"><div class="pt">Partial · pay down a card instead</div><div class="pd">Paying $6,200 on the Visa removes $186/mo → DTI 50.6%. Still over the limit on its own; not enough.</div><div class="pc">$6,200 · not enough</div></div>
         </div>
-        <div class="agend"><strong>Agency path exists today:</strong> $9,900 at close plus the gift letter. Show it to Minh next to the non-QM options in pre-select before choosing; it is likely the cheaper loan.</div>
+        <div class="agend"><strong>Route: compare first.</strong> The cure costs money ($9,900 at close), so Loni compares both tracks in pre-select instead of going straight to agency. <button class="btn" data-act="ngTrack" style="margin-left:6px">Compare both tracks →</button></div>
+<div class="agend" style="margin-top:6px"><strong>Agency path exists today:</strong> $9,900 at close plus the gift letter. Show it to Minh next to the non-QM options in pre-select before choosing; it is likely the cheaper loan.</div>
       </div>
       <div class="card">
         <h2>What came in</h2>
@@ -2132,7 +2295,16 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
       <div class="canvas-head">
         <div><h1>05 · Solve for yes</h1><div class="sub">Haddad · cash-out refinance · $610,000 · 12-month bank statements · pre-underwritten against 4 programs, Nov 24</div></div>
       </div>
-      <div class="banner"><strong>No lender fits as is. These paths are estimates, not lender decisions.</strong> Rates are indicative; cash figures assume $10,000 in closing costs.</div>
+      <div class="card evc" id="evCard"><div class="hrow"><h2>Property · estimated value</h2><span class="sp"></span><span class="tag" style="background:var(--slate-soft);color:var(--slate)">Public estimates · not an appraisal</span></div>
+<div class="small">2214 Larkspur Way, Santee, CA 92071 <span class="muted">(fictional address)</span> · single-family · primary residence</div>
+<div class="evrow"><div><div class="k">Value used in the file</div><div class="v">$762,500</div><div class="small muted">Automated estimate from the POS · no appraisal yet</div></div>
+<div><div class="k">Public estimates · 3 sites</div><div class="v">$740,000 – $790,000</div><div class="small muted">Illustrative range for the mockup</div></div>
+<div><div class="k">Needed for 75% LTV at $610,000</div><div class="v" style="color:#9A6208">$813,400</div><div class="small muted">Above every public estimate</div></div></div>
+<div class="evl"><span class="evlk" title="Opens Zillow in the product">Zillow ↗</span><span class="evlk" title="Opens Redfin in the product">Redfin ↗</span><span class="evlk" title="Opens Realtor.com in the product">Realtor.com ↗</span><span class="small muted">Links open Zillow, Redfin and Realtor.com in the product (greyed here: the address is fictional)</span></div>
+<div class="small" style="margin-top:8px"><span class="src inf">Loni's inference</span> The "appraisal at $813,400 or more" path sits above all three public estimates: treat it as a long shot before paying for an appraisal.</div>
+<div class="small muted" style="margin-top:6px">Rules: public estimates are never used for eligibility, LTV or the fit score, and never go to the lender or the appraiser (appraisal independence). Loni links to the sites; it never copies their numbers into the file.</div>
+<div class="ids"><span>SL-I-168</span></div></div>
+<div class="banner"><strong>No lender fits as is. These paths are estimates, not lender decisions.</strong> Rates are indicative; cash figures assume $10,000 in closing costs.</div>
       <div class="g2">
         <div class="card">
           <h2>Why no lender fits</h2>
@@ -2353,7 +2525,17 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
         </div>
         <div class="ids"><span>SL-I-069</span><span>D-021</span></div>
       </div>
-      <div class="dl" style="margin-bottom:14px">
+      <div class="card" id="lockCard"><div class="ids"><span>SL-I-069</span><span>SL-I-072</span></div><div class="hrow"><h2>Rate lock · and what expires before closing</h2><span class="sp"></span><span class="st exc">◆ Expires in 6 days</span></div>
+<div class="g2"><div><table class="hist"><tr><th>Lock</th><th></th></tr><tr><td>Locked</td><td>Nov 1 · 30 days · 6.875%</td></tr><tr><td>Expires</td><td><strong>Dec 1</strong> · 1 day after the target closing</td></tr><tr><td>Extensions used</td><td>None</td></tr>
+<tr><td>Extension prices · Crestview</td><td>7 days: 0.125% ($1,500) · 15 days: 0.250% ($3,000)</td></tr></table>
+<div class="small muted" style="margin-top:6px">If the HOA certificate slips past Nov 27, closing moves and the lock with it: ask early. Who pays an extension depends on who caused the delay; agree it with Grace first.</div></div>
+<div><table class="hist"><tr><th>Expires before closing?</th><th>Valid until</th><th></th></tr>
+<tr><td>Credit report · Oct 14</td><td>Feb 11 (120 days)</td><td><span class="st ok">✓</span></td></tr>
+<tr><td>Appraisal · Nov 16</td><td>Mar 16 (120 days)</td><td><span class="st ok">✓</span></td></tr>
+<tr><td>Brokerage statement · October</td><td>Dec 30 (60 days)</td><td><span class="st exc">◆ Newer one asked</span></td></tr>
+<tr><td>Purchase contract closing date</td><td>Nov 30</td><td><span class="st exc">◆ 5 days</span></td></tr>
+<tr><td>Verification of employment · n/a (assets)</td><td>—</td><td><span class="muted">—</span></td></tr></table></div></div></div>
+<div class="dl" style="margin-bottom:14px">
         <div class="x warn"><div class="k">Rate lock expires</div><div class="v" style="color:#9A6208">Dec 1 · 6 days</div><div class="n">6.875%, 30-day lock from Nov 1</div></div>
         <div class="x"><div class="k">Target closing</div><div class="v">Nov 30 · 5 days</div><div class="n">Escrow: Pacific Coast Escrow</div></div>
         <div class="x warn"><div class="k">Closing-date risk</div><div class="v" style="color:#9A6208">◆ Medium</div><div class="n">The HOA certificate usually takes 5–10 business days; requested Nov 21.</div></div>
@@ -2361,7 +2543,7 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
       <div class="card">
         <h2>Conditions · who owes what</h2>
         <table class="cond">
-          <tr><th>Condition from Crestview</th><th>Owner</th><th>Status</th><th>Evidence</th><th></th></tr>
+          <tr><th>Condition from Crestview</th><th>Responsible</th><th>Status</th><th>Evidence</th><th></th></tr>
           <tr><td>Updated brokerage statement, November</td><td><span class="own b">Grace · borrower</span></td><td data-live="c1"><span class="st exc">◆ Open · 4 days</span></td><td class="small">Requested through the POS Nov 21 · no upload yet</td><td><button class="ghost" data-act="okRem">Draft reminder</button></td></tr>
           <tr><td>HOA certificate</td><td><span class="own t">HOA, via title</span></td><td><span class="st exc">◆ Open · 4 days</span></td><td class="small">Requested Nov 21 by Coastline Title</td><td><button class="ghost" data-act="okHoa">Draft follow-up</button></td></tr>
           <tr><td>2 months of asset statements</td><td><span class="own l">Crestview</span></td><td data-live="c3"><span class="st need">○ Already provided</span></td><td class="small">In the package: E4 p.12–19, sent Nov 12</td><td><button class="ghost" data-act="okDup">Draft reply</button></td></tr>
@@ -2502,7 +2684,7 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
           <div class="pack cur"><div class="t">Growth <span class="rbadge2" style="font-size:10px;margin-left:4px">Your usual pack</span></div><div class="p">$1,000</div><div class="d">1,100 credits (10% bonus) · about 22 files</div><button class="btn" data-act="buyCredits">Buy</button></div>
           <div class="pack"><div class="t">Pro</div><div class="p">$2,500</div><div class="d">2,750 credits (10% bonus) · about 55 files</div><button class="ghost" data-act="buyCredits">Buy</button></div>
         </div>
-        <div class="small muted" style="margin-top:8px">Credits don't expire. In the product, only the account owner sees billing and buys credits.</div>
+        <div class="small muted" style="margin-top:8px">Credits don't expire. In the product, only the administrator sees billing and buys credits.</div>
       </div>
       <div class="card">
         <h2>Purchases</h2>
@@ -2517,10 +2699,21 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
      <div class="view" id="v-mqpack" hidden>
       <div class="canvas-head"><div><h1>06 · Package &amp; submit</h1><div class="sub">Marquez · Crestview Lending · Bank Statement Select · built from the POS snapshot v3 · today</div></div><div class="sp"></div><button class="btn" id="mqApprove" data-act="mqApprove" disabled>Approve the package →</button></div>
       <div class="banner"><strong>Prepared by Loni for your review. You approve and you send.</strong> Figures are Second Look estimates; Crestview underwrites the file and decides.</div>
-      <div class="card optcard"><div class="hrow"><h2>Borrower options sheet · before you send</h2><span class="sp"></span><span class="st need" id="optSt">Not shared yet</span></div>
+      <div id="pkgStale" class="stale" hidden></div><div class="card optcard"><div class="hrow"><h2>Borrower options sheet · before you send</h2><span class="sp"></span><span class="st need" id="optSt">Not shared yet</span></div>
         <div class="small" style="margin:4px 0 10px">Show Elena her options side by side, with the Regulation Z anti-steering disclosure: lowest rate (Harborline), lowest points and fees (Crestview), lowest rate without risky features (Summit Ridge). Save a copy to the file before submitting to Crestview.</div>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-act="optOpen">Open the options sheet</button><button class="ghost" data-act="optShared">Mark as reviewed with Elena</button></div></div>
-      <div class="card"><h2>Before it goes out · your review</h2><div class="prog"><strong id="mqCount">0 of 3</strong> reviewed</div>
+      <div class="card" id="lcrCard"><div class="ids"><span>SL-I-155</span></div><div class="hrow"><h2>Lender-choice record · for the file</h2><span class="sp"></span><span class="st need" id="lcrSt">Draft · not confirmed</span></div>
+<div class="small muted" style="margin:-2px 0 8px">Which lenders you considered, which one you chose and why, with times. Kept with the options sheet: it shows the choice followed Elena's interest, not your compensation (anti-steering).</div>
+<div class="tscroll"><table class="hist"><tr><th>Lender · program</th><th>Rate · points</th><th>Result for Elena</th><th>Your compensation <span class="muted small">(for the record)</span></th></tr>
+<tr><td><strong>Crestview</strong> · Bank Statement Select <span class="st ok">Chosen</span></td><td>7.375% · 0 pt</td><td>Fits every rule, no exception; lowest points and fees</td><td>2.00%</td></tr>
+<tr><td>Harborline · Pro Earner 12</td><td>7.125% · 1 pt</td><td>Lowest rate, but needs a FICO exception (2 points short): close-date risk</td><td>1.75%</td></tr>
+<tr><td>Summit Ridge · Flex BS</td><td>7.250% · 0.5 pt</td><td>Needs a letter for the Oct 14 wire; expense factor unconfirmed</td><td>2.25%</td></tr>
+<tr><td>Pacific Arch · Bank Statement</td><td>—</td><td>DTI over its 43% limit</td><td>1.50%</td></tr></table></div>
+<label class="small muted" style="display:block;margin-top:10px">Why Crestview · drafted by Loni, edit as needed</label>
+<textarea id="lcrWhy" rows="2" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit">Elena's priority is a firm closing date. Crestview fits every rule with no exception and has the lowest points and fees. Harborline's lower rate depends on a FICO exception that could delay closing.</textarea>
+<div class="small" style="margin-top:8px" id="lcrTimes">Pre-underwritten Nov 25, 9:01 AM · options sheet: <span id="lcrOpt">not reviewed with Elena yet</span> · choice: <span id="lcrWhen">not confirmed</span></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn" data-act="lcrConfirm">Confirm the record</button><button class="ghost" data-act="lcrPdf">Save to the file as PDF</button></div></div>
+<div class="card"><h2>Before it goes out · your review</h2><div class="prog"><strong id="mqCount">0 of 3</strong> reviewed</div>
         <div class="rvw">
           <div class="it" data-mq="1"><div class="n">1 · Cover letter</div><div class="t">Underwriting rationale, 2 pages</div><div class="d">Income method, the 3 deciding deposits and why they count or not, reserves reconciled. Every figure points to a page.</div><button class="ghost" data-act="mqRv1">Mark as reviewed</button></div>
           <div class="it" data-mq="2"><div class="n">2 · Package</div><div class="t">21 of 21 items on Crestview's checklist</div><div class="d">From 12 exhibits. Asset statements listed first, as your Playbook notes for Crestview.</div><button class="ghost" data-act="mqRv2">Mark as reviewed</button></div>
@@ -2530,7 +2723,7 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
         <h4>Income · method</h4>12 months of business statements<span class="ex">E3 p.1–36</span>. Average deposits $29,592 a month; 50% expense factor per Crestview's matrix; qualifying income $14,796.
         <h4>Deposits reviewed</h4>Oct 14 wire $46,200 from Studio Nine LLC counted as business income: matches invoice SN-104<span class="ex">E6 p.1</span>. Transfer $3,800 and Zelle $2,150 between Elena's own accounts excluded<span class="ex">E3 p.22, 31</span>.
         <h4>Funds to close</h4>Verified $258,123<span class="ex">E4 p.1–8</span> + earnest money $4,277<span class="ex">E7 p.1</span> − down payment $170,000 − costs $16,677 = reserves $75,723, 13.4 months.
-        <h4>Exceptions requested</h4>None.</div></div>
+        <h4>Exceptions requested</h4>None.<div id="clCtx" hidden><h4>Broker context</h4><div id="clCtxT" data-noshift></div></div></div></div>
       <div class="g2">
         <div class="card"><h2>How it goes out</h2><div class="small" style="color:var(--ink2)">Email to Maria Lopez, your account executive at Crestview, with the package as a secure link. You send it.</div>
           <table class="hist" style="margin-top:10px"><tr><th>Version</th><th>Lender</th><th>Status</th></tr><tr><td>v1</td><td>Crestview</td><td id="mqTrack"><span class="st need">○ Not sent</span></td></tr></table></div>
@@ -2549,8 +2742,8 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
 
      <!-- VIEW: LENDER FINDER -->
      <div class="view" id="v-lfind" hidden>
-      <div class="canvas-head"><div><h1>Find lenders</h1><div class="sub">Loni's lender catalog · 203 lenders, 43 lend non-QM in California in your channel · published guidelines checked Nov 25, 8:30 AM PT</div></div></div>
-      <div class="ltabs"><button data-act="lenders">Your panel · 4</button><button data-act="lfind" class="on">⌕ Find lenders · catalog of 203</button><button data-act="gsearch">☰ Search guidelines</button></div>
+      <div class="canvas-head"><div><h1>Find lenders</h1><div class="sub">Loni's lender catalog · 203 lenders, non-QM and agency wholesalers · 43 lend non-QM and 61 lend agency loans (Fannie Mae, Freddie Mac, FHA, VA) in California in your channel · published guidelines checked Nov 25, 8:30 AM PT</div></div></div>
+      <div class="ltabs"><button data-act="lenders">Your panel · 4 non-QM · 3 agency</button><button data-act="lfind" class="on">⌕ Find lenders · catalog of 203</button><button data-act="gsearch">☰ Search guidelines</button></div>
       
       <div class="card">
         <h2>Scenario</h2>
@@ -2576,16 +2769,16 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
 
      <!-- VIEW: MANAGE LENDERS (super admin) -->
      <div class="view" id="v-adminl" hidden>
-      <div class="canvas-head"><div><h1>Manage lenders</h1><div class="sub">Pacific Brokerage · owner only · every change is logged</div></div><div class="sp"></div><button class="ghost" data-act="upOpen">⇪ Upload a guideline</button><button class="btn" data-act="alSave">Save changes</button></div>
+      <div class="canvas-head"><div><h1>Manage lenders</h1><div class="sub">Pacific Brokerage · administrator only · every change is logged</div></div><div class="sp"></div><button class="ghost" data-act="upOpen">⇪ Upload a guideline</button><button class="btn" data-act="alSave">Save changes</button></div>
       <div class="banner"><strong>Compensation is set per lender, not per loan.</strong> Under the loan officer compensation rule it can't change with a loan's rate or terms, and Loni never uses it to rank lenders. Confirm your agreements with counsel.</div>
       <div class="card"><div class="hrow"><h2>Lenders · <span id="alCount"></span></h2><span class="sp"></span><button class="ghost" data-act="alAdd">+ Add a lender</button></div>
         <div class="tscroll"><table class="alt"><thead><tr><th>Lender</th><th>Status</th><th>Broker compensation</th><th>Min · max per loan</th><th>Agreement</th><th>Account executive</th><th>Rule sources</th></tr></thead><tbody id="alBody"></tbody></table></div></div>
-      <div class="card"><h2>Change log</h2><table class="hist" id="alLog"><tr><th>When</th><th>Who</th><th>Change</th></tr><tr><td>Oct 2, 2026</td><td>Owner</td><td>Crestview compensation set to 2.00% (agreement renewed)</td></tr><tr><td>Jun 12, 2026</td><td>Owner</td><td>Harborline added · 1.75%</td></tr></table></div>
+      <div class="card"><h2>Change log</h2><table class="hist" id="alLog"><tr><th>When</th><th>Who</th><th>Change</th></tr><tr><td>Oct 2, 2026</td><td>Administrator</td><td>Crestview compensation set to 2.00% (agreement renewed)</td></tr><tr><td>Jun 12, 2026</td><td>Administrator</td><td>Harborline added · 1.75%</td></tr></table></div>
      </div>
 
      <!-- VIEW: HOME / DAY START -->
      <div class="view" id="v-home" hidden>
-      <div class="hero"><div><div class="sub" id="homeDate">Wednesday, November 25, 2026</div><h1><span class="greet">Good morning</span><span class="uname-c"></span></h1></div></div>
+      <div class="hero"><div><div class="sub" id="homeDate" data-noshift>Wednesday, November 25, 2026</div><h1><span class="greet">Good morning</span><span class="uname-c"></span></h1></div></div>
       <div class="resume">
         <div><div class="ey">Pick up where you left off</div><div style="font-size:16px;font-weight:700;margin-top:2px">Marquez · step 04 Pre-underwrite</div><div class="small">Left yesterday at 5:12 PM. Since then Elena uploaded 2 statements through the POS, and I reran the numbers. Crestview works as is.</div></div>
         <div class="sp"></div><button class="btn" data-act="resume">Resume Marquez</button>
@@ -2609,18 +2802,21 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
         </div>
         <div class="small muted" style="margin-top:8px">Funded this month: Ortega ($640,000) and Kim ($830,000). Fees are your origination fees on funded loans. Brokerage figures from the shop's shared pipeline.</div>
       </div>
-      <div class="wft" id="wfTile" data-act="wfToggle">
+      <div class="phl" id="pilotHl"><div class="ey">Pilot scorecard · highlights</div>
+<div class="phlg"><div><b>35 min</b><span>to a first credible option · was 3 to 4 hours</span></div><div><b>5 of 7</b><span>placed with the first lender chosen</span></div><div><b>6 of 7</b><span>income estimates within 2% of the lender</span></div></div>
+<a href="#" data-act="pilot" class="small">Full scorecard in Loan intelligence ›</a></div>
+<div class="wft" id="wfTile" data-act="wfToggle">
         <div class="wftl"><div class="ey">How a non-QM file moves with Loni</div><div class="small muted" id="wfHint">7 steps · click to expand</div></div>
         <div class="mini"><i style="background:#E09F7D"></i><i style="background:#EF5D60"></i><i style="background:#EC4067"></i><i style="background:#C42A8E"></i><i style="background:#A01A7D"></i><i style="background:#7E1463"></i><i style="background:#311847"></i></div><span class="chev" id="wfChev">▾</span>
       </div>
-      <div id="wfFull" hidden><div class="wf2"><div class="wf2h"><div><div class="ey">How a non-QM file moves with Loni</div><div class="small muted">Seven steps, from the POS import to closing. Click a step to open the sample file sitting there.</div></div></div><ol><li data-act="nguyen"><i>01</i><b>Import</b><span>Application (MISMO 3.4) and documents arrive from the POS</span><em>Sample: Nguyen ›</em></li><li data-act="brooks"><i>02</i><b>File integrity check <small>optional</small></b><span>Optional: signs of editing, statement math, business lookups</span><em>Sample: Brooks ›</em></li><li data-act="chen"><i>03</i><b>Pre-select lenders</b><span>Your preferred lenders that pass the hard limits</span><em>Sample: Chen ›</em></li><li data-act="resume"><i>04</i><b>Pre-underwrite</b><span>Income, DTI and reserves per lender, with a recommendation</span><em>Sample: Marquez ›</em></li><li data-act="haddad"><i>05</i><b>Solve for yes <small>optional</small></b><span>Only when a lender says no or almost, or to improve the rate</span><em>Sample: Haddad ›</em></li><li data-act="patel"><i>06</i><b>Package & submit</b><span>Cover letter and package to each lender’s checklist</span><em>Sample: Patel ›</em></li><li data-act="okafor"><i>07</i><b>Manage to closing</b><span>Conditions, deadlines and lessons for your Playbook</span><em>Sample: Okafor ›</em></li></ol><div class="wff2">Always on, alongside every file: <b>Lenders &amp; Playbook</b> · <b>Outbox</b> · <b>Morning briefing</b> · <b>Loan intelligence</b></div></div></div>
+      <div id="wfFull" hidden><div class="wf2"><div class="wf2h"><div><div class="ey">How a non-QM file moves with Loni</div><div class="small muted">Seven steps, from the POS import to closing, for non-QM and agency loans alike. Click a step to open the sample file sitting there.</div></div></div><ol><li data-act="nguyen"><i>01</i><b>Import</b><span>Application (MISMO 3.4) and documents arrive from the POS. Loni checks purpose and occupancy, and the paths back to agency, cheapest first</span><em>Sample: Nguyen ›</em></li><li data-act="brooks"><i>02</i><b>File integrity check <small>optional</small></b><span>Optional: signs of editing, statement math, business lookups</span><em>Sample: Brooks ›</em></li><li data-act="chen"><i>03</i><b>Pre-select lenders</b><span>One list across your non-QM and agency lenders, ranked by borrower cost, with the room left at each lender and each lender's own income math</span><em>Sample: Chen ›</em></li><li data-act="resume"><i>04</i><b>Pre-underwrite</b><span>Income, DTI and reserves per lender, with a recommendation. Agency track: AUS readiness (DU or LPA)</span><em>Sample: Marquez ›</em></li><li data-act="haddad"><i>05</i><b>Solve for yes <small>optional</small></b><span>Only when a lender says no or almost, or to improve the rate. Agency track: the cure plan</span><em>Sample: Haddad ›</em></li><li data-act="patel"><i>06</i><b>Package & submit</b><span>Borrower options sheet (Regulation Z), lender-choice record, cover letter and package in the lender’s page order</span><em>Sample: Patel ›</em></li><li data-act="okafor"><i>07</i><b>Manage to closing</b><span>Rate locks, conditions and deadlines; one-click outcomes feed your Playbook</span><em>Sample: Okafor ›</em></li></ol><div class="wff2">Always on, alongside every file: <b>Lenders &amp; Playbook</b> · <b>Outbox</b> · <b>Morning briefing</b> · <b>Loan intelligence &amp; pilot scorecard</b> · <b>Not yet pipeline</b> · <b>Past-borrower watch</b></div></div></div>
 
       <div class="ids" style="position:static;margin-top:10px"><span>SL-I-120</span><span>SL-I-122</span><span>SL-I-119</span></div>
      </div>
 
      <!-- VIEW: BRIEFING -->
      <div class="view" id="v-brief" hidden>
-      <div class="canvas-head"><div><h1><span class="greet">Good morning</span><span class="uname-c"></span></h1><div class="sub" id="brSub">Morning briefing · prepared Nov 25, 2026, 7:00 AM PT · also sent to your email</div></div><div class="sp"></div><select id="brDay" class="brsel" title="Earlier briefings"><option value="0">Today · Wed Nov 25</option><option value="1">Yesterday · Tue Nov 24</option><option value="2">Mon Nov 23</option><option value="3">Fri Nov 20</option></select><button class="ghost" data-act="refresh">↻ Refresh</button></div>
+      <div class="canvas-head"><div><h1><span class="greet">Good morning</span><span class="uname-c"></span></h1><div class="sub" id="brSub" data-noshift>Morning briefing · prepared Nov 25, 2026, 7:00 AM PT · also sent to your email</div></div><div class="sp"></div><select id="brDay" data-noshift class="brsel" title="Earlier briefings"><option value="0">Today · Wed Nov 25</option><option value="1">Yesterday · Tue Nov 24</option><option value="2">Mon Nov 23</option><option value="3">Fri Nov 20</option></select><button class="ghost" data-act="refresh">↻ Refresh</button></div>
       <div id="brPast" hidden></div>
       <div id="brToday">
       <section class="card"><div class="ids"><span>SL-I-103</span><span>D-025</span></div><h2>Needs you today · 3</h2>
@@ -2645,7 +2841,17 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
         <tr><td><strong>Nguyen</strong></td><td>01 Import</td><td><span class="st need">… New</span></td><td>You (next step)</td></tr>
         </tbody></table>
       </section>
-      <section class="card"><h2>Not yet in Second Look · 2 in your POS</h2>
+      <section class="card" id="brLocks"><div class="ids"><span>SL-I-072</span></div><h2>Rate locks · 2 to watch</h2>
+<div class="tscroll"><table><thead><tr><th>File</th><th>Lender · rate</th><th>Lock expires</th><th>Watch</th><th></th></tr></thead><tbody>
+<tr><td><strong>Okafor</strong></td><td>Crestview · 6.875%</td><td><span class="st exc">◆ Dec 1 · 6 days</span></td><td>HOA certificate could push closing past the lock</td><td><button class="btn sec" data-act="okafor">Open</button></td></tr>
+<tr><td><strong>Chen</strong></td><td>Harborline · not locked</td><td><span class="st exc">◆ Lock before Dec 1</span></td><td>Harborline's DSCR minimum rises to 1.10 on Dec 1</td><td><button class="btn sec" data-act="chen">Open</button></td></tr>
+<tr><td><strong>Patel</strong></td><td>Summit Ridge · 7.000%</td><td><span class="st ok">✓ Jan 4 · 40 days</span></td><td>45-day lock from Nov 20</td><td></td></tr>
+<tr><td><strong>Marquez</strong></td><td>Not locked</td><td class="muted">—</td><td>Lock once you approve the Crestview route</td><td></td></tr></tbody></table></div></section>
+<section class="card" id="brOpp"><h2>Opportunities · 2 · secondary</h2>
+<div class="item"><span class="ic g">◷</span><div><div class="t">Not yet · Morales is ready to reassess</div><div class="m">Her November statement meets the 12-month statement requirement. Run pre-select to check the rest (score, DTI, reserves).</div></div><button class="btn sec" data-act="notyet">See</button></div>
+<div class="item"><span class="ic g">↺</span><div><div class="t">Past borrower · Park could save about $307 a month</div><div class="m">Bank statement rates are down about 0.75% since August 2025. Break-even in about 24 months; no prepayment penalty.</div></div><button class="btn sec" data-act="pbw">See</button></div>
+</section>
+<section class="card"><h2>Not yet in Second Look · 2 in your POS</h2>
         <div class="item"><span class="ic s">+</span><div><div class="t">Delgado · DSCR purchase · $640,000</div><div class="m">Created in the POS yesterday.</div></div><button class="btn sec" data-imp="Delgado">Import</button></div>
         <div class="item"><span class="ic s">+</span><div><div class="t">Ramirez · bank statement refinance · $410,000</div><div class="m">Created in the POS Nov 22.</div></div><button class="btn sec" data-imp="Ramirez">Import</button></div>
         <div class="small muted" style="margin-top:6px">Needs access to the POS pipeline.<span class="inline-ids">SL-A-17</span> Until confirmed, the pilot briefing covers imported files only.</div>
@@ -2655,12 +2861,17 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
 
      <!-- VIEW: FILES -->
      <div class="view" id="v-files" hidden>
-      <div class="canvas-head"><div><h1>Open files</h1><div class="sub">7 files in Second Look · sorted by step, closest to closing first</div></div><div class="sp"></div><button class="ghost" data-act="imp1003">⇪ Import a 1003</button><button class="btn impbtn" data-act="impOpen">+ New file from POS <span class="impn" id="impN">4 new</span></button></div>
+      <div class="canvas-head"><div><h1>Open files</h1><div class="sub">7 files in Second Look · sorted by step, closest to closing first</div></div><div class="sp"></div><button class="ghost" data-act="notyet">◷ Not yet · 4</button><button class="ghost" data-act="imp1003">⇪ Import a 1003</button><button class="btn impbtn" data-act="impOpen">+ New file from POS <span class="impn" id="impN">4 new</span></button></div>
       <div class="impalert" id="impAlert"><span class="dotp"></span><span><b id="impAN">4 files</b> in your POS are not in Loni yet. 2 arrived since your morning briefing.</span><span class="sp"></span><button class="ghost" data-act="impOpen">Review and import</button></div>
       <div class="filt" id="filt"><button class="on" data-f="all">All 7</button><button data-f="me">Needs me</button><button data-f="borrower">Waiting on borrower</button><button data-f="lender">Waiting on lender</button></div>
       <div class="fcards" id="fcards"></div>
       <div class="ids" style="position:static;margin-top:10px"><span>SL-I-121</span><span>SL-I-136</span></div>
-           <div class="card" id="closedCard" style="margin-top:16px">
+           <div class="card" id="pbwCard" style="margin-top:16px"><div class="ids"><span>SL-I-166</span></div><div class="hrow"><h2>Past-borrower watch · 2 worth a call</h2><span class="sp"></span><span class="small muted">Closed files Loni keeps an eye on · rates are indicative</span></div>
+<div class="tscroll"><table class="hist"><tr><th>Borrower</th><th>Their loan</th><th>What changed</th><th>What it could mean</th><th></th></tr>
+<tr><td><strong>Park</strong></td><td>Bank statement purchase · Aug 2025 · Harborline · 7.875%</td><td>Similar loans price about 7.125% today</td><td>A refinance saves about <strong>$307/mo</strong>; costs about $7,500; break-even in about 24 months; no prepayment penalty</td><td><button class="ghost" data-act="pbwPark">Draft a note</button></td></tr>
+<tr><td><strong>Delacroix</strong></td><td>1099 purchase · Feb 2025 · Crestview · 7.500%</td><td>Now has 2 years of tax returns</td><td>Could move to an <strong>agency loan</strong> at about 6.5%: saves about $344/mo</td><td><button class="ghost" data-act="pbwDel">Draft a note</button></td></tr>
+<tr><td>Lin</td><td>DSCR purchase · Oct 2025 · Harborline</td><td>Prepayment penalty until Oct 2028</td><td class="muted">Not worth it before the penalty ends; Loni keeps watching</td><td></td></tr></table></div></div>
+<div class="card" id="closedCard" style="margin-top:16px">
         <h2>History · closed files</h2>
         <div class="srch">
           <input id="hsQ" placeholder="Borrower name">
@@ -2680,7 +2891,7 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
      <!-- VIEW: GUIDELINE SEARCH (v0.35) -->
      <div class="view" id="v-gsearch" hidden>
       <div class="canvas-head"><div><h1>Search guidelines</h1><div class="sub">Your lenders' guidelines and bulletins · 6 lenders · 248 rules · sources checked today</div></div><div class="sp"></div><button class="ghost" data-act="upOpen">⇪ Upload a guideline or rate sheet</button></div>
-      <div class="ltabs"><button data-act="lenders">Your panel · 4</button><button data-act="lfind">⌕ Find lenders · catalog of 203</button><button data-act="gsearch" class="on">☰ Search guidelines</button></div>
+      <div class="ltabs"><button data-act="lenders">Your panel · 4 non-QM · 3 agency</button><button data-act="lfind">⌕ Find lenders · catalog of 203</button><button data-act="gsearch" class="on">☰ Search guidelines</button></div>
       <div class="card">
         <div class="gsbar"><input id="gsQ" type="search" placeholder="What are you looking for? e.g. non-warrantable condo, gift funds on DSCR, reserves"><select id="gsL"><option value="all">All my lenders</option><option value="crestview">Crestview Lending</option><option value="harborline">Harborline Mortgage</option><option value="summit">Summit Ridge Capital</option><option value="pacific">Pacific Arch</option><option value="northgate">Northgate Capital (catalog)</option></select><button class="btn" id="gsGo">Search</button></div>
         <div class="chips gsex"><span class="small muted">Try:</span><button class="chip" data-gs="non-warrantable condo">Non-warrantable condo</button><button class="chip" data-gs="gift funds">Gift funds</button><button class="chip" data-gs="DSCR minimum">DSCR minimum</button><button class="chip" data-gs="reserves">Reserves</button><button class="chip" data-gs="foreclosure seasoning">Seasoning after a foreclosure</button><button class="chip" data-gs="first-time investor">First-time investor</button><button class="chip" data-gs="expense factor">Expense factor</button></div>
@@ -2698,7 +2909,7 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
           <div class="pf"><label>First name<input id="pfFirst"></label><label>Last name<input id="pfLast" placeholder="e.g. Lee"></label></div>
           <div class="pf"><label>Title<input id="pfTitle" value="Loan officer"></label><label>Your NMLS ID<input id="pfNmls" value="000000"></label></div>
           <div class="pf"><label>Mobile phone<input id="pfPhone" value="(555) 010-7788"></label><label>Office phone<input id="pfOffice" value="(555) 010-7700"></label></div>
-          <div class="pf"><label>Brokerage <span class="small muted" id="pfOwnNote">· set by the owner</span><input id="pfOrg" value="Pacific Brokerage"></label><label>Company NMLS <span class="small muted">· set by the owner</span><input id="pfOrgN" value="000000"></label></div>
+          <div class="pf"><label>Brokerage <span class="small muted" id="pfOwnNote">· set by the administrator</span><input id="pfOrg" value="Pacific Brokerage"></label><label>Company NMLS <span class="small muted">· set by the administrator</span><input id="pfOrgN" value="000000"></label></div>
         </div>
         <div class="card"><h2>Emails</h2>
           <div class="pf"><label>Work email (drafts open here)<input id="pfEmail" value="mary@pacificbrokerage.example"></label></div>
@@ -2722,10 +2933,96 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
       </div>
      </div>
 
+
+     <!-- VIEW: NGUYEN · TWO TRACKS (v0.38, agency) -->
+     <div class="view" id="v-ngtrack" hidden>
+      <div class="canvas-head"><div><h1>Nguyen · two tracks</h1><div class="sub">1099 purchase · $455,000 · 80% LTV · score 724 · one file, non-QM and agency side by side · prices indicative, today 8:30 AM</div></div><div class="sp"></div><button class="ghost" data-act="ngDuRefer">If DU still refers</button><button class="btn" data-act="ngOpt">Borrower options sheet</button></div>
+      <div class="banner"><strong>Agency path worth testing.</strong> Estimated DTI after the auto payoff: 49.2%. Tax-return income not yet verified; updated AUS findings required. Same 7 steps; 04 and 05 change for agency (AUS readiness, cure plan). If DU still refers, Loni proposes going back to the non-QM track and keeps your step 03 pick.</div>
+      <div class="ntabs" id="ngTabs"><button class="on" data-ng="03">03 · Compare both tracks</button><button data-ng="04">04 · AUS readiness</button><button data-ng="05">05 · Cure plan</button><button data-ng="06">06 · Agency package</button></div>
+      <div class="small muted" id="ngPreview" hidden style="margin:-4px 0 10px">Looking ahead: Nguyen stays at step 03 until you act. Nothing on these tabs is marked done.</div>
+      <div data-ngp="03">
+       <div class="card"><div class="hrow"><h2>One list · ranked by mortgage payments + points over 5 years</h2><span class="sp"></span><span class="small muted">Mortgage insurance included · cash at closing and closing costs shown separately</span></div>
+        <div class="tscroll"><table class="ngt"><thead><tr><th>#</th><th>Track</th><th>Lender · program</th><th>Rate · points</th><th>Monthly payment</th><th>Payments + points · 5 years</th><th>Extra cash at closing</th><th>Days to close</th><th>What to check</th></tr></thead><tbody>
+        <tr class="best"><td>1</td><td><span class="trkb ag">Agency</span></td><td><strong>Larkmoor</strong> · Fannie Mae conventional (DU)<div class="small"><span class="tg w">Worth testing first</span></div></td><td>6.625% · 0.5 pt</td><td>$2,913</td><td><strong>$177,080</strong></td><td>$9,900 auto payoff <span class="small muted">(ends a $310/mo payment)</span></td><td>18</td><td><span class="tg w">Evidence: tax returns missing</span><span class="tg w">Rule: DU must approve after the cure</span><span class="tg ok">Pricing: indicative, today</span><div class="tcons w">Income may change · AUS findings required</div></td></tr>
+        <tr><td>2</td><td><span class="trkb ag">Agency</span></td><td><strong>Ridgefold</strong> · FHA</td><td>6.125% · 0 pt</td><td>$3,025 <span class="small muted">incl. FHA insurance</span></td><td>$181,512</td><td>$9,900 auto payoff · FHA insurance 1.75% upfront, financed</td><td>24</td><td><span class="tg w">Evidence: tax returns missing</span><span class="tg w">Rule: TOTAL scorecard must approve</span><span class="tg ok">Pricing: indicative, today</span><div class="tcons w">Income may change · AUS findings required</div></td></tr>
+        <tr><td>3</td><td><span class="trkb nq">Non-QM</span></td><td><strong>Crestview</strong> · 1099 Select</td><td>7.375% · 0.5 pt</td><td>$3,143</td><td>$190,829</td><td>—</td><td>19</td><td><span class="tg w">Evidence: gift letter missing</span><span class="tg ok">Rule: published 1099 rule</span><span class="tg ok">Pricing: today</span><div class="tcons w">Funds to close not reconciled yet</div></td></tr>
+        <tr><td>4</td><td><span class="trkb nq">Non-QM</span></td><td><strong>Harborline</strong> · 1099 Earner</td><td>7.500% · 0 pt</td><td>$3,181</td><td>$190,886</td><td>—</td><td>24</td><td><span class="tg w">Evidence: gift letter missing</span><span class="tg w">Rule: 1099 rule from the 2025 guide</span><span class="tg ok">Pricing: today</span><div class="tcons w">Confirm the rule</div></td></tr>
+        <tr class="grp"><td colspan="9">Not a fit</td></tr>
+        <tr class="nf"><td>—</td><td><span class="trkb ag">Agency</span></td><td>Brightmoor · Freddie Mac conventional</td><td colspan="6">Overlay: DTI max 45%; Nguyen is at an estimated 49.2% after the cure</td></tr>
+        <tr class="nf"><td>—</td><td><span class="trkb ag">Agency</span></td><td>Brightmoor · VA</td><td colspan="6">Not eligible: no VA entitlement (Minh is not a veteran)</td></tr>
+        </tbody></table></div>
+        <div class="small muted" style="margin-top:8px">On mortgage payments and points alone, the agency track is about <strong>$13,700 lower over 5 years</strong>. Not in that figure: the $9,900 payoff at closing (which ends a $310 monthly payment), closing costs (similar across these lenders) and principal paid down. Before ranking for Minh, confirm how long he expects to keep the loan and how much cash he can bring. Your compensation is never part of the ranking. Agency prices are indicative.</div>
+       </div>
+      </div>
+      <div data-ngp="04" hidden>
+       <div class="g2">
+        <div class="card"><h2>AUS readiness · what to test</h2>
+         <table><tr><th>System</th><th>Today</th><th>To test</th></tr>
+         <tr><td>DU · Fannie Mae</td><td><span class="st no">Refer</span> DTI 52.6%</td><td>Run again after the payoff · estimated DTI 49.2%</td></tr>
+         <tr><td>LPA · Freddie Mac</td><td>Not run</td><td>Worth running as a second opinion</td></tr>
+         <tr><td>FHA · TOTAL scorecard (through DU)</td><td>Not run</td><td>Worth running if conventional still refers</td></tr></table>
+         <div class="small" style="margin-top:8px"><strong>Agency path worth testing.</strong> Loni doesn't predict DU or LPA findings: only an actual findings report counts. Run DU again once the payoff letter, the gift letter and the tax returns are in the POS.</div></div>
+        <div class="card"><h2>Income under agency rules</h2>
+         <div class="kv"><div class="k">Method</div><div class="v">2-year average of self-employment income from tax returns (Schedule C net profit)</div></div>
+         <div class="kv" style="margin-top:8px"><div class="k">Estimated income</div><div class="v">$9,138 a month <span class="tag" style="background:var(--amber-soft);color:var(--amber)">Not yet verified</span></div></div>
+         <div class="small muted" style="margin-top:6px">Estimated from the 1099s (2024 $106,900 · 2025 $112,400). The tax returns aren't in the file yet: any business expenses Minh claimed on Schedule C would lower this income and the DTI estimate.</div>
+         <h4 style="margin:12px 0 4px">Likely conditions</h4><ul class="chk"><li><span class="i exc">◆</span>2 years of tax returns + IRS transcripts (4506-C) · <b>missing</b></li><li><span class="i need">○</span>Verification of self-employment within 120 days of closing</li><li><span class="i exc">◆</span>Gift letter, donor's statement and the transfer</li><li><span class="i exc">◆</span>Auto loan payoff letter, paid at closing</li></ul></div>
+       </div>
+      </div>
+      <div data-ngp="05" hidden>
+       <div class="card"><h2>Cure plan · each cure with its cost and effect</h2>
+        <div class="tscroll"><table><thead><tr><th>Cure</th><th>Cost to Minh</th><th>Effect</th><th>Status</th></tr></thead><tbody>
+        <tr><td><strong>Pay off the auto loan at closing</strong></td><td>$9,900</td><td>Removes $310/mo → DTI 49.2% (limit 50%)</td><td><span class="st ok">✓ Recommended</span></td></tr>
+        <tr><td>Gift letter + donor's statement + transfer</td><td>$0 · documents</td><td>Counts the $66,000 gift: funds to close reconciled</td><td><span class="st exc">◆ Waiting on Minh's parents</span></td></tr>
+        <tr><td>Run LPA instead of (or after) DU</td><td>$0</td><td>Second opinion; may accept where DU refers</td><td><span class="st need">○ Optional</span></td></tr>
+        <tr><td>Rapid rescore</td><td>about $50 per account</td><td>Not needed: score 724 already clears every overlay</td><td><span class="muted">Not needed</span></td></tr>
+        <tr><td>Pay down the Visa instead</td><td>$6,200</td><td>DTI 50.6%: still over the limit on its own</td><td><span class="st no">✕ Not enough</span></td></tr>
+        <tr><td>FHA manual underwrite</td><td>—</td><td>Needs 2 compensating factors; the file has 1 of 3</td><td><span class="st no">✕ Not eligible</span></td></tr>
+        </tbody></table></div>
+        <div class="small" style="margin-top:8px">After the payoff Minh keeps <strong>3.1 months</strong> of reserves (Larkmoor asks for 2).</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn" data-act="ngCureDraft">Draft the gift-letter request</button><button class="ghost" data-act="ngDuRefer">If DU still refers</button></div>
+       </div>
+      </div>
+      <div data-ngp="06" hidden>
+       <div class="g2">
+        <div class="card"><h2>Larkmoor checklist · agency package</h2><ul class="chk">
+         <li><span class="i need">○</span>DU findings report <span class="muted">· required: rerun after the cure</span></li>
+         <li><span class="i ok">✓</span>Application (1003) from the POS</li>
+         <li><span class="i ok">✓</span>1099s 2024 and 2025</li>
+         <li><span class="i exc">◆</span>Tax returns 2024 and 2025 + transcripts · <b>missing</b></li>
+         <li><span class="i need">○</span>Verification of self-employment</li>
+         <li><span class="i exc">◆</span>Gift letter, donor's statement, transfer</li>
+         <li><span class="i exc">◆</span>Auto loan payoff letter · cure evidence</li>
+         <li><span class="i ok">✓</span>2 months of bank statements</li>
+         <li><span class="i ok">✓</span>Purchase contract · credit report · ID</li></ul>
+         <div class="small muted">Ordered in Larkmoor's page order; the cure evidence goes right after the DU findings.</div></div>
+        <div class="card"><h2>Options sheet · both tracks</h2>
+         <table><tr><th>Option</th><th>Loan</th></tr>
+         <tr><td>Lowest interest rate</td><td>Ridgefold FHA · 6.125% <span class="small muted">plus FHA insurance</span></td></tr>
+         <tr><td>Lowest points and origination fees</td><td>Ridgefold FHA · 0 points</td></tr>
+         <tr><td>Lowest rate without risky features</td><td>Ridgefold FHA · 6.125%</td></tr>
+         <tr><td>Lowest payments + points over 5 years</td><td>Larkmoor conventional · 6.625%, 0.5 pt <span class="small muted">(plus $9,900 payoff)</span></td></tr>
+         <tr><td>Best non-QM option</td><td>Crestview 1099 · 7.375%, 0.5 pt</td></tr></table>
+         <div class="small muted" style="margin-top:6px">Regulation Z anti-steering disclosure (12 CFR §1026.36(e)(3)). Agency prices are indicative.</div></div>
+       </div>
+      </div>
+      <div class="ids"><span>D-036</span><span>VP-001</span></div>
+     </div>
+
+
+     <!-- VIEW: NOT YET PIPELINE (v0.38) -->
+     <div class="view" id="v-notyet" hidden>
+      <div class="canvas-head"><div><h1>Not yet · 4 borrowers</h1><div class="sub">Borrowers who didn't qualify when they came to you · Loni tracks the milestone each one is missing and tells you when to reassess</div></div><div class="sp"></div><button class="ghost" data-act="files">← Open files</button><button class="btn" data-act="nyAdd">+ Add a borrower</button></div>
+      <div class="impalert" style="margin-bottom:12px"><span class="dotp"></span><span><b>Morales is ready to reassess:</b> statement-history requirement met. Nothing else rechecked yet.</span><span class="sp"></span><button class="ghost" data-act="nyMorales">Draft a check-in</button></div>
+      <div class="nyg" id="nyList"></div>
+      <div class="small muted" style="margin-top:10px">Milestones come from lender rules on your panel; Loni doesn't predict scores or savings. You get a reminder in your briefing at each next check. Sample data, fictional.</div>
+      <div class="ids" style="position:static;margin-top:10px"><span>SL-I-165</span></div>
+     </div>
+
      <!-- VIEW: LENDERS -->
      <div class="view" id="v-lenders" hidden>
-      <div class="canvas-head"><div><h1>Lenders</h1><div class="sub">Your panel · 4 lenders · checked Nov 25, 2026, 8:45 AM PT</div></div><div class="sp"></div><button class="ghost" data-act="playbook">✎ Open my Playbook</button><button class="btn" data-act="lfind">⌕ Find lenders for a file</button></div>
-      <div class="ltabs"><button data-act="lenders" class="on">Your panel · 4</button><button data-act="lfind">⌕ Find lenders · catalog of 203</button><button data-act="gsearch">☰ Search guidelines</button></div>
+      <div class="canvas-head"><div><h1>Lenders</h1><div class="sub">Your panel · 4 non-QM and 3 agency lenders · checked Nov 25, 2026, 8:45 AM PT</div></div><div class="sp"></div><button class="ghost" data-act="playbook">✎ Open my Playbook</button><button class="btn" data-act="lfind">⌕ Find lenders for a file</button></div>
+      <div class="ltabs"><button data-act="lenders" class="on">Your panel · 4 non-QM · 3 agency</button><button data-act="lfind">⌕ Find lenders · catalog of 203</button><button data-act="gsearch">☰ Search guidelines</button></div>
       
       <div class="reco" style="margin-bottom:14px;display:flex;gap:16px;align-items:center"><div><div class="ey" style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--plum)">Your Playbook</div><div style="font-size:15px;font-weight:700;margin-top:2px">42 entries across 5 lenders · 1 contradiction · 2 lessons to confirm</div><div class="small" style="color:var(--ink2)">Click a lender name for its card: your notes, preferences, track record and what Loni has learned.</div></div><span style="flex:1"></span><button class="btn" data-act="playbook">Review the Playbook</button></div>
       <section class="card"><div class="ids"><span>SL-I-104</span><span>SL-I-083</span><span>SL-I-082</span><span>D-022</span><span>SL-I-154</span></div><div class="hrow"><h2>Your panel · rules, sources and compensation</h2><span class="sp"></span><button class="ghost" data-act="upOpen">⇪ Upload a guideline or rate sheet</button></div>
@@ -2736,9 +3033,18 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
         <tr><td><a href="#" data-lc="pacific">Pacific Arch</a></td><td><strong>1.50%</strong><div class="small muted">$2,000 min · $15,000 max</div></td><td>v2026.10 · confirmed<div class="srcl">Guide v2026.10 · Second Look catalog · confirmed by Kevin Liu</div></td><td><span class="fresh old">Stale · yesterday</span><div class="srcl">Not received today</div></td><td>Rate sheet not received this morning</td><td class="muted">None priced</td></tr>
         <tr><td><a href="#" data-lc="northgate">Northgate Capital</a></td><td class="muted small">Not on your panel</td><td>v2026.09 · catalog only<div class="srcl">Second Look catalog only · published guide v2026.09 · not confirmed by your brokerage</div></td><td><span class="fresh ok">Today 8:20</span><div class="srcl">Public rate sheet</div></td><td class="muted">Not on your panel yet</td><td>Marquez (better fit)</td></tr>
         </tbody></table></div>
-        <div class="small muted" style="margin-top:8px">Compensation: lender-paid, as a % of the loan amount, from your brokerage agreement with each lender. Set by the brokerage owner in Manage lenders. It is shown here only: Loni never uses it to rank, score or recommend lenders on a file. Rules: Second Look never logs in to lender portals with your password; rules come from guides and rate sheets you upload or forward, lender bulletins, and the shared catalog, and each rule shows who confirmed it.</div>
+        <div class="small muted" style="margin-top:8px">Compensation: lender-paid, as a % of the loan amount, from your brokerage agreement with each lender. Set by the administrator in Manage lenders. It is shown here only: Loni never uses it to rank, score or recommend lenders on a file. Rules: Second Look never logs in to lender portals with your password; rules come from guides and rate sheets you upload or forward, lender bulletins, and the shared catalog, and each rule shows who confirmed it.</div>
       </section>
-      <section class="card"><h2>Waiting for your review · 1</h2>
+      <section class="card" id="agPanel"><div class="ids"><span>D-036</span><span>VP-001</span></div><div class="hrow"><h2>Agency lenders · 3 · Fannie Mae, Freddie Mac, FHA, VA</h2><span class="sp"></span><span class="small muted">Prices indicative · overlays checked on every file</span></div>
+<div class="small muted" style="margin:-2px 0 8px">Agency loans follow Fannie Mae, Freddie Mac, FHA or VA rules. Each lender can add its own stricter rules on top (overlays); Loni checks both.</div>
+<div class="tscroll"><table class="lpt"><thead><tr><th>Lender</th><th>Programs</th><th>Overlays · rules added on top</th><th>Your compensation</th><th>Rate sheet</th><th>Your open files</th></tr></thead><tbody>
+<tr><td><a href="#" data-ag="larkmoor">Larkmoor Home Loans</a></td><td>Fannie Mae and Freddie Mac conventional</td><td>Min score 660 · DTI up to 50% with DU or LPA approval<div class="srcl">Overlay matrix v2026.11 uploaded by you · Nov 18</div></td><td><strong>1.50%</strong><div class="small muted">$2,000 min · $15,000 max</div></td><td><span class="fresh ok">Today 8:25</span></td><td>Nguyen (path worth testing)</td></tr>
+<tr><td><a href="#" data-ag="ridgefold">Ridgefold Mortgage</a></td><td>FHA · Fannie Mae conventional</td><td>FHA min score 640 · no manual underwriting<div class="srcl">Lender bulletin 26-09 · confirmed by you</div></td><td><strong>1.25%</strong><div class="small muted">$1,800 min · $12,000 max</div></td><td><span class="fresh ok">Today 8:10</span></td><td>Nguyen</td></tr>
+<tr><td><a href="#" data-ag="brightmoor">Brightmoor Home Loans</a></td><td>VA · Freddie Mac conventional</td><td>Conventional DTI max 45% · VA min score 620<div class="srcl">Second Look catalog · confirmed by Kevin Liu</div></td><td><strong>1.375%</strong><div class="small muted">$2,000 min · $14,000 max</div></td><td><span class="fresh ok">Today 8:30</span></td><td class="muted">None fit</td></tr>
+</tbody></table></div>
+<div class="small muted" style="margin-top:8px">Fictional lenders. Agency prices are indicative: Loni leads with the comparison, the cure plan and the overlays, not with a full agency pricing engine.</div>
+</section>
+<section class="card"><h2>Waiting for your review · 1</h2>
         <div class="item"><span class="ic h">?</span><div><div class="t">Summit Ridge · reserves for loans over $1M</div><div class="m">Extracted from Flex Guide v2026.11, p. 21: "12 months of reserves for loan amounts above $1,000,000". Confirmed by the Second Look team; your review closes it.</div></div><button class="btn sec" data-act="reviewrule">Review</button></div>
       </section>
      </div>
@@ -2746,7 +3052,18 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
      <!-- VIEW: INTELLIGENCE -->
      <div class="view" id="v-intel" hidden>
       <div class="canvas-head"><div><h1>Loan intelligence</h1><div class="sub">Your brokerage · last 90 days · counts shown until there are enough files for percentages</div></div></div>
-      <div class="kpis">
+      <section class="card psc" id="pscCard"><div class="ids"><span>SL-I-167</span><span>D-026</span></div>
+<div class="hrow"><h2>Pilot scorecard · what the pilot must prove</h2><span class="sp"></span><span class="small muted">Pacific Brokerage · since the pilot started · counts until there are enough files for percentages</span></div>
+<div class="pscg">
+<div><div class="k">Time to a first credible option</div><div class="v">35 min</div><div class="d">median after import · before the pilot: 3 to 4 hours <span class="muted">(your estimate)</span></div></div>
+<div><div class="k">Placed with the first lender chosen</div><div class="v">5 of 7</div><div class="d">closed files · 2 declined, then placed elsewhere</div></div>
+<div><div class="k">Rework avoided</div><div class="v">4</div><div class="d">missing documents or rule conflicts caught before submission</div></div>
+<div><div class="k">Loni's income vs the lender's</div><div class="v">6 of 7</div><div class="d">within 2% of the lender's final income</div></div>
+<div><div class="k">Your overrides</div><div class="v">9</div><div class="d">Loni wrong 4 · rule out of date 2 · your preference 3</div></div>
+<div><div class="k">Time saved · estimate</div><div class="v">~21 h</div><div class="d">this month, 9 files · from your before-pilot estimate</div></div>
+</div>
+<div class="small muted" style="margin-top:8px">Before-pilot figures are what you told us when the pilot started. Overrides feed Loni's learning: each one keeps your reason.</div></section>
+<div class="kpis">
         <div class="kpi"><div class="k">Files pre-underwritten</div><div class="v">19</div><div class="d">9 this month</div></div>
         <div class="kpi"><div class="k">Submitted</div><div class="v">11</div><div class="d">4 this month</div></div>
         <div class="kpi"><div class="k">Closed</div><div class="v">7</div><div class="d">2 declined, then placed elsewhere</div></div>
@@ -2825,7 +3142,7 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
 
   // ---- Loni thread ----
   const thread=$('#thread');
-  function say(html,who='Loni'){const m=document.createElement('div');m.className='msg'+(who==='me'?' me':'');m.innerHTML=(who==='me'?'':'<div class="who">Loni</div>')+'<div class="b">'+html+'</div>';thread.appendChild(m);thread.scrollTop=thread.scrollHeight;return m}
+  function say(html,who='Loni'){const m=document.createElement('div');m.className='msg'+(who==='me'?' me':'');if(who==='me')m.setAttribute('data-noshift','');m.innerHTML=(who==='me'?'':'<div class="who">Loni</div>')+'<div class="b">'+html+'</div>';thread.appendChild(m);thread.scrollTop=thread.scrollHeight;return m}
   function flash(id){const e=document.getElementById(id);e.scrollIntoView({behavior:'smooth',block:'start'});e.classList.remove('flash');void e.offsetWidth;e.classList.add('flash')}
 
   const acts={
@@ -2925,7 +3242,7 @@ body.dark .att button,body.dark .ptabs button,body.dark .ost button{background:#
   let curView='file';
   function showView(v){
     {const nc=VFILE[v]||'_b';if(nc!==curCtx){THREADS[curCtx]=thread.innerHTML;thread.innerHTML=THREADS[nc]||'';curCtx=nc;if(THREADS[nc])thread.scrollTop=thread.scrollHeight}}
-    curView=v;document.body.classList.toggle('on-home',v==='home');if(typeof paintSugg==='function')paintSugg(v);['file','s01','nguyen','brooks','chen','haddad','patel','okafor','mqpack','mqclose','hist','lcard','lfind','gsearch','profile','adminl','playbook','activity','billing','home','brief','files','lenders','intel'].forEach(k=>{const e=document.getElementById('v-'+k);if(e)e.hidden=(k!==v)});
+    curView=v;document.body.classList.toggle('on-home',v==='home');if(typeof paintSugg==='function')paintSugg(v);['file','s01','nguyen','brooks','chen','haddad','patel','okafor','mqpack','mqclose','hist','lcard','lfind','gsearch','profile','adminl','playbook','activity','billing','home','brief','files','lenders','intel','ngtrack','notyet'].forEach(k=>{const e=document.getElementById('v-'+k);if(e)e.hidden=(k!==v)});
     const fv=VFILE[v];if(fv){curFile=fv;paintStepper(fv,v);$('#sbFile').textContent=fv}
     document.body.classList.toggle('not-file',!fv);
     FILES.forEach(f=>f[4]=!!fv&&f[0]===fv);
@@ -3492,7 +3809,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   acts.mqSent=()=>{if(STEPS.Marquez[6]==='c')return;$('#mqTrack').innerHTML='<span class="st need">○ Marked sent by you · today</span>';mqL('yo','Marked package v1 as sent to Crestview');mqSetStep('dsddsdc');showView('mqclose');mqStages(1,'waiting');
     say('Logged: package v1 marked as sent by you. <strong>Marquez</strong> moves to step 07. I\'ll show Crestview\'s answer when it is captured; if it comes only to your inbox, tell me.<div class="chips"><button class="chip" data-act="mqSimCA">Mockup: simulate the conditional approval</button></div>')};
   acts.mqSimCA=()=>{if($('#mqCond [data-mqc]'))return;mqStages(3,'1 of 2 cleared');mqL('ex','Conditional approval received by email (captured), 2 conditions');
-    $('#mqCond').innerHTML=`<table class="cond"><tr><th>Condition from Crestview</th><th>Owner</th><th>Status</th><th>Evidence</th><th></th></tr>
+    $('#mqCond').innerHTML=`<table class="cond"><tr><th>Condition from Crestview</th><th>Responsible</th><th>Status</th><th>Evidence</th><th></th></tr>
       <tr data-mqc="1"><td>Source of the $46,200 deposit of Oct 14</td><td><span class="own y">You</span></td><td id="mqC1"><span class="st exc">◆ Open</span></td><td class="small">Invoice SN-104 (E6 p.1) and the wire record (E3 p.27) already in the package</td><td id="mqC1a"><button class="ghost" data-act="mqResp">Draft the response</button></td></tr>
       <tr><td>Hazard insurance binder</td><td><span class="own t">Insurance agent</span></td><td><span class="st ok">✓ Cleared</span></td><td class="small">Binder received Dec 2</td><td></td></tr></table>`;
     say('Crestview conditionally approved <strong>Marquez</strong>, with 2 conditions. One is yours: the source of the Oct 14 deposit. The evidence is already in the package (invoice and wire record), so I drafted a response that points to the exact pages.<div class="chips"><button class="chip rec" data-act="mqResp">★ Draft the response</button></div>')};
@@ -3566,7 +3883,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
     $$('#v-lfind .seg').forEach(g=>g.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===String(F[g.dataset.k]))));
     $('#fSummary').innerHTML=`<b>${el.length}</b> eligible · <b>${nm.length}</b> near misses · ${out} out · of ${CAT.length} lenders offering non-QM in CA in your channel`;
     $('#fResH').textContent=`Results · ${FPN[F.prog]} · ${FTN[F.tx]} · ${FON[F.occ]} · LTV ${F.ltv}% · score ${F.fico} · $${F.amt.toLocaleString()}`;
-    const row=(r,i,near)=>{const L=r.L,onp=L.pan==='y'||fAdded.has(L.n);const tag=L.pan==='y'?'<span class="pan y">✓ On your panel</span>':fAdded.has(L.n)?'<span class="pan added">◆ Requested · waiting for the owner</span>':'<span class="pan n">Not on your panel</span>';
+    const row=(r,i,near)=>{const L=r.L,onp=L.pan==='y'||fAdded.has(L.n);const tag=L.pan==='y'?'<span class="pan y">✓ On your panel</span>':fAdded.has(L.n)?'<span class="pan added">◆ Requested · waiting for the administrator</span>':'<span class="pan n">Not on your panel</span>';
       return `<div class="lres"><span class="rk"${near?' style="background:#E09F7D"':''}>${near?'◆':i+1}</span><div class="nm"><b>${L.n}</b><small>${tag}</small></div>
         <div><span class="k">Indicative rate</span>${fpct(r.rate)}</div><div><span class="k">Max LTV here</span>${r.mx}% <span class="small muted">(${r.head>=0?'+'+r.head:r.head} pts)</span></div>
         <div><span class="k">Avg. to close</span>${L.tt} days</div>
@@ -3700,24 +4017,24 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   function setRole(r){ROLE=r;document.body.classList.remove('role-lo','role-owner');document.body.classList.add('role-'+r);if(r==='lo'){const m=document.getElementById('adminMenu');if(m)m.classList.remove('open')}
     $$('.roles button').forEach(b=>b.classList.toggle('on',b.dataset.role===r));
     let c=document.getElementById('roleChip');if(!c){c=document.createElement('span');c.id='roleChip';c.className='rolechip';const w=$('#umWho');if(w)w.after(c)}
-    c.textContent={lo:'Loan officer',owner:'Owner'}[r];
+    c.textContent={lo:'Loan officer',owner:'Administrator'}[r];
     if(r==='lo'&&['adminl','billing'].includes(curView))acts.home();paintReq()}
   document.addEventListener('click',e=>{const b=e.target.closest('[data-role]');if(!b)return;setRole(b.dataset.role);toast('Viewing as '+b.textContent+' (mockup)')});
   // panel requests
   const REQS=[{lender:'Bayline Lending',by:'Kevin Liu, loan officer',when:'Yesterday 4:12 PM',ae:'Priya Shah · priya.shah@bayline.example · (555) 010-4410',why:'Fits 24-month bank statement files like Brooks: 85% LTV from a 700 score, 21 days to close on average.',st:'new'}];
   function paintReq(){const el=$('#brReq');if(!el)return;const open=REQS.filter(r=>r.st==='new').length;
     const n=$('#reqN');if(n){n.textContent=open;n.style.display=open?'':'none'}
-    el.innerHTML=`<h2>For you as owner · requests to add to the panel · ${open}</h2>`+(REQS.length?REQS.map((r,i)=>`<div class="req"><div><div class="t">${r.lender}</div><div class="m">Requested by ${r.by} · ${r.when}</div><div class="m"><strong>Account executive:</strong> ${r.ae}</div><div class="m">${r.why}</div></div><div class="a">${r.st==='new'?`<button class="ghost" data-req="${i}" data-rq="no">Decline</button><button class="btn" data-req="${i}" data-rq="ok">Approve</button>`:r.st==='ok'?'<span class="st ok">✓ Approved</span>':'<span class="st no">✕ Declined</span>'}</div></div>`).join(''):'<div class="small muted">No requests.</div>')+
+    el.innerHTML=`<h2>For you as the Administrator · requests to add to the panel · ${open}</h2>`+(REQS.length?REQS.map((r,i)=>`<div class="req"><div><div class="t">${r.lender}</div><div class="m">Requested by ${r.by} · ${r.when}</div><div class="m"><strong>Account executive:</strong> ${r.ae}</div><div class="m">${r.why}</div></div><div class="a">${r.st==='new'?`<button class="ghost" data-req="${i}" data-rq="no">Decline</button><button class="btn" data-req="${i}" data-rq="ok">Approve</button>`:r.st==='ok'?'<span class="st ok">✓ Approved</span>':'<span class="st no">✕ Declined</span>'}</div></div>`).join(''):'<div class="small muted">No requests.</div>')+
       '<div class="small muted" style="margin-top:6px">When you approve, set the compensation % in Manage lenders and the lender joins the panel. Broker approval with the lender (license, agreement) follows your usual process.</div>'}
   document.addEventListener('click',e=>{const b=e.target.closest('[data-req]');if(!b)return;const r=REQS[+b.dataset.req];r.st=b.dataset.rq;paintReq();
     if(r.st==='ok'){const L=ALX.find(x=>x.n===r.lender);if(!L)ALX.push({n:r.lender,k:'',st:'Approved · comp to set',c:'',mn:'',mx:'',ag:'To sign',ae:r.ae,src:'Second Look catalog · not confirmed'});paintAL();
-      say(`Approved <strong>${r.lender}</strong> for the panel. Next: ${ROLE==='owner'?'set the compensation in Manage lenders.<div class="chips"><button class="chip rec" data-act="adminl">Open Manage lenders</button></div>':'the owner sets the compensation %, then it appears on everyone\'s panel.'} I drafted a note to ${r.by.split(',')[0]} as well.`)}
+      say(`Approved <strong>${r.lender}</strong> for the panel. Next: ${ROLE==='owner'?'set the compensation in Manage lenders.<div class="chips"><button class="chip rec" data-act="adminl">Open Manage lenders</button></div>':'the administrator sets the compensation %, then it appears on everyone\'s panel.'} I drafted a note to ${r.by.split(',')[0]} as well.`)}
     else toast(r.lender+' declined · '+r.by.split(',')[0]+' is told in their briefing')});
   acts.reqOpen=()=>{acts.brief?acts.brief():showView('brief');setTimeout(()=>{const e=$('#brReq');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})},150)};
   function panelRequest(n){const ae=['Jordan Lee','Ana Ruiz','Chris Park','Dana Kim','Sam Patel'][n.length%5];
     REQS.push({lender:n,by:(USER||'You')+', loan officer',when:'Just now',ae:`${ae} · ${ae.split(' ')[0].toLowerCase()}@${n.split(' ')[0].toLowerCase()}.example`,why:'Requested from Find lenders'+($('#fFile')&&$('#fFile').value?' for '+$('#fFile').value:'')+'.',st:'new'});paintReq();
-    toast('Request sent to the owner');
-    say(`I sent <strong>${n}</strong> to the brokerage owner as a request to add it to the panel, with the account executive contact. It shows in their morning briefing. You can still shortlist it for a file; it shows as "approval needed" until it joins the panel.`)}
+    toast('Request sent to the administrator');
+    say(`I sent <strong>${n}</strong> to the administrator as a request to add it to the panel, with the account executive contact. It shows in their morning briefing. You can still shortlist it for a file; it shows as "approval needed" until it joins the panel.`)}
   // manage lenders
   const ALX=[
     {n:'Crestview Lending',k:'crestview',st:'Active',c:'2.00',mn:'3,000',mx:'25,000',ag:'Renewed Oct 2, 2026',src:'Guide PDF (you) · 41 rules confirmed'},
@@ -3730,15 +4047,15 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
       <td>${x.st==='Not on panel'?'<span class="muted small">—</span>':`<input data-alc="${i}" value="${x.c}" placeholder="0.00"> %`}</td><td class="small">${x.mn?'$'+x.mn+' · $'+x.mx:'—'}</td><td class="small">${x.ag}</td><td class="small">${x.ae||(x.k&&LD[x.k]?LD[x.k].ae:'—')}</td><td class="small">${x.src}</td></tr>`).join('')}
   document.addEventListener('change',e=>{const i=e.target.dataset&&e.target.dataset.alc;if(i===undefined)return;const x=ALX[+i],v=parseFloat(e.target.value);if(isNaN(v)||v<0||v>3){toast('Enter a % between 0 and 3');e.target.value=x.c;return}
     const old=x.c;x.c=v.toFixed(2);if(x.st.startsWith('Approved'))x.st='Active';
-    const t=$('#alLog');const tr=document.createElement('tr');tr.innerHTML=`<td>Just now</td><td>${USER||'You'} (owner)</td><td>${x.n} compensation ${old?old+'% → ':'set to '}${x.c}%</td>`;t.querySelector('tr').after(tr);paintAL()});
-  acts.adminl=()=>{if(ROLE!=='owner'){toast('Manage lenders is for the brokerage owner');return}document.getElementById('adminMenu').classList.remove('open');paintAL();showView('adminl');
+    const t=$('#alLog');const tr=document.createElement('tr');tr.innerHTML=`<td>Just now</td><td>${USER||'You'} (administrator)</td><td>${x.n} compensation ${old?old+'% → ':'set to '}${x.c}%</td>`;t.querySelector('tr').after(tr);paintAL()});
+  acts.adminl=()=>{if(ROLE!=='owner'){toast('Manage lenders is for the administrator');return}document.getElementById('adminMenu').classList.remove('open');paintAL();showView('adminl');
     say('Manage lenders: compensation is one % per lender, from your agreement. It shows on the Lenders panel and here, never on a file ranking. Every change goes to the change log.')};
   acts.alSave=()=>toast('Saved · logged in the change log');acts.alAdd=()=>{acts.lfind();toast('Find the lender in the catalog, then approve it here')};
   VT.adminl='⚙ Manage lenders';
   // lender card: compensation + sources
   {const _ol=openLender;openLender=function(k,q){_ol(k,q);const x=ALX.find(a=>a.k===k);const top=document.querySelector('#lcBody .lc-top');if(!top||!x)return;
     const c=document.createElement('div');c.className='card';c.innerHTML=`<div class="hrow"><h2>Compensation and where the rules come from</h2><span class="sp"></span><button class="ghost" data-act="upOpen">⇪ Upload a guideline or rate sheet</button></div>
-      <div class="g2" style="margin-top:8px"><div><div class="small muted">Your compensation</div><div style="font-size:22px;font-weight:800;color:#311847">${x.c?x.c+'%':'Not set'}</div><div class="small muted">${x.mn?'of the loan amount · $'+x.mn+' min · $'+x.mx+' max · '+x.ag:'Not on your panel'}</div><div class="small muted" style="margin-top:4px">Set by the brokerage owner. Never used to rank lenders on a file.</div></div>
+      <div class="g2" style="margin-top:8px"><div><div class="small muted">Your compensation</div><div style="font-size:22px;font-weight:800;color:#311847">${x.c?x.c+'%':'Not set'}</div><div class="small muted">${x.mn?'of the loan amount · $'+x.mn+' min · $'+x.mx+' max · '+x.ag:'Not on your panel'}</div><div class="small muted" style="margin-top:4px">Set by the administrator. Never used to rank lenders on a file.</div></div>
       <div><div class="small muted">Rule sources</div><div class="small" style="margin-top:4px">${x.src}</div><div class="small muted" style="margin-top:4px">Each rule shows its document, page and who confirmed it. Second Look never logs in to ${x.n.split(' ')[0]}'s portal with your password.</div></div></div>`;top.after(c)}}
   // upload guideline modal
   acts.upOpen=()=>{$('#upBody').innerHTML=`<div class="small muted" style="margin-bottom:10px">Add the documents you get from lenders: underwriting guides, income worksheets, rate sheets, bulletins. Loni extracts the rules; you confirm each one before it is used on your files. You can also forward lender emails to lenders+mary@inbox.secondlook.example.</div>
@@ -4082,7 +4399,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
     const oth=[['Cash-out refinance','−0.500'],['Loan amount above $1M','−0.250'],['Condo','−0.250'],['2–4 units','−0.375'],['Interest-only','−0.375'],['State tier 2 (NJ, NY)','−0.125']].concat(t==='dscr'?[['Prepayment penalty 5 years','+0.750'],['Prepayment penalty 3 years','+0.375'],['No prepayment penalty','−1.000'],['DSCR below 1.00','−0.750']]:[['DTI above 45%','−0.250']]);
     const srcs=PSRC[k]||[];
     return `<div class="ptabs">${d.progs.map((q,i)=>`<button data-pc="${k}:${i}" class="${i===pi?'on':''}">${q[0]}</button>`).join('')}</div>
-      <div class="srcs"><span>⇩ ${srcs[0]}</span><span>⇩ ${srcs[1]}</span><span class="off">⇄ ${srcs[2]}</span><span>Guide ${p[1].split(' ·')[0]} · rate sheet effective today · last checked ${p[2]}</span></div>
+      <div class="srcs"><span>⇩ ${srcs[0]}</span><span>⇩ ${srcs[1]}</span><span class="off">⇄ ${srcs[2]}</span><span>Guide ${p[1].split(' ·')[0]} · rate sheet effective today · last checked ${p[2]}</span>${confTag(k)}</div>
       <div class="pcols"><div><h4>Eligibility · maximum LTV by score × loan amount (purchase)</h4><table class="pgrid"><tr><th>Loan amount</th><th>≥ 720</th><th>700–719</th><th>680–699</th><th>660–679</th></tr>${elig}</table>
         <h4 style="margin-top:12px">${t==='dscr'?'Property cash flow rules':'Income rules'}</h4>${inc.map(r=>`<div class="kvr" style="display:flex;justify-content:space-between;font-size:12.5px;padding:5px 0;border-bottom:1px solid #F4EEF4"><span class="muted">${r[0]}</span><b style="text-align:right;max-width:60%">${r[1]}</b></div>`).join('')}</div>
       <div><h4>Base rate and price by lock period</h4><table class="pgrid"><tr><th>Rate</th><th>30-day</th><th>45-day</th><th>60-day</th></tr>${base}</table>
@@ -4093,7 +4410,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   // catalog view for lenders not on the panel
   function catalogLender(k){const d=LD[k];if(!d)return;curLender=k;const rules=(typeof GR!=='undefined'?GR.filter(r=>r[0]===k):[]);
     $('#lcBody').innerHTML=`<div class="canvas-head"><div><h1>${d.n}</h1><div class="sub">Shared catalog · not on your panel</div></div><div class="sp"></div><button class="btn" data-act="lcAdd">Request to add to the panel</button><button class="ghost" data-act="lenders">‹ All lenders</button></div>
-      <div class="catban"><strong>Catalog view.</strong> Published guidelines only. Pricing, compensation, your notes and setup appear once the lender is on your panel (the owner approves the request).</div>
+      <div class="catban"><strong>Catalog view.</strong> Published guidelines only. Pricing, compensation, your notes and setup appear once the lender is on your panel (the administrator approves the request).</div>
       <div class="card"><h2>Published programs</h2><table class="pkg"><tr><th>Program</th><th>Guideline on file</th><th>Updated</th><th>Source</th></tr>${d.progs.map(p=>`<tr><td>${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3]}</td></tr>`).join('')}</table></div>
       <div class="card"><h2>Published rules on file</h2>${rules.length?rules.map(r=>`<div class="gsr"><div class="q">${r[3]}</div><div class="meta"><span>§ ${r[1]}</span><span>${r[2]}</span><span class="unc">◆ Catalog only · not confirmed by your brokerage</span></div></div>`).join(''):'<div class="muted small">No rules on file yet.</div>'}</div>
       <div class="card"><h2>Where it came up on your files</h2><ul class="chk">${d.files.map(f=>`<li><span class="i ok">•</span><span><strong>${f[0]}</strong> · ${f[1]} · ${f[2]}</span></li>`).join('')}</ul><div class="small muted" style="margin-top:6px">Account executive (from the catalog): ${d.ae}</div></div>`;
@@ -4102,7 +4419,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
     const c=document.createElement('div');c.className='card';c.id='lcPrice';c.innerHTML=`<div class="hrow"><h2>Pricing card · Loni's canonical view of ${LD[k].n.split(' ')[0]}'s guidelines and pricing</h2><span class="sp"></span><button class="ghost" data-act="upOpen">⇪ Import PDF or Excel</button></div><div id="lcPriceB">${priceCard(k,0)}</div>`;
     const top=document.querySelector('#lcBody .lc-top');const after=top&&top.nextElementSibling;(after||top).after(c)}}
   document.addEventListener('click',e=>{const b=e.target.closest('[data-pc]');if(!b)return;const [k,i]=b.dataset.pc.split(':');$('#lcPriceB').innerHTML=priceCard(k,+i)});
-  acts.lcAdd=acts.lcAdd||(()=>toast('Request sent to the owner for approval'));
+  acts.lcAdd=acts.lcAdd||(()=>toast('Request sent to the administrator for approval'));
   // ---- income by lender: detailed calculation view ----
   const INC={
     marquez:{who:'Elena Marquez · graphic designer · service business · 12 months of business statements',stated:21000,months:12,own:100,biz:'Service business',staff:'None',
@@ -4165,7 +4482,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   const pmt=(L,r)=>{const i=r/1200,n=360;return L*i/(1-Math.pow(1+i,-n))};
   acts.optOpen=()=>{const L=680000,dn=170000,cc=14800;const O=[['Lowest interest rate','Harborline · Pro Earner 12',7.125,1.0,'Needs a credit score exception (698 vs 700)'],['Lowest points and fees','Crestview · Bank Statement Select',7.375,0,'Eligible as is'],['Lowest rate without risky features','Summit Ridge · Flex BS',7.250,.5,'Needs a letter for the Oct 14 deposit']];
     const row=(l,f)=>`<div class="rl">${l}</div>${O.map(o=>`<div class="v">${f(o)}</div>`).join('')}`;
-    $('#optBody').innerHTML=`<div class="small muted" style="margin-bottom:10px">Prepared for Elena Marquez · $850,000 purchase, $680,000 loan · by <span class="uname-sig"></span>, Pacific Brokerage, NMLS #000000 · ${new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}</div>
+    $('#optBody').innerHTML=`<div class="small muted" style="margin-bottom:10px" data-noshift>Prepared for Elena Marquez · $850,000 purchase, $680,000 loan · by <span class="uname-sig"></span>, Pacific Brokerage, NMLS #000000 · ${new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}</div>
       <div class="optg"><div class="h"></div>${O.map((o,i)=>`<div class="h">Option ${'ABC'[i]} · ${o[0]}<small>${o[1]}</small></div>`).join('')}
         ${row('Interest rate*',o=>o[2].toFixed(3)+'%')}${row('Monthly principal and interest',o=>money(pmt(L,o[2])))}${row('Discount points',o=>o[3].toFixed(2))}${row('Points in dollars',o=>money(L*o[3]/100))}${row('Est. cash to close',o=>money(dn+cc+L*o[3]/100))}${row('Loan type',o=>'30-year fixed · fully amortizing')}${row('Prepayment penalty',o=>'None')}${row('Still needed',o=>`<span class="na">${o[4]}</span>`)}</div>
       <div class="small muted" style="margin-top:6px">*Indicative, 30-day lock, not a rate lock. Conventional (agency) financing is not available today: the 2025 tax return supports $8,000 a month, a 78% DTI.</div>
@@ -4187,7 +4504,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   function pfLoad(){let d={};try{d=JSON.parse(localStorage.getItem(PFK)||'{}')}catch(e){}pfIds.forEach(i=>{if(d[i]!==undefined)$('#'+i).value=d[i]});pfChk.forEach(i=>{if(d[i]!==undefined)$('#'+i).checked=d[i]});
     if(!$('#pfFirst').value)$('#pfFirst').value=(typeof USER!=='undefined'&&USER)?USER:'';if(!localStorage.getItem(PFK))$('#pfEmail').value=(($('#pfFirst').value||'you').toLowerCase().replace(/[^a-z]/g,''))+'@pacificbrokerage.example';$('#pfFwd').value='lenders+'+(($('#pfFirst').value||'you').toLowerCase().replace(/[^a-z]/g,''))+'@inbox.secondlook.example';
     $('#pfTheme').value=document.body.classList.contains('dark')?'dark':'light';
-    const lo=($('#roleChip')||{}).textContent==='Loan officer';['pfOrg','pfOrgN'].forEach(i=>$('#'+i).disabled=lo);$('#pfOwnNote').textContent=lo?'· set by the owner':'· you can edit (owner)';pfSig()}
+    const lo=($('#roleChip')||{}).textContent==='Loan officer';['pfOrg','pfOrgN'].forEach(i=>$('#'+i).disabled=lo);$('#pfOwnNote').textContent=lo?'· set by the administrator':'· you can edit (administrator)';pfSig()}
   acts.profile=()=>{$('#userMenu').hidden=true;showView('profile');pfLoad();say('Your profile: name, contact details, emails and preferences. Loni uses them in your drafts, your signature and your morning briefing.')};
   $('#v-profile').addEventListener('input',pfSig);
   acts.pfSave=()=>{const d={};pfIds.forEach(i=>d[i]=$('#'+i).value);pfChk.forEach(i=>d[i]=$('#'+i).checked);try{localStorage.setItem(PFK,JSON.stringify(d))}catch(e){}
@@ -4206,7 +4523,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
     const d=document.createElement('div');d.className='cmtab';d.innerHTML=`<div><div class="small muted">Calculation method · ${c.gen?'generic, not confirmed for this lender':'this lender\'s own'}</div><strong>${c.lab}</strong><div class="small muted">${c.src}</div></div><span class="sp"></span><a href="#" class="btn sec" data-cm="${k}">See the calculation</a>`;(h||pane.firstElementChild).after(d)})}
   const CUSH={dscr:[.25,'0.25 of DSCR'],ltv:[10,'10 points of LTV'],fico:[80,'80 points of credit score'],dti:[10,'10 points of DTI'],res:[6,'6 months of reserves']};
   // [limit name, type, file value, limit value, direction: 1 = file must be above, -1 = below]
-  const RLX={
+  const RLX=window.__RLX={
     'chen:ng':['Northgate Capital · DSCR Select',[['Minimum DSCR','dscr',1.06,1.00,1],['Maximum LTV','ltv',70.1,75,-1],['Minimum credit score','fico',761,680,1]]],
     'chen:hb':['Harborline Mortgage · DSCR 1.0',[['Minimum DSCR (today)','dscr',1.06,1.00,1],['Maximum LTV','ltv',70.1,75,-1],['Minimum credit score','fico',761,660,1]],'From Dec 1 the minimum DSCR is 1.10: Chen would be outside unless locked before.'],
     'chen:cv':['Crestview Lending · Investor DSCR',[['Minimum DSCR','dscr',1.06,1.00,1],['Maximum LTV','ltv',70.1,75,-1],['Minimum credit score','fico',761,700,1]],'Provisional: Crestview also needs a lease on unit B.'],
@@ -4219,10 +4536,11 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
     'mq:pacific':['Pacific Arch · Prime BS 12',[['Minimum credit score for this LTV','fico',698,700,1],['Maximum DTI','dti',41.1,43,-1],['Statements required','res',12,24,1]],'Outside: needs 24 months of statements and a 700 score.']};
   const lc1=t=>t.charAt(0).toLowerCase()+t.slice(1);
   function rlComp(r){const [n,t,f,l,dir]=r;const gap=dir>0?f-l:l-f;const out=gap<0;const sc=out?0:Math.min(100,Math.round(gap/CUSH[t][0]*100));return {n,t,f,l,gap,out,sc}}
+  const RLC={ltv:'At maximum LTV · no appraisal cushion at this loan amount',dti:'At maximum DTI · no room for a new debt',fico:'At the minimum credit score',dscr:'At the minimum DSCR · no room for a lower rent',res:'At the minimum reserves'};
   function rlScore(key){const c=RLX[key][1].map(rlComp);const out=c.some(x=>x.out);const m=c.reduce((a,b)=>b.sc<a.sc?b:a);return {out,sc:out?0:m.sc,tight:out?c.find(x=>x.out):m,c}}
   const fmtv=(t,v)=>t==='dscr'?v.toFixed(2):t==='fico'?Math.round(v):t==='res'?v+' mo':v+'%';
   function rlMeter(key){const r=rlScore(key);if(r.out)return `<span class="room no"><i style="width:0"></i></span><b class="rv">Outside</b><span class="small muted">${r.tight.n}</span> <a href="#" class="rli" data-rl="${key}" title="How Room left is calculated">ⓘ</a>`;
-    const cls=r.sc>=60?'':r.sc>0?'warn':'no';return `<span class="room ${cls}"><i style="width:${Math.max(r.sc,2)}%"></i></span><b class="rv">${r.sc}</b><span class="small muted">${r.sc===0?'At the limit: ':'Tightest: '}${lc1(r.tight.n)}</span> <a href="#" class="rli" data-rl="${key}" title="How Room left is calculated">ⓘ</a>`}
+    const cls=r.sc>=60?'':'warn';if(r.sc===0){const others=r.c.filter(x=>x!==r.tight).every(x=>!x.out);return `<span class="room warn"><i style="width:2%"></i></span><b class="rv lim">At the limit</b><span class="small muted">${RLC[r.tight.t]||lc1(r.tight.n)}${others?' · other checked limits met':''}</span> <a href="#" class="rli" data-rl="${key}" title="How Room left is calculated">ⓘ</a>`}return `<span class="room ${cls}"><i style="width:${Math.max(r.sc,2)}%"></i></span><b class="rv">${r.sc}</b><span class="small muted">Tightest: ${lc1(r.tight.n)}</span> <a href="#" class="rli" data-rl="${key}" title="How Room left is calculated">ⓘ</a>`}
   paintFit=function(){$$('#v-chen tr[data-row]').forEach(tr=>{const k=tr.dataset.row;if(!RLX['chen:'+k])return;let td=tr.querySelector('td.fitc');if(!td){td=document.createElement('td');td.className='fitc rcell';tr.children[1].after(td)}td.innerHTML=rlMeter('chen:'+k);
       if(!tr.querySelector('td.dtm')){const d=document.createElement('td');d.className='dtm';d.innerHTML=`<strong>${DTM[k][0]}</strong><br><span class="small muted">${DTM[k][1]}</span>`;td.after(d)}
       if(RC[k]&&!tr.querySelector('.rulecite')){const w=tr.querySelector('.why');if(w)w.insertAdjacentHTML('beforeend',`<span class="rulecite">Rule: ${RC[k][0]} · <span class="cl">${RC[k][1]}</span></span>`)}})};
@@ -4231,7 +4549,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
    const row=[...$$('#v-file .cmp tr')].find(t=>/Room left/.test(t.textContent));if(row){['crestview','harborline','summit','pacific'].forEach((k,i)=>{row.children[i+1].className='rcell';row.children[i+1].innerHTML=rlMeter('mq:'+k)});row.children[0].insertAdjacentHTML('beforeend',' <a href="#" class="rli" data-rl="info">ⓘ</a>')}}
   function rlOpen(key){let h=`<p style="margin:0 0 10px"><strong>Room left</strong> shows how far the file sits inside a lender's limits, from 0 to 100. It is rule-based: no prediction, no lender preference and never your compensation. It answers <em>"how close to the edge is this file?"</em>; a file at 0 is still eligible, but any change (a lower appraisal, a new debt) can push it out.</p>
       <div class="small" style="margin-bottom:6px"><strong>How it's calculated</strong></div><ol class="small" style="margin:0 0 10px;padding-left:18px"><li>For each hard limit, the room left is the distance between the file and the limit.</li><li>That distance is scored against a full cushion: ${Object.values(CUSH).map(c=>c[1]).join(' · ')}. A full cushion or more scores 100.</li><li>The meter shows the <strong>tightest limit</strong>: the lowest of the scores. Over any limit shows <strong>Outside</strong>.</li></ol>
-      <div class="small muted">Colors: green 60–100 · amber 1–59 · red 0 or outside. Ranking stays by borrower cost; Room left is shown beside it, not used to order.</div>`;
+      <div class="small muted">Colors: green 60–100 · amber 0–59 (0 shows "At the limit": still eligible, no cushion) · red only when outside a limit. Ranking stays by borrower cost; Room left is shown beside it, not used to order.</div>`;
     if(key!=='info'){const [name,lim,note]=RLX[key];const r=rlScore(key);
       h+=`<h3 style="margin:14px 0 6px;font-size:14px">${name} · ${r.out?'Outside':r.sc}</h3><table class="pkg"><tr><th>Limit</th><th>File</th><th>Limit</th><th>Room</th><th>Score</th></tr>${r.c.map(x=>`<tr${x===r.tight?' style="background:#FBF4F9;font-weight:600"':''}><td>${x.n}</td><td>${fmtv(x.t,x.f)}</td><td>${fmtv(x.t,x.l)}</td><td>${x.out?'over by '+fmtv(x.t,+Math.abs(x.gap).toFixed(2)).replace(' mo',' mo'):(x.t==='dscr'?x.gap.toFixed(2):x.t==='fico'?Math.round(x.gap)+' pts':x.t==='res'?x.gap.toFixed(1)+' mo':x.gap.toFixed(1)+' pts')}</td><td>${x.out?'Outside':x.sc}</td></tr>`).join('')}</table>
         <div class="small" style="margin-top:8px">${r.out?'Outside on: <strong>'+lc1(r.tight.n)+'</strong>.':'Meter = the tightest limit: <strong>'+lc1(r.tight.n)+'</strong> ('+r.sc+').'} ${note||''}</div>`}
@@ -4239,10 +4557,239 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   document.addEventListener('click',e=>{const a=e.target.closest('[data-rl]');if(!a)return;e.preventDefault();rlOpen(a.dataset.rl)});
   acts.rlClose=()=>{$('#rlM').hidden=true};
 
+  // ---- datesFollowToday: the sample data was written as if today were Wed Nov 25, 2026; every date shifts by the gap to the real today ----
+  {const ANCHOR=new Date(2026,10,25),T0=new Date();T0.setHours(0,0,0,0);const DD=Math.round((T0-ANCHOR)/864e5);
+   if(DD!==0){
+    const MS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],ML=['January','February','March','April','May','June','July','August','September','October','November','December'];
+    const WS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],WL=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    const mIdx=m=>{const k=m.slice(0,3).toLowerCase();return MS.findIndex(x=>x.toLowerCase()===k)};
+    const yearFor=(mi,d)=>{let best=2026,bd=1e12;[2025,2026,2027].forEach(y=>{const g=Math.abs(new Date(y,mi,d)-ANCHOR);if(g<bd){bd=g;best=y}});return best};
+    const add=(dt,n)=>{const x=new Date(dt);x.setDate(x.getDate()+n);return x};
+    const mOut=(orig,mi)=>orig.length>4&&orig!=='Sept'?ML[mi]:MS[mi];
+    // a month named alone moves with the month that contains the mockup's "today" day of month
+    const shiftMonth=(mi,y)=>{const x=add(new Date(y,mi,25),DD);return [x.getMonth(),x.getFullYear()]};
+    const MN='(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)';
+    const RE_DATE=new RegExp('\\b(?:(Sun|Mon|Tue|Wed|Thu|Fri|Sat)(day|sday|nesday|rsday|urday)?,?\\s+)?'+MN+'\\.?\\s+(\\d{1,2})(?!\\d)(?:(,?\\s+)(20\\d\\d))?\\b','g');
+    const RE_MY=new RegExp('\\b'+MN+'(\\s+)(20\\d\\d)\\b','g');
+    const RE_MO=new RegExp('\\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\b(?!\\.?\\s*\\d)','g');
+    function shiftText(t){if(!/[A-Z][a-z]/.test(t))return t;const mark=[];t=t.replace(/\bDel Mar\b/g,()=>{mark.push('Del Mar');return '\u0001'+(mark.length-1)+'\u0002'});
+      t=t.replace(RE_DATE,(all,wd,wsuf,mo,day,sep,yr)=>{const mi=mIdx(mo);if(mi<0)return all;const d=+day;if(d<1||d>31)return all;const y=yr?+yr:yearFor(mi,d);const x=add(new Date(y,mi,d),DD);
+        let o=(wd?((wsuf?WL:WS)[x.getDay()]+(all.slice(wd.length+(wsuf||'').length).match(/^,?\s+/)||[''])[0]):'')+mOut(mo,x.getMonth())+' '+x.getDate()+(yr?(sep||', ')+x.getFullYear():'');mark.push(o);return '\u0001'+(mark.length-1)+'\u0002'});
+      if(/statement/i.test(t))return t.replace(/\u0001(\d+)\u0002/g,(a,i)=>mark[+i]); // statement periods lag a month: keep their month labels
+      t=t.replace(RE_MY,(all,mo,sp,yr)=>{const mi=mIdx(mo);if(mi<0)return all;const [m2,y2]=shiftMonth(mi,+yr);mark.push(mOut(mo,m2)+sp+y2);return '\u0001'+(mark.length-1)+'\u0002'});
+      t=t.replace(RE_MO,(all,mo)=>{const mi=mIdx(mo);if(mi<0)return all;const [m2]=shiftMonth(mi,yearFor(mi,25));return mOut(mo,m2)});
+      return t.replace(/\u0001(\d+)\u0002/g,(a,i)=>mark[+i])}
+    const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA']);
+    const DONE=new WeakSet(),DONEA=new WeakSet();
+    function shiftNode(n){if(n.nodeType===3){if(DONE.has(n))return;DONE.add(n);if(n.parentElement&&n.parentElement.closest('[data-noshift],script,style,textarea'))return;const v=n.data,w=shiftText(v);if(w!==v)n.data=w;return}
+      if(n.nodeType!==1||n.closest('[data-noshift]'))return;if(SKIP.has(n.tagName))return;
+      if(!DONEA.has(n)){DONEA.add(n);['title','aria-label','placeholder'].forEach(a=>{const v=n.getAttribute&&n.getAttribute(a);if(v){const w=shiftText(v);if(w!==v)n.setAttribute(a,w)}})}
+      const tw=document.createTreeWalker(n,NodeFilter.SHOW_TEXT);const list=[];while(tw.nextNode())list.push(tw.currentNode);list.forEach(shiftNode)}
+    shiftNode(document.body);
+    new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(shiftNode))).observe(document.body,{childList:true,subtree:true});
+    window.__dateShift=DD}}
+
+
+  // ================= v0.38 part A =================
+  // ---- contact details (read-only, synced from the POS and the CRM) ----
+  let ctCur=null;
+  const CT={
+    Marquez:{b:'Elena Marquez',co:'—',cell:'(555) 010-3141',home:'—',email:'elena.marquez@mail.example',addr:'418 Juniper St, Apt 3, San Diego, CA 92101',pref:'Email',best:'Weekdays after 6 PM',crm:'2 min ago'},
+    Nguyen:{b:'Minh Nguyen',co:'—',cell:'(555) 010-3152',home:'(555) 010-3153',email:'minh.nguyen@mail.example',addr:'2730 Highland Ave, National City, CA 91950',pref:'Text message',best:'Lunch hour',crm:'2 min ago'},
+    Brooks:{b:'Daniel Brooks',co:'Tara Brooks',cell:'(555) 010-3164',home:'—',email:'daniel.brooks@mail.example',addr:'1190 Valley Pkwy, Escondido, CA 92025',pref:'Phone call',best:'Early mornings',crm:null},
+    Chen:{b:'Wei Chen',co:'—',cell:'(555) 010-3175',home:'—',email:'wei.chen@mail.example',addr:'7425 Lake Murray Blvd, La Mesa, CA 91942',pref:'Email',best:'Any time',crm:'2 min ago'},
+    Haddad:{b:'Samir Haddad',co:'—',cell:'(555) 010-3186',home:'(555) 010-3187',email:'samir.haddad@mail.example',addr:'2214 Larkspur Way, Santee, CA 92071',pref:'Text message',best:'Mornings before 10 AM (the restaurant opens at 11)',crm:'2 min ago'},
+    Patel:{b:'Ravi Patel',co:'Anika Patel',cell:'(555) 010-3197',home:'(555) 010-3198',email:'ravi.patel@mail.example',addr:'13050 Poway Rd, Poway, CA 92064',pref:'Email',best:'After clinic hours, 5–7 PM',crm:'2 min ago'},
+    Okafor:{b:'Grace Okafor',co:'—',cell:'(555) 010-3109',home:'—',email:'grace.okafor@mail.example',addr:'3320 Carlsbad Blvd, Carlsbad, CA 92008',pref:'Phone call',best:'Afternoons',crm:'1 hour ago'}};
+  function ctRow(k,v,copy){return `<div class="k">${k}</div><div class="v">${v}</div><div>${copy&&v!=='—'?`<button class="ghost" data-ctc="${v.replace(/"/g,'&quot;')}">Copy</button>`:''}</div>`}
+  function ctOpen(fn){const c=CT[fn];if(!c){toast('Open a file first');return}ctCur=fn;
+    $('#ctTitle').textContent='Contact details · '+fn;
+    $('#ctBody').innerHTML=`<div class="ctsync"><span>✓ POS · synced 2 min ago</span>${c.crm?`<span>✓ CRM · synced ${c.crm}</span>`:'<span class="off">CRM · not linked: this borrower isn\'t in your CRM yet</span>'}</div>
+      <div class="ctg">${ctRow('Borrower',c.b)}${ctRow('Co-borrower',c.co)}${ctRow('Cell phone',c.cell,1)}${ctRow('Home phone',c.home,1)}${ctRow('Email',c.email,1)}${ctRow('Mailing address',c.addr,1)}${ctRow('Prefers',c.pref)}${ctRow('Best time',c.best)}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn" data-act="ctDraft">Draft an email to ${c.b.split(' ')[0]}</button><button class="ghost" data-act="ctPos">Update in the POS ↗</button><button class="ghost" data-act="ctCrm">Update in the CRM ↗</button></div>
+      <div class="ctro">Read-only in Loni. Contact details come from the application in your POS and from your CRM; change them there and Loni picks them up at the next sync. Second Look stores them to address your drafts. Sample data, fictional.</div>
+      <span class="inline-ids">SL-I-162 · D-028</span>`;
+    $('#ctM').hidden=false}
+  acts.ctOpen=()=>ctOpen(curFile);
+  acts.ctClose=()=>{$('#ctM').hidden=true};
+  acts.ctPos=()=>toast('Opens this borrower in your POS (mockup)');
+  acts.ctCrm=()=>toast('Opens this contact in your CRM (mockup)');
+  acts.ctDraft=()=>{const fn=ctCur||curFile,c=CT[fn];$('#ctM').hidden=true;say(`Here is a blank draft for <strong>${c.b}</strong>, addressed from the contact card.<div class="draft"><div class="dh">Draft · email to ${c.b} &lt;${c.email}&gt; · you send it</div><strong>Subject:</strong> Your loan<br><br>Hi ${c.b.split(' ')[0]}, … ${USER||''}<div class="row"><button class="btn" data-act="openmail">Open in my email</button></div></div>`)};
+  $('#ctBody').addEventListener('click',e=>{const b=e.target.closest('[data-ctc]');if(!b)return;try{navigator.clipboard.writeText(b.dataset.ctc).then(()=>toast('Copied'),()=>toast('Copied (mockup)'))}catch(err){toast('Copied (mockup)')}});
+
+  // ---- history with this borrower (shown when a file opens, if any) ----
+  const HX={Haddad:{files:[['Jun 2023','Purchase of the Santee home · $472,000','12-month bank statement','Harborline','Funded in 21 days'],['May 2023','Same purchase, first submission','12-month bank statement','Summit Ridge','Declined: 4 months of reserves vs 6 required']],
+    notes:['Restaurant deposits needed letters of explanation in 2023: ask for them early.','Samir prefers text messages; his CPA answers within a day.']}};
+  const HXOFF={};
+  function paintHx(fn){const el=$('#hxAlert');const h=HX[fn];if(!el)return;if(!h||HXOFF[fn]){el.hidden=true;return}
+    el.innerHTML=`<div class="hxh"><span>↺</span><b>History with this borrower · ${h.files.length} earlier files</b><span class="small muted">Found in your brokerage's closed files</span><span class="sp" style="flex:1"></span><button class="ghost" data-act="hxHide">Hide</button></div>
+      <div class="tscroll"><table class="hist"><tr><th>When</th><th>File</th><th>Program</th><th>Lender</th><th>Outcome</th></tr>${h.files.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table></div>
+      <div class="hxn"><b>Your notes from then:</b> ${h.notes.join(' · ')}</div><span class="inline-ids">SL-I-163</span>`;el.hidden=false}
+  acts.hxHide=()=>{HXOFF[curFile]=true;$('#hxAlert').hidden=true;toast('Hidden for this session')};
+
+  // ---- broker notes (v0.39): observation → possible implication → verified treatment ----
+  const NOTES=[];
+  const PROT=/\b(health|medical|illness|sick|cancer|pregnan|baby|divorc|separated|religio|church|mosque|temple|disab|married|wife|husband|child|children|kids|age \d|elderly|race|ethnic)/i;
+  const BIZ=/(client|invoice|contract|prepay|payment for|business income|retainer|customer|project|brand work)/i;
+  const PER=/(personal|own account|between (?:her|his|my|their) accounts|gift|family|parents|relative|loan from|refund|savings)/i;
+  function bnKind(t){const wire=/(46,?200|studio nine)/i.test(t)||/\b(oct(?:ober)?)\b[^.]*\b(wire|deposit)\b|\b(wire|deposit)\b[^.]*\b(oct(?:ober)?)\b/i.test(t);
+    if(wire){const b=BIZ.test(t),p=PER.test(t);return b&&!p?'wireBiz':p&&!b?'wirePers':'wireAsk'}
+    if(/\b(wire|deposit|transfer|zelle)\b/i.test(t))return 'depAsk';
+    if(/condition|appraisal|escrow|title|closing/i.test(t))return 'cond';return 'story'}
+  const WHERE={story:'Borrower story',cond:'Conditions',wireBiz:'Income · Oct 14 wire',wirePers:'Income · Oct 14 wire',wireAsk:'Income · Oct 14 wire',depAsk:'Income · deposit not identified'};
+  function bnImpl(n){const cv0=dtiOf('crestview',true),cv1=dtiOf('crestview',false),sr0=dtiOf('summit',true),sr1=dtiOf('summit',false);
+    if(n.k==='wireAsk')return '<div class="prop"><b>No implication proposed.</b> The note mentions the Oct 14 wire but not whether it was business or personal income. Say which, and Loni proposes what it would change.</div>';
+    if(n.k==='depAsk')return '<div class="prop"><b>No implication proposed.</b> Which deposit? Add its date or amount so Loni can tie the note to a transaction.</div>';
+    if(n.k!=='wireBiz'&&n.k!=='wirePers')return '';
+    const biz=n.k==='wireBiz';
+    const what=biz?`<b>Possible implication</b> · Oct 14 wire, $46,200, Studio Nine LLC · Summit Ridge rule: a deposit over 50% of the monthly average counts only with proof of its business source. With the signed client contract, Summit Ridge could count it: DTI ${pct(sr0)} vs 45% max. Crestview already counts it (invoice on file).`
+      :`<b>Possible implication</b> · Oct 14 wire, $46,200 · if it is personal, lenders exclude it: average deposits ${money(avgOf(true))} → ${money(avgOf(false))}; Crestview DTI ${pct(cv0)} → ${pct(cv1)} (limit 50%, still eligible); Summit Ridge ${pct(sr0)} → ${pct(sr1)} (over its 45% limit).`;
+    const ev=biz?'the signed client contract, uploaded through the POS':'a short letter from Elena on the source of the wire, through the POS';
+    if(n.st==='proposed')return `<div class="prop">${what}<div class="small muted" style="margin-top:4px">Nothing changes until you confirm, then the evidence arrives.</div><div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap"><button class="btn" data-bn="ok" data-i="${n.i}">Confirm as my understanding</button><button class="ghost" data-bn="no" data-i="${n.i}">Dismiss</button></div></div>`;
+    if(n.st==='confirmed')return `<div class="prop">${what}<div style="margin-top:6px"><b>Confirmed by you · not verified · not confirmed by the lender.</b> Evidence needed: ${ev}.</div><div style="margin-top:6px"><button class="ghost" data-bn="ev" data-i="${n.i}">Evidence received in the POS (mockup)</button></div></div>`;
+    if(n.st==='applied')return n.rc;if(n.st==='dismissed')return '<div class="prop muted">Proposal dismissed · kept as an observation.</div>';return ''}
+  function bnPaint(){const el=$('#bnList');if(!el)return;
+    el.innerHTML=NOTES.length?NOTES.map(n=>{const s2=n.k.startsWith('wire')&&n.k!=='wireAsk'?(n.st==='proposed'?'proposed':n.st==='confirmed'?'confirmed by you':n.st==='applied'?'confirmed by you':n.st==='dismissed'?'dismissed':'—'):'—';
+      const s3=n.st==='applied'?'applied after evidence · lender still decides':'not applied';
+      return `<div class="bn"><div class="bt" data-noshift>${n.t}</div><div class="bm"><span class="where">Filed in: ${WHERE[n.k]}</span><span class="muted">${n.by} · ${n.when}</span><span style="flex:1"></span>${n.k==='story'&&!n.prot?`<button class="ghost" data-bn="vis" data-i="${n.i}">${n.cl?'✓ In the cover letter':'Internal · include in the cover letter'}</button>`:'<span class="muted">Internal</span>'}</div>
+      <div class="stg"><span class="on">1 · Observation saved</span><span class="${s2!=='—'?'on':''}">2 · Implication: ${s2}</span><span class="${n.st==='applied'?'on':''}">3 · Treatment: ${s3}</span></div>
+      ${n.prot?'<div class="warn">◆ Possible personal details (health, family or similar), found by a simple check: flagged for your review. This note can\'t go into the cover letter; check any wording you write for the lender yourself.</div>':''}${bnImpl(n)}</div>`}).join(''):'<div class="small muted">No notes yet.</div>';
+    const cl=NOTES.filter(n=>n.cl&&!n.prot);const c=$('#clCtx');if(c){c.hidden=!cl.length;$('#clCtxT').innerHTML=cl.map(n=>n.t).join(' ')}}
+  function bnAdd(t){t=(t||'').trim().replace(/[<>]/g,'');if(!t){toast('Write a note first');return}
+    const k=bnKind(t),n={i:NOTES.length,t,k,prot:PROT.test(t),cl:false,st:(k==='wireBiz'||k==='wirePers')?'proposed':'saved',by:USER||'You',when:'just now'};NOTES.push(n);bnPaint();
+    let m=`Saved your observation on <strong>Marquez</strong>, filed in <strong>${WHERE[k]}</strong>, internal.`;
+    if(n.prot)m+=' It may contain personal details, so it stays out of the cover letter.';
+    else if(k==='story')m+=' It supports the file: include it in Crestview\'s cover letter?<div class="chips"><button class="chip rec" data-act="bnLast">★ Include in the cover letter</button></div>';
+    if(k==='wireBiz'||k==='wirePers')m+=' It concerns the Oct 14 wire, so I added a <strong>possible implication</strong> on the note. Nothing changes until you confirm and the evidence arrives.';
+    if(k==='wireAsk')m+=' Was the Oct 14 wire business or personal income? I won\'t propose anything until that\'s clear.';
+    if(k==='depAsk')m+=' Which deposit is it about? Give me the date or amount.';
+    say(m);return n}
+  acts.bnAdd=()=>{const v=$('#bnIn').value;bnAdd(v);$('#bnIn').value=''};
+  acts.bnLast=()=>{const n=NOTES[NOTES.length-1];if(n&&n.k==='story'&&!n.prot){n.cl=true;bnPaint();toast('Added to the cover letter (Package & submit)')}};
+  function bnApply(n){if(n.k==='wireBiz'){const d0=dtiOf('summit',true);WIRE_OK=true;recalc();
+      n.rc=receipt({c:'Oct 14 wire ($46,200) counted as business income at Summit Ridge · evidence: signed client contract, in the POS',a:`Summit Ridge: Data needed → ${$('[data-live="st-summit"]').textContent.replace(/^[✓✕…]\s*/,'')}, DTI ${pct(d0)} (limit 45%) · Crestview and others: no change · ranking: Crestview stays recommended`,s:'Summit Ridge underwriter\'s decision (confirmed by you and evidenced, not by the lender)',p:'Crestview package not affected'})}
+    else{const c0=dtiOf('crestview',true);dep.big=false;const sw=document.querySelector('.switch[data-dep="big"]');if(sw){sw.classList.remove('on');const l=sw.parentElement.children[2];if(l)l.textContent='Excluded'}recalc();
+      n.rc=receipt({c:'Oct 14 wire ($46,200) excluded from income · evidence: Elena\'s letter, in the POS',a:`Average deposits ${money(avgOf(true))} → ${money(avgOf(false))} · Crestview DTI ${pct(c0)} → ${pct(dtiOf('crestview',false))} (still under 50%) · Summit Ridge: ${$('[data-live="st-summit"]').textContent.replace(/^[✓✕…]\s*/,'')} · ranking: Crestview stays recommended`,s:'Crestview underwriter\'s review',p:'<b>Crestview package needs refresh</b>: the cover letter still counts the wire as business income'});
+      const ps=$('#pkgStale');if(ps){ps.hidden=false;ps.innerHTML='<b>Needs refresh.</b> The Oct 14 wire is now excluded from income (Elena\'s letter): the cover letter and the income figures below were built before that change. <button class="ghost" data-act="pkgRefresh">Refresh the package</button>'}}
+    n.st='applied';bnPaint();say('Applied, with evidence on file: '+n.rc)}
+  acts.pkgRefresh=()=>{const ps=$('#pkgStale');if(ps)ps.hidden=true;toast('Package rebuilt with the wire excluded (mockup)')};
+  document.addEventListener('click',e=>{const x=e.target.closest('[data-bnx]');if(x){e.preventDefault();$('#bnIn').value=x.dataset.bnx;$('#bnIn').focus()}
+    const b=e.target.closest('[data-bn]');if(!b)return;const n=NOTES[+b.dataset.i];if(!n)return;
+    if(b.dataset.bn==='vis'){n.cl=!n.cl;toast(n.cl?'Included in the cover letter':'Back to internal')}
+    if(b.dataset.bn==='ok'){n.st='confirmed';say('Noted as <strong>your understanding</strong>, not verified and not confirmed by the lender. Nothing changes until the evidence arrives through the POS.')}
+    if(b.dataset.bn==='no'){n.st='dismissed';toast('Proposal dismissed · kept as an observation')}
+    if(b.dataset.bn==='ev'){bnApply(n);return}
+    bnPaint()});
+  bnPaint();
+
+  // ---- chat intents: notes and contact details ----
+  document.addEventListener('submit',e=>{if(e.target.id!=='composer')return;const v=$('#ask').value.trim();const t=v.toLowerCase();
+    let hit=null;
+    const nm=t.match(/^(?:add a )?note(?: for marquez)?\s*[:\-]\s*(.+)/i)||v.match(/^(?:add a )?note(?: for marquez)?\s*[:\-]\s*(.+)/i);
+    if(nm){hit=()=>{if(curFile!=='Marquez'){say('Notes work on every file in the product; in this mockup the demo is on <strong>Marquez</strong>. I\'ve added it there.')}bnAdd(v.replace(/^(?:add a )?note(?: for marquez)?\s*[:\-]\s*/i,''))}}
+    const cm=t.match(/contact (?:details|info)|phone number|email address/);
+    if(cm){const who=['marquez','nguyen','brooks','chen','haddad','patel','okafor'].find(n=>t.includes(n));hit=()=>{const fn=who?who[0].toUpperCase()+who.slice(1):curFile;if(!CT[fn]){say('Which borrower? Open a file or name it, e.g. "show Haddad\'s contact details".');return}ctOpen(fn);say(`Here are <strong>${fn}</strong>'s contact details, synced from the POS and the CRM. They're read-only here: change them in those systems.`)}}
+    if(!hit)return;e.preventDefault();e.stopImmediatePropagation();say(v.replace(/</g,'&lt;'),'me');$('#ask').value='';hit()},true);
+
+  // ================= v0.38 part B: agency track =================
+  VFILE.ngtrack='Nguyen';FULLV.Nguyen[2]='ngtrack';
+  function ngTab(k){$$('#ngTabs button').forEach(b=>b.classList.toggle('on',b.dataset.ng===k));$$('[data-ngp]').forEach(p=>p.hidden=p.dataset.ngp!==k);
+    STEPS.Nguyen='dsctttt';paintStepper('Nguyen','ngtrack');$$('.step').forEach((b,i)=>b.classList.toggle('viewing',k!=='03'&&i===+k-1));const pv=$('#ngPreview');if(pv)pv.hidden=k==='03'}
+  $('#ngTabs').addEventListener('click',e=>{const b=e.target.closest('[data-ng]');if(b)ngTab(b.dataset.ng)});
+  acts.ngTrack=()=>{FILES.find(f=>f[0]==='Nguyen')[2]='03 Pre-select';showView('ngtrack');ngTab('03');
+    say('Here are both tracks for <strong>Nguyen</strong> in one list, ranked by mortgage payments and points over 5 years. The agency path is <strong>worth testing</strong>: Larkmoor comes about $13,700 lower on payments and points, but it needs the $9,900 auto payoff, the tax returns aren\'t in the file yet, and only a new DU run can confirm it. Agency prices are indicative.<div class="chips"><button class="chip rec" data-act="ngCure">★ See the cure plan</button><button class="chip" data-act="ngOpt">Options sheet for Minh</button></div><span class="inline-ids">D-036 · VP-001</span>')};
+  acts.ngCure=()=>{showView('ngtrack');ngTab('05')};
+  acts.ngOpt=()=>{showView('ngtrack');ngTab('06');say('The options sheet covers both tracks: FHA has the lowest rate and no points, Larkmoor the lowest payments and points over 5 years (plus the $9,900 payoff), Crestview the best non-QM option. Show it to Minh before he chooses.')};
+  acts.ngCureDraft=()=>say('Here is the request. Minh\'s parents upload through his secure upload portal in the POS.<div class="draft"><div class="dh">Draft · email to Minh Nguyen · you send it</div><strong>Subject:</strong> Two documents for the gift from your parents<br><br>Hi Minh, to count the $66,000 gift, the lender needs a short signed gift letter from your parents and the bank statement showing the transfer. Please upload both in your secure upload portal. Thank you! '+(USER||'')+'<div class="row"><button class="btn" data-act="openmail">Open in my email</button></div></div>');
+  acts.ngDuRefer=()=>say('If DU still says <strong>Refer</strong> after the payoff and the gift letter, I\'d go back to the non-QM track: <strong>Crestview 1099 Select</strong> stays your pick from step 03 (7.375%, 0.5 pt), and the gift letter still applies. Nothing you did on the agency track is lost.<div class="chips"><button class="chip" data-act="ngTrack">Back to the comparison</button></div>');
+  const AG={larkmoor:{n:'Larkmoor Home Loans',p:'Fannie Mae and Freddie Mac conventional',ae:'Rosa Delgado · rosa.delgado@larkmoor.example · (555) 010-6610',ov:[['Minimum score','660 (Fannie Mae allows 620)'],['DTI','Up to 50% with DU or LPA approval'],['Gifts','Family gifts allowed, letter + transfer'],['Self-employed','2 years of tax returns; no 1-year option']],
+      pr:[['30-day lock','6.625% · 0.5 pt'],['45-day lock','6.750% · 0.5 pt'],['60-day lock','6.875% · 0.5 pt']],c:'1.50% · $2,000 min · $15,000 max',src:'Overlay matrix v2026.11 uploaded by you · rate sheet today 8:25'},
+    ridgefold:{n:'Ridgefold Mortgage',p:'FHA · Fannie Mae conventional',ae:'Tom Akers · tom.akers@ridgefold.example · (555) 010-6620',ov:[['FHA minimum score','640 (FHA allows 580)'],['Manual underwriting','Not accepted'],['DTI','As approved by DU or TOTAL'],['Condos','FHA-approved projects only']],
+      pr:[['30-day lock','6.125% · 0 pt (FHA)'],['45-day lock','6.250% · 0 pt'],['60-day lock','6.375% · 0 pt']],c:'1.25% · $1,800 min · $12,000 max',src:'Bulletin 26-09 · rate sheet today 8:10'},
+    brightmoor:{n:'Brightmoor Home Loans',p:'VA · Freddie Mac conventional',ae:'Nina Shah · nina.shah@brightmoor.example · (555) 010-6630',ov:[['Conventional DTI','45% maximum, whatever LPA says'],['VA minimum score','620'],['VA residual income','Checked by region'],['Investment property','Not offered']],
+      pr:[['30-day lock','6.500% · 0.25 pt (VA)'],['45-day lock','6.625% · 0.25 pt'],['60-day lock','6.750% · 0.25 pt']],c:'1.375% · $2,000 min · $14,000 max',src:'Second Look catalog · confirmed by Kevin Liu · rate sheet today 8:30'}};
+  function agOpen(k){const a=AG[k];$('#agTitle').textContent=a.n+' · agency lender';
+    $('#agBody').innerHTML=`<div class="small muted">${a.p} · AE ${a.ae}</div>
+      <div class="g2" style="margin-top:10px"><div><h4>Overlays · rules added on top of the agency</h4>${a.ov.map(r=>`<div class="kvr" style="display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:5px 0"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}</div>
+      <div><h4>Indicative pricing · 80% LTV, score 720+</h4>${a.pr.map(r=>`<div class="kvr" style="display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:5px 0"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}<div class="small muted" style="margin-top:6px">Agency loan-level price adjustments included. Indicative only.</div>
+      <h4 style="margin-top:10px">Your compensation</h4><div>${a.c}</div><div class="small muted">Set by the administrator. Never used to rank lenders.</div></div></div>
+      <div class="small muted" style="margin-top:10px">Source: ${a.src}</div>`;$('#agM').hidden=false}
+  acts.agClose=()=>{$('#agM').hidden=true};
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-ag]');if(a){e.preventDefault();agOpen(a.dataset.ag)}});
+  {const _np=acts.ngPre;acts.ngPre=()=>{_np();say('An agency path exists for Nguyen, so pre-select compares both tracks.<div class="chips"><button class="chip rec" data-act="ngTrack">★ Compare both tracks</button></div>')}}
+  SUG.nguyen=[['Compare both tracks','ngTrack'],['Go to pre-select','ngPre'],['Run the integrity check','ngRun']];
+  SUG.ngtrack=[['See the cure plan','ngCure'],['Options sheet for Minh','ngOpt'],['If DU still refers','ngDuRefer']];
+
+  // ================= v0.38 part C =================
+  function confTag(k){const c={crestview:['Rules confirmed','Pricing today'],harborline:['!Exception needed','Pricing today'],summit:['!Expense factor needs AE confirmation','Pricing today'],pacific:['Rules from guide','!Pricing a day old']}[k];return c?'<span style="margin-left:auto">'+c.map(x=>`<span class="tg ${x[0]==='!'?'w':'ok'}">${x.replace('!','')}</span>`).join('')+'</span>':''}
+  // honest uncertainty
+  acts.unAsk=()=>say('Here is the question for Dan Ortiz. When he answers, I\'ll update Summit Ridge and show you the numbers before and after.<div class="draft"><div class="dh">Draft · email to Dan Ortiz, Summit Ridge · you send it</div><strong>Subject:</strong> Expense factor for a service business (Flex BS)<br><br>Hi Dan, quick one on Flex BS: for a self-employed graphic designer (service business, no inventory), which expense factor do you apply to 12 months of business statements: 50%, or a lower service-business factor? No borrower details needed yet. Thanks! '+(USER||'')+'<div class="row"><button class="btn" data-act="openmail">Open in my email</button></div></div>');
+  acts.unOv=()=>{$('#unOvBox').hidden=!$('#unOvBox').hidden};
+  acts.unSave=()=>{const v=$('#unVal').value,w=$('#unWhy').value.trim().replace(/[<>]/g,'');if(!w){toast('Add a reason: Loni learns from it');$('#unWhy').focus();return}
+    const ef=parseInt(v)/100,old=L.summit.ef,i0=avgOf(dep.big)*(1-old),d0=dtiOf('summit',dep.big,old);L.summit.ef=ef;recalc();const i1=avgOf(dep.big)*(1-ef),d1=dtiOf('summit',dep.big,ef);
+    const st=$('[data-live="st-summit"]');const stt=st?st.textContent:'';
+    const r=receipt({c:`Summit Ridge expense factor ${Math.round(old*100)}% → ${v} · your override: “${w}”`,a:`Summit Ridge qualifying income ${money(i0)} → ${money(i1)} · DTI ${pct(d0)} → ${pct(d1)} (limit 45%) · status now: ${stt.replace(/^[✓✕…]\s*/,'')}${dep.big&&!WIRE_OK?' (still waits on the Oct 14 wire letter)':''} · other lenders: no change · ranking: Crestview stays recommended`,s:'Dan Ortiz (Summit Ridge AE) to confirm the factor · Loni keeps its 50% beside yours',p:'Crestview package not affected · no Summit Ridge package yet'});
+    $('#unsureOut').innerHTML=r+'<div style="margin-top:6px"><button class="ghost" data-act="unUndo">Undo override</button></div>';$('#unOvBox').hidden=true;
+    const sr=$('#srcSummit td:last-child');if(sr)sr.innerHTML=`<span class="tg w">Rule: your override ${v}, not confirmed by Summit</span><div class="tcons w">Income may change</div>`;
+    say('Override applied and recalculated: '+r)};
+  acts.unUndo=()=>{L.summit.ef=.5;recalc();$('#unsureOut').innerHTML='';const sr=$('#srcSummit td:last-child');if(sr)sr.innerHTML=SUMMIT_TAG;say('Override undone: Summit Ridge is back on the generic 50% factor, and every figure is recalculated.')};
+  // lender-choice record
+  acts.lcrConfirm=()=>{const t=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});$('#lcrSt').className='st ok';$('#lcrSt').textContent='✓ Confirmed';$('#lcrWhen').textContent='Crestview, confirmed by '+(USER||'you')+' today at '+t;
+    const o=$('#optSt');$('#lcrOpt').textContent=o&&/Reviewed/.test(o.textContent)?'reviewed with Elena today':'not reviewed with Elena yet';say('Lender-choice record confirmed and saved to the <strong>Marquez</strong> file with the options sheet: lenders considered, Crestview chosen, your reason, and the times.')};
+  acts.lcrPdf=()=>toast('Saved to the file as PDF (mockup)');
+  {const _os=acts.optShared;acts.optShared=()=>{_os();const e=$('#lcrOpt');if(e)e.textContent='reviewed with Elena today'}}
+  // pilot scorecard
+  acts.pilot=()=>{showView('intel');setTimeout(()=>{const c=$('#pscCard');if(c)c.scrollIntoView({behavior:'smooth',block:'start'})},60);say('Here is the pilot scorecard: time to a first credible option, files placed with the first lender, rework avoided, my accuracy and your overrides. Counts, not percentages, until there are enough files.')};
+  // Not yet pipeline
+  VT.notyet='◷ Not yet pipeline';
+  const NYD=[['Morales','Bank statement purchase · about $540,000','Milestone met: 12 months of business statements','Evidence: November statement, received Nov 24','Next: reassess in pre-select (score, DTI and reserves not rechecked yet)','Ready to reassess','ready'],
+    ['Fischer','Bank statement refinance · about $380,000','Milestone: credit score 680 (655 on Oct 30)','Evidence: card balances paid down, statement of Nov 18','Next check: rescore after the Dec 15 statement','Next check Dec 15','soon'],
+    ['Bennett','1099 purchase · about $410,000','Milestone: 24 months since a bankruptcy discharge (Crestview)','Evidence: discharge order, Mar 2025','Next check: Mar 2027, when 24 months are reached','Next check Mar 2027','wait'],
+    ['Ito','DSCR purchase · about $620,000','Milestone: 6 months of reserves','Evidence: 3.5 months on the Oct 31 statement','Next check: the next statement, early January','Next check: next statement','wait']];
+  function nyPaint(){$('#nyList').innerHTML=NYD.map(r=>`<div class="ny${r[6]==='ready'?' nyok':''}"><div class="top2"><span class="nm">${r[0]}</span><span class="sp" style="flex:1"></span><span class="st ${r[6]==='ready'?'ok':'need'}">${r[5]}</span></div><div class="small muted">${r[1]}</div><div class="need"><b>${r[2]}</b></div><div class="when">${r[3]}</div><div class="when"><b>${r[4]}</b></div><div class="row">${r[6]==='ready'?'<button class="btn" data-act="nyStart">Reassess in pre-select</button><button class="ghost" data-act="nyMorales">Draft a check-in</button>':'<button class="ghost" data-act="nyAlert">✓ Remind me at the next check</button>'}</div></div>`).join('')}
+  nyPaint();
+  acts.notyet=()=>{showView('notyet');say('Here is your <strong>Not yet</strong> pipeline: 4 borrowers who didn\'t qualify when they came to you. <strong>Morales</strong> is ready to reassess: her statement history is now complete. The others have a next check date.<div class="chips"><button class="chip rec" data-act="nyMorales">★ Draft a check-in for Morales</button><button class="chip" data-act="files">Open files</button></div><span class="inline-ids">SL-I-165</span>')};
+  acts.nyMorales=()=>say('Here is a check-in for Morales.<div class="draft"><div class="dh">Draft · text or email to Ana Morales · you send it</div>Hi Ana, with your November statement you now have the 12 months of business statements lenders ask for. Shall we take a fresh look at your home purchase this week? '+(USER||'')+'<div class="row"><button class="btn" data-act="openmail">Open in my email</button></div></div>');
+  acts.nyStart=()=>{acts.impOpen();toast('Start Morales from your POS: pre-select then reassesses score, DTI and reserves')};
+  acts.nyAlert=()=>toast('Reminder set: it shows in your briefing at the next check');
+  acts.nyAdd=()=>toast('Add a borrower from a file, the POS or the chat (mockup)');
+  // past-borrower watch
+  acts.pbw=()=>{showView('files');setTimeout(()=>{const c=$('#pbwCard');if(c)c.scrollIntoView({behavior:'smooth',block:'start'})},60);say('Past-borrower watch: <strong>Park</strong> could save about $307 a month with a refinance, and <strong>Delacroix</strong> could now move to an agency loan.')};
+  acts.pbwPark=()=>say('A short note for Park. No rate promise: a quote comes once you run the numbers.<div class="draft"><div class="dh">Draft · email to Jae Park · you send it</div>Hi Jae, rates for loans like yours have come down since August 2025. A refinance could lower your payment by roughly $300 a month. Want me to run the numbers? '+(USER||'')+'<div class="row"><button class="btn" data-act="openmail">Open in my email</button></div></div>');
+  acts.pbwDel=()=>say('A note for Delacroix: with two years of tax returns, an agency loan may now be possible.<div class="draft"><div class="dh">Draft · email to Luc Delacroix · you send it</div>Hi Luc, now that you have two years of tax returns as a contractor, you may qualify for a conventional loan at a lower rate than today\'s. Shall I take a look? '+(USER||'')+'<div class="row"><button class="btn" data-act="openmail">Open in my email</button></div></div>');
+  SUG.files=[['Not yet pipeline','notyet'],['Past-borrower watch','pbw'],['Resume Marquez','resume']];
+  SUG.notyet=[['Reassess Morales','nyStart'],['Draft a check-in for Morales','nyMorales'],['Open files','files']];
+  SUG.intel=[['Pilot scorecard','pilot'],['Resume Marquez','resume']];
+  SUG.haddad=[['Show contact details','ctOpen'],['Build the exception request','hdEx'],['Draft the options for Samir','hdBorrower']];
+  SUG.file=[['Show the full chart','fullChart'],['Add a broker note','bnFocus'],['Why Crestview?',null]];
+  acts.bnFocus=()=>{const c=$('#bnCard');if(c){c.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>$('#bnIn').focus(),300)}};
+  SUG.brief=[['Open Okafor','okafor'],['Not yet: Morales','notyet'],['Resume Marquez','resume']];
+  // showView: history alert per file
+  {const _sv=showView;showView=function(v){_sv(v);paintHx(VFILE[v]);if(curView===v&&typeof paintSugg==='function')paintSugg(v)}}
+
+
+  // ================= v0.39 =================
+  // 1 · every draft names its recipient and its file
+  const FILEOF=n=>{for(const k in CT){if(n&&n.includes(CT[k].b)||n&&CT[k].co!=='—'&&n.includes(CT[k].co))return k}return null};
+  const FDESC=k=>CHIP[k]?CHIP[k].replace(/<[^>]+>/g,'').split(' · ').slice(0,2).join(' · '):k;
+  function tagDrafts(m){if(!m)return;m.querySelectorAll('.draft .dh').forEach(h=>{if(h.querySelector('.dfile'))return;const t=h.textContent;const to=(t.match(/to ([^·<]+?)(?: <| ·|$)/)||[])[1]||'';
+      const fb=FILEOF(t);const fn=fb||VFILE[curView];
+      h.insertAdjacentHTML('beforeend',`<div class="dfile">To: <b>${to.trim()||'—'}</b>${fn?` · File: <b>${FDESC(fn)}</b>`:''}${!fb&&fn?' <span class="muted">(open file)</span>':''}</div>`)})}
+  {const _say=say;say=function(h,w){const m=_say(h,w);if(w!=='me')tagDrafts(m);return m}}
+
+  // helpers shared by overrides and notes (same formulas as the page)
+  const avgOf=big=>(BASE_SUM-(big?0:BIG)+(dep.t1?T1:0)+(dep.t2?T2:0))/12;
+  const dtiOf=(k,big,ef)=>(L[k].pitia+DEBTS)/(avgOf(big)*(1-(ef==null?L[k].ef:ef)));
+  function receipt(o){return `<div class="rcpt"><div><b>Changed</b> ${o.c}</div><div><b>Affected</b> ${o.a}</div><div><b>Still required</b> ${o.s}</div><div><b>Package</b> ${o.p}</div></div>`}
+  let WIRE_OK=false;const SUMMIT_TAG=($('#srcSummit td:last-child')||{}).innerHTML||'';
+  {const _rc=recalc;recalc=function(){_rc();if(WIRE_OK&&dep.big){const d=dtiOf('summit',true),ok=d<=L.summit.max;['st-summit','st2-summit','st3-summit'].forEach(x=>$$(`[data-live="${x}"]`).forEach(e=>{e.textContent=ok?'✓ Eligible':'✕ Ineligible';e.className='st '+(ok?'ok':'no')}));const dd=$('[data-live="dep-big"]');if(dd)dd.textContent='Counted at Summit Ridge (contract on file)'}}}
+
+  {const _rc2=recalc;recalc=function(){_rc2();const R=window.__RLX;if(!R||typeof rlMeter!=='function')return;['crestview','harborline','summit','pacific'].forEach(k=>{const e=R['mq:'+k];if(!e)return;const d=e[1].find(x=>x[1]==='dti');if(d)d[2]=+(dtiOf(k,dep.big)*100).toFixed(1)});
+    const row=[...$$('#v-file .cmp tr')].find(t=>/Room left/.test(t.textContent));if(row)['crestview','harborline','summit','pacific'].forEach((k,i)=>{if(row.children[i+1])row.children[i+1].innerHTML=rlMeter('mq:'+k)})}}
   $('#signOut').addEventListener('click',()=>location.reload());
 })();
 </script>
 <!-- Release banner (added by Release Manager to the published copy only) -->
-<div id="sl-release-banner" aria-label="Release label" style="position:fixed;right:12px;bottom:8px;z-index:2147483647;pointer-events:none;font:500 11px/1.4 Inter,-apple-system,BlinkMacSystemFont,sans-serif;color:#5b3a63;background:rgba(255,255,255,.82);border:1px solid rgba(91,58,99,.18);border-radius:999px;padding:2px 9px;letter-spacing:.01em">v0.37 · Prototype — fictional data</div>
+<div id="sl-release-banner" aria-label="Release label" style="position:fixed;right:12px;bottom:8px;z-index:2147483647;pointer-events:none;font:500 11px/1.4 Inter,-apple-system,BlinkMacSystemFont,sans-serif;color:#5b3a63;background:rgba(255,255,255,.82);border:1px solid rgba(91,58,99,.18);border-radius:999px;padding:2px 9px;letter-spacing:.01em">v0.39 · Prototype — fictional data</div>
 </body>
 </html>
