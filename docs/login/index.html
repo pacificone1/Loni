@@ -1526,6 +1526,11 @@ body.dark .tai.imp{background:#2A1A3A}
 
 .snh{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
 .snh span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:#FAF7FA}
+.snlink{white-space:nowrap;font-weight:600;font-size:12.5px;color:#A01A7D;text-decoration:none}.snlink:hover{text-decoration:underline}body.dark .snlink{color:#F3B5D6}.sninc b{display:block}.sninc span{font-size:11.5px;color:var(--muted)}
+.snfz{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;background:#F4F1F8;border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:-2px 0 12px;font-size:12.5px}.snfz .ro{font-weight:700;color:#7E1463}.snfz .sp2{color:var(--muted)}
+body.dark .snfz{background:#231432}
+.snnc{border:1px dashed var(--line);border-radius:12px;padding:14px;font-size:13px}
+.flg.n{border-color:#B42318;background:#FBE3E0}
 body.dark .snh span{background:#231432}
 .snro{font-size:12px;font-weight:700;color:#5B4A60;background:#EFE9F1;border-radius:999px;padding:3px 10px}
 .snt td,.snt th{font-size:13px}
@@ -2793,7 +2798,7 @@ body.dark .kvl div{border-color:#3A2350}
 <tr><td><strong>Crestview</strong> · Bank Statement Select <span class="st ok">Chosen</span></td><td>7.375% · 0 pt</td><td>Fits every rule, no exception; lowest points and fees</td><td>2.00%</td></tr>
 <tr><td>Harborline · Pro Earner 12</td><td>7.125% · 1 pt</td><td>Lowest rate, but needs a FICO exception (2 points short): close-date risk</td><td>1.75%</td></tr>
 <tr><td>Summit Ridge · Flex BS</td><td>7.250% · 0.5 pt</td><td>Needs a letter for the Oct 14 wire; expense factor unconfirmed</td><td>2.25%</td></tr>
-<tr><td>Pacific Arch · Bank Statement</td><td>—</td><td>DTI over its 43% limit</td><td>1.50%</td></tr></table></div>
+<tr><td>Pacific Arch · Bank Statement</td><td>—</td><td>12 months of statements needs a 700+ score (file 698)</td><td>1.50%</td></tr></table></div>
 <label class="small muted" style="display:block;margin-top:10px">Why Crestview · drafted by Loni, edit as needed</label>
 <textarea id="lcrWhy" rows="2" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit">Elena's priority is a firm closing date. Crestview fits every rule with no exception and has the lowest points and fees. Harborline's lower rate depends on a FICO exception that could delay closing.</textarea>
 <div class="small" style="margin-top:8px" id="lcrTimes">Pre-underwritten Nov 25, 9:01 AM · options sheet: <span id="lcrOpt">not reviewed with Elena yet</span> · choice: <span id="lcrWhen">not confirmed</span></div>
@@ -4989,7 +4994,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
      rows:[['Crestview · Bank Statement Select','$14,796 · 12 months, 50% expense factor',pct(_m0.d.crestview),'13.4 months','7.375% · ≈ no points (price 99.875)','✓ Eligible · recommended'],
            ['Harborline · Pro Earner 12','$20,714 · 12 months, 30% service factor',pct(_m0.d.harborline),'13.4 months','7.125% · costs 1 point','◆ FICO exception needed'],
            ['Summit Ridge · Flex BS','$14,796 · 12 months, 50% generic factor',pct(_m0.d.summit),'13.4 months','7.250% · costs 0.5 point','… Data needed (Oct 14 wire)'],
-           ['Pacific Arch · Bank Statement','$14,796 · 12 months, 50% flat',pct(_m0.d.pacific),'13.4 months','— (rate sheet stale)','✕ DTI over 43%']],
+           ['Pacific Arch · Bank Statement','$14,796 · 12 months, 50% flat',pct(_m0.d.pacific),'13.4 months','— (rate sheet stale)','✕ 12 months needs score 700+ (file 698)']],
      inp:[['Deposits used','12 months, average $29,592 (Oct 14 wire counted)'],['Debts','$600 a month'],['Loan','$680,000 · 80% LTV · score 698'],['Compensation','Crestview 2.00% lender-paid (not used to rank)']],
      today:()=>{const cv=dtiOf('crestview',dep.big),sr=dtiOf('summit',dep.big);const ch=[];
        if(Math.abs(cv-_m0.d.crestview)>.0005)ch.push(`Crestview DTI ${pct(_m0.d.crestview)} → ${pct(cv)}`);if(Math.abs(sr-_m0.d.summit)>.0005)ch.push(`Summit Ridge DTI ${pct(_m0.d.summit)} → ${pct(sr)}`);
@@ -5008,12 +5013,85 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   function snapHtml(fn){const z=SNAP[fn];if(!z)return '';
     return `<div class="card snapc"><div class="hrow"><h2>Step 04 · calculation snapshot</h2><span class="sp"></span><span class="snro">Read-only · as of ${z.when}</span></div>
       <div class="snh">${z.hdr.map(h=>`<span>${h}</span>`).join('')}</div>
-      <div class="tscroll"><table class="hist snt"><tr><th>Lender · program</th><th>Qualifying income · method</th><th>DTI</th><th>Reserves</th><th>Rate · price</th><th>Result</th></tr>${z.rows.map(r=>`<tr>${r.map((c,i)=>`<td>${i===0?'<b>'+c+'</b>':c}</td>`).join('')}</tr>`).join('')}</table></div>
+      <div class="tscroll"><table class="hist snt"><tr><th>Lender · program</th><th>Qualifying income · method</th><th>DTI</th><th>Reserves</th><th>Rate · price</th><th>Result</th><th></th></tr>${z.rows.map((r,ri)=>`<tr>${r.map((c,i)=>`<td>${i===0?'<b>'+c+'</b>':i===1?snInc(c):c}</td>`).join('')}<td>${SNAPC[fn]&&SNAPC[fn][ri]?`<a href="#" class="snlink" data-snc="${fn}:${ri}">View calculation ›</a>`:''}</td></tr>`).join('')}</table></div>
       <div class="kvl" style="margin-top:8px">${z.inp.map(r=>`<div><span class="muted">${r[0]}</span><b>${r[1]}</b></div>`).join('')}</div>
       <div style="margin-top:10px"><button class="ghost" data-snt="${fn}">What would change today · indicative</button></div><div class="snout" data-sno="${fn}"></div>
       <div class="small muted" style="margin-top:8px">Figures are kept exactly as calculated, with the rate sheets, guides and documents of that date, for reference and audit. Viewing never recalculates.</div><span class="inline-ids">SL-I-155 · SL-I-171</span></div>`}
   function snapOpen(fn){$('#snTitle').textContent='Step 04 · calculation snapshot · '+fn;$('#snBody').innerHTML=snapHtml(fn).replace('<div class="card snapc">','<div class="snapc">');$('#snM').hidden=false}
   acts.snClose=()=>{$('#snM').hidden=true};
+  // ---- BA 2026-12-06 (Jean): frozen step 04 calculation panels for snapshots, same layout as step 04 "click to check" ----
+  function snInc(c){const i=c.indexOf(' · ');return i<0?c:`<div class="sninc"><b>${c.slice(0,i)}</b><span>${c.slice(i+3)}</span></div>`}
+  const _ms=BASE_SUM, _mav=_ms/12, _mT=_ms+T1+T2+1240, _mEX=T1+T2+1240; // Marquez at snapshot: Oct 14 wire counted, transfers excluded
+  function _mq(k,ef,mx,score,flags,status){const inc=_mav*(1-ef),q=Math.min(inc,21000),pit=L[k].pitia,dti=(pit+DEBTS)/q;
+    return {meth:'bs',name:CM[k].n,lab:CM[k].lab,src:CM[k].src,gen:CM[k].gen,status,flags,
+      prof:[['Expense factor',ef*100+'%'],['Statement period','12 months'],['Large-deposit threshold','50% of income'],['Stated-income cap','On'],['Maximum DTI',mx*100+'%'],['Minimum score',score]],
+      bor:[['Borrower','Elena Marquez'],['Business type','Service business (graphic design)'],['Employees','None'],['Ownership','100%'],['Stated monthly income','$21,000'],['Deposits counted','Oct 14 wire counted · transfers excluded']],
+      tiles:[['Qualifying monthly income',money(q),inc>21000?'Capped at stated income':'Below stated income · no cap'],['DTI',pct(dti),'Max '+mx*100+'%'],['Eligible deposits',money(_ms),'Over 12 months'],['Expense factor',ef*100+'%',CM[k].gen?'Generic · not confirmed':'Lender method']],
+      steps:[['1. Eligible deposits','Total deposits '+money(_mT)+', less '+money(_mEX)+' excluded (own-account transfer, family Zelle, tax refund). Oct 14 wire $46,200 counted.',money(_ms)],
+        ['2. Expense factor of '+ef*100+'%',CM[k].gen?'Generic method · not confirmed for this lender':'Program profile','− '+money(_ms*ef)],
+        ['3. Ownership share of 100%','Program minimum is 25%',money(_ms*(1-ef))],
+        ['4. Monthly average','Divided by 12 months · no declining trend (last 6 months +4%)',money(inc)],
+        ['5. Stated-income cap','Lower of calculated income or the $21,000 stated on the application',money(q)],
+        ['6. Debt-to-income','Housing payment '+money(pit)+' + debts '+money(DEBTS)+' = '+money(pit+DEBTS)+' ÷ income',pct(dti)]],
+      tot:['Qualifying monthly income',money(q)],
+      tbl:{h:'Deposit ledger · as used',sub:'October 2026 · business checking · sample rows',head:['Date','Description','Amount','Status','Reason'],
+        rows:INC.marquez.led.map(l=>{const st=(l[3]==='t1'||l[3]==='t2')?'ex':l[3]==='big'?(k==='summit'?'ne':'in'):l[3];return [l[0],l[1],money(l[2]),`<span class="pin ${st}">${{in:'Included',ex:'Excluded',ne:'Counted · letter pending'}[st]}</span>`,l[4]]})}}}
+  const SNAPC={
+   Marquez:[
+    _mq('crestview',.5,.50,'660',[['g','Oct 14 wire $46,200 explained','Above 50% of monthly income; invoice SN-104 explains it, so it counts.'],['g','NSF activity within limit','0 events in the last 12 months. This program allows 3.']],'✓ Eligible · recommended'),
+    _mq('harborline',.3,.50,'700',[['w','Score 698 below the 700 minimum','Eligible only with a FICO exception: see step 05 and your Lender Playbook.'],['g','Oct 14 wire $46,200 explained','Invoice SN-104 explains it, so it counts.']],'◆ FICO exception needed'),
+    _mq('summit',.5,.45,'660',[['w','Generic method','Summit Ridge has not confirmed this method. Upload their worksheet or ask your AE.'],['w','Oct 14 wire $46,200 needs a letter','Counted in this estimate; Summit Ridge holds it out until a letter of explanation is on file. Without it: '+money((_ms-BIG)*.5/12)+' a month.']],'… Data needed (Oct 14 wire)'),
+    _mq('pacific',.5,.43,'700 for 12 months',[['n','12 months of statements needs a 700+ score','The file has 698 and 12 months. Path to yes: 24 months of statements or a rapid rescore (step 05).'],['g','DTI within the 43% maximum','The income calculation passes; eligibility fails on the statement period.']],'✕ 12 months needs score 700+')],
+   Patel:[
+    {meth:'pl',name:'Summit Ridge Capital · Flex P&L 24',lab:'P&L only · 24 months · CPA-prepared',src:'Guideline section · Summit Ridge Flex P&L 24 guide v2026.09 §5.1',status:'✓ Eligible · chosen by Ravi',
+     prof:[['P&L period','24 months'],['P&L preparer','CPA or EA'],['Bank statement cross-check','2 months, within 10% of P&L revenue'],['Expense floor','None'],['Maximum DTI','50%'],['Minimum score','680']],
+     bor:[['Borrower','Ravi Patel'],['Business type','Dental practice (owner)'],['Ownership','100%'],['P&L','Nov 2024 to Oct 2026, CPA-prepared'],['Debts','$650 a month']],
+     tiles:[['Qualifying monthly income','$24,867','From P&L net income'],['DTI','33.4%','Max 50%'],['P&L net income','$298,400','Per year, 24-month average'],['Cross-check','3.8% below','Deposits vs revenue · limit 10%']],
+     steps:[['1. P&L revenue','24-month average, CPA-prepared P&L','$812,000 a year'],['2. Business expenses','As stated on the P&L (63% of revenue)','− $513,600'],['3. Net income','Ownership 100%','$298,400'],['4. Bank statement cross-check','2 months of deposits annualize to $781,200: 3.8% below revenue, within the 10% limit','✓ Pass'],['5. Monthly income','Divided by 12','$24,867'],['6. Debt-to-income','Housing payment $7,656 + debts $650 = $8,306 ÷ income','33.4%']],
+     tot:['Qualifying monthly income','$24,867'],
+     flags:[['g','P&L and deposits agree','3.8% apart, inside the 10% tolerance.'],['i','No stated-income cap','P&L programs use P&L net income.']],
+     tbl:{h:'Documents used',sub:'Frozen at documents snapshot v4',head:['Document','Period','Figure used','Status'],rows:[['P&L, CPA-prepared','Nov 2024 to Oct 2026','Net $596,800 over 24 months','<span class="pin in">Used</span>'],['CPA letter (license checked)','Oct 2026','Confirms the P&L','<span class="pin in">Used</span>'],['Business checking statements','Sep and Oct 2026','Deposits $130,200','<span class="pin in">Cross-check</span>']]}},
+    {meth:'pl',name:'Crestview Lending · P&L Select',lab:'P&L only · 24 months · 20% expense floor (service business)',src:'Lender worksheet · Crestview P&L worksheet (Sep 2026), uploaded by you',status:'✓ Eligible',
+     prof:[['P&L period','12 or 24 months'],['P&L preparer','CPA, EA or tax preparer'],['Bank statement cross-check','2 months, within 10% of P&L revenue'],['Expense floor','20% of revenue (service business)'],['Maximum DTI','50%'],['Minimum score','660']],
+     bor:[['Borrower','Ravi Patel'],['Business type','Dental practice (owner)'],['Ownership','100%'],['P&L','Nov 2024 to Oct 2026, CPA-prepared'],['Debts','$650 a month']],
+     tiles:[['Qualifying monthly income','$24,867','From P&L net income'],['DTI','33.8%','Max 50%'],['Expense ratio','63%','Floor 20% · met'],['Cross-check','3.8% below','Limit 10%']],
+     steps:[['1. P&L revenue','24-month average','$812,000 a year'],['2. Expense floor check','Expenses are 63% of revenue, above the 20% floor: P&L expenses used as stated','− $513,600'],['3. Net income','Ownership 100%','$298,400'],['4. Bank statement cross-check','Deposits 3.8% below revenue, within the 10% limit','✓ Pass'],['5. Monthly income','Divided by 12','$24,867'],['6. Debt-to-income','Housing payment $7,755 + debts $650 = $8,405 ÷ income','33.8%']],
+     tot:['Qualifying monthly income','$24,867'],flags:[['g','Expense floor met','63% of revenue vs a 20% floor.']],tbl:null},
+    {nc:true,name:'Northgate Capital · P&L',why:'Not calculated: Northgate requires a CPA-<b>reviewed</b> P&L; the file has a CPA-prepared P&L.',src:'Guideline section · Northgate P&L guide v2026.09 §2.3',status:'✕ Needs a CPA-reviewed P&L'}],
+   Okafor:[
+    {meth:'ad',name:'Crestview Lending · Asset Utilization',lab:'Asset depletion · eligible assets after closing ÷ 60 months',src:'Guideline section · Crestview Asset Utilization guide v2026.10 §3',status:'✓ Eligible · chosen by Grace',
+     prof:[['Depletion period','60 months'],['Brokerage (stocks, funds)','80% of value'],['Retirement accounts','70% of value'],['Cash','100%'],['Funds to close','Deducted first'],['Maximum DTI','50%']],
+     bor:[['Borrower','Grace Okafor'],['Situation','Retired, income from assets'],['Debts','Auto $900 a month'],['HOA','$780 a month, in the payment'],['Loan','$1,200,000 · 80% LTV · score 781']],
+     tiles:[['Qualifying monthly income','$38,707','Assets ÷ 60'],['DTI','28.5%','Max 50%'],['Eligible assets','$2,322,400','After closing'],['Reserves','Above 12 months','From the same assets']],
+     steps:[['1. Eligible assets','Brokerage $2,100,000 × 80% + retirement $1,032,000 × 70% + cash $250,000 × 100%','$2,652,400'],['2. Funds to close','Down payment and closing costs deducted first','− $330,000'],['3. Assets after closing','','$2,322,400'],['4. Monthly income','Divided by 60 months','$38,707'],['5. Debt-to-income','Housing payment $10,131 (incl. HOA) + auto $900 = $11,031 ÷ income','28.5%']],
+     tot:['Qualifying monthly income','$38,707'],
+     flags:[['i','November brokerage statement to come','Open condition; the snapshot uses the October statement.'],['g','Large deposits','None in the last 2 months.']],
+     tbl:{h:'Assets used',sub:'Frozen at documents snapshot v2',head:['Account','Value','Haircut','Eligible'],rows:[['Brokerage','$2,100,000','80%','$1,680,000'],['Retirement (IRA)','$1,032,000','70%','$722,400'],['Checking and savings','$250,000','100%','$250,000'],['<b>Total</b>','<b>$3,382,000</b>','','<b>$2,652,400</b>']]}},
+    {meth:'ad',name:'Northgate Capital · Asset Depletion',lab:'Asset depletion · eligible assets after closing ÷ 60 months',src:'Guideline section · Northgate guide v2026.09 (catalog lender)',status:'✓ Eligible (catalog lender)',
+     prof:[['Depletion period','60 months'],['Brokerage','80% of value'],['Retirement accounts','70% of value'],['Cash','100%'],['Maximum DTI','50%']],
+     bor:[['Borrower','Grace Okafor'],['Situation','Retired, income from assets'],['Debts','Auto $900 a month']],
+     tiles:[['Qualifying monthly income','$38,707','Assets ÷ 60'],['DTI','28.5%','Max 50%'],['Eligible assets','$2,322,400','After closing'],['Rate','7.000%','Costs 0.25 point']],
+     steps:[['1. Eligible assets','Same haircuts as Crestview','$2,652,400'],['2. Funds to close','Deducted first','− $330,000'],['3. Monthly income','$2,322,400 ÷ 60 months','$38,707'],['4. Debt-to-income','$11,031 ÷ income','28.5%']],
+     tot:['Qualifying monthly income','$38,707'],flags:[['i','Catalog lender','No Playbook history with Northgate.']],tbl:null}]};
+  function snapCalc(fn,i){const z=SNAP[fn],c=SNAPC[fn][i];
+    const fz=`<div class="snfz"><span class="ro">Snapshot · read-only</span><span>Calculated ${z.when}</span>${z.hdr.slice(1).map(h=>`<span class="sp2">· ${h}</span>`).join('')}</div>`;
+    $('#cmT').textContent=c.name+' · calculation as of '+z.when;
+    if(c.nc){$('#cmBody').innerHTML=fz+`<div class="snnc"><strong>${c.status}</strong><br>${c.why}<span class="srcnote">${c.src}</span></div><div style="display:flex;justify-content:flex-end;margin-top:10px"><button class="ghost" data-act="cmClose">Close</button></div>`;$('#cmM').hidden=false;return}
+    const kv=a=>a.map(r=>`<div class="kvr"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');
+    $('#cmBody').innerHTML=fz+`<div style="margin-bottom:10px"><strong>${c.lab}</strong> · <span class="small">${c.status}</span></div><div class="icx"><div>
+      <div class="ic-card"><h3>Program profile</h3><div class="small muted" style="margin-bottom:6px">The lender rules this calculation used</div>${kv(c.prof)}<span class="srcnote ${c.gen?'gen':''}">${c.src}</span></div>
+      <div class="ic-card"><h3>Borrower and ${c.meth==='ad'?'assets':'business'}</h3>${kv(c.bor)}</div></div>
+      <div><div class="tiles">${c.tiles.map(t=>`<div><div class="l">${t[0]}</div><div class="v">${t[1]}</div><div class="d">${t[2]}</div></div>`).join('')}</div>
+      <div class="ic-card steps"><h3>How this was calculated</h3><div class="small muted" style="margin-bottom:4px">Each step shows the rule applied, as it stood on ${z.when}</div>
+        ${c.steps.map(s=>`<div class="s"><div><div class="t">${s[0]}</div>${s[1]?`<div class="r">${s[1]}</div>`:''}</div><div class="a">${s[2]}</div></div>`).join('')}
+        <div class="tot"><span>${c.tot[0]}</span><span>${c.tot[1]}</span></div></div>
+      ${c.flags&&c.flags.length?`<div class="ic-card"><h3>Flags</h3>${c.flags.map(f=>`<div class="flg ${f[0]}"><strong>${f[1]}</strong><br>${f[2]}</div>`).join('')}</div>`:''}
+      ${c.tbl?`<div class="ic-card"><h3>${c.tbl.h}</h3><div class="small muted" style="margin-bottom:6px">${c.tbl.sub}</div><div class="tscroll"><table class="ldg"><tr>${c.tbl.head.map(h=>`<th>${h}</th>`).join('')}</tr>${c.tbl.rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table></div></div>`:''}
+      <div class="small muted" style="margin:-2px 0 10px">Frozen for reference and audit, with the rate sheets, guides and documents of that date. Nothing here recalculates; to see what would change today, use "What would change today" on the snapshot.</div>
+      <div style="display:flex;gap:8px;justify-content:flex-end"><button class="ghost" data-act="cmClose">Close</button><button class="btn" data-act="cmLetter">Use this snapshot in the cover letter</button></div></div></div>`;
+    $('#cmM').hidden=false}
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-snc]');if(!a)return;e.preventDefault();const [fn,i]=a.dataset.snc.split(':');snapCalc(fn,+i)});
+
   document.addEventListener('click',e=>{const a=e.target.closest('[data-snap]');if(a){e.preventDefault();snapOpen(a.dataset.snap)}
     const t=e.target.closest('[data-snt]');if(t){const fn=t.dataset.snt;const box=t.closest('.snapc').querySelector('.snout');if(box.innerHTML){box.innerHTML='';return}
       box.innerHTML=`<div class="snchg"><div class="ind">Indicative only</div><ul class="chk" style="margin:6px 0">${SNAP[fn].today().map(x=>`<li><span class="i need">○</span>${x}</li>`).join('')}</ul><div class="small muted">Nothing in the file changes. A full recalculation only happens if you start over from an earlier step, which isn't available yet.</div></div>`}});
