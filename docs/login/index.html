@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Loni · powered by Second Look · Mockup v0.39</title>
+<title>Loni · powered by Second Look · Mockup v0.40</title>
 <style>
 :root{
   --ink:#311847; --ink2:#4A3E4F; --muted:#6E5E6B; --line:#ECE2E6; --bg:#FBF7F5; --card:#fff;
@@ -1576,6 +1576,33 @@ body.dark .kvl div{border-color:#3A2350}
 .pc2 .chipsl{display:flex;flex-wrap:wrap;gap:6px}.pc2 .chipsl span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
 @media (max-width:900px){.pc2 .pcsum{grid-template-columns:repeat(2,1fr)}.pc2 .pcsum .for{grid-column:span 2}.pc2 .psin{grid-template-columns:1fr 1fr}.pc2 .psg{grid-template-columns:1fr}}
 
+
+/* ---- v0.40 ---- */
+.x40n{margin-top:10px;font-size:11.5px;color:var(--muted);text-align:center;line-height:1.4}
+.x40n[hidden]{display:none}
+.x40st{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.x40st .sp{flex:1}
+.x40b{display:inline-block;font-size:11px;font-weight:600;border-radius:999px;padding:2px 9px}
+.x40b.au{background:#E8F1EC;color:#2F6B4A}.x40b.ma{background:#F6ECF3;color:#7E1463}
+.x40tb{width:100%;border-collapse:collapse;font-size:13px}
+.x40tb td,.x40tb th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.x40tb th{font-size:11.5px;color:var(--muted);font-weight:600}
+.x40tb td.x40c{white-space:nowrap;text-align:right}
+.x40tb label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.x40tb input[type=checkbox]{margin-top:3px}
+.x40rec{display:inline-block;font-size:11px;font-weight:600;color:#7E1463;background:#F6ECF3;border-radius:999px;padding:1px 7px;margin-left:4px}
+.x40tot{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}.x40tot .sp{flex:1}
+.x40warn{background:#FFF6E5;border:1px solid #F0D9A8;border-radius:10px;padding:10px 12px;font-size:13px;margin:10px 0}
+.x40opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 4px}
+.x40opt{border:1px solid var(--line);border-radius:12px;padding:12px}
+.x40opt .t{font-weight:700;margin-bottom:4px}.x40opt .d{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.x40f{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.x40f select,.x40f input[type=text]{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;background:#fff}
+.x40card{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px;background:#fff}
+.x40card .r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+body.dark .x40opt,body.dark .x40card,body.dark .x40f select,body.dark .x40f input[type=text]{background:#231432}
+body.dark .x40warn{background:#3A2A12;border-color:#6B5226}
+@media (max-width:640px){.x40opts{grid-template-columns:1fr}.x40tb td.x40c{white-space:normal}}
 @media print{
   body.fbprint .app,body.fbprint #fbPanel,body.fbprint .ovl,body.fbprint #toast,body.fbprint .mtabs{display:none!important}
   body.fbprint #fbPrint{display:block!important;font-family:Inter,system-ui,sans-serif;color:#311847}
@@ -1612,6 +1639,7 @@ body.dark .kvl div{border-color:#3A2350}
     <button class="go" type="submit">Continue</button>
     <button class="tourbtn" type="button" id="tourBtn"><span class="tp">▶</span> Watch the 4-min tour</button>
     <div class="soc2"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>SOC 2 Type II</b> · data encrypted in transit and at rest</span></div>
+    <div class="x40n" id="x40Notice" hidden>This prototype records how you use it, to help us improve it. All data shown is fictional.</div>
   </form>
 </div>
 
@@ -1656,13 +1684,13 @@ body.dark .kvl div{border-color:#3A2350}
    <div><h4>How Loni works</h4><ul><li>Loni prepares; <b>you decide and you send</b>. Nothing goes out on its own.</li><li>Every result shows its source: published rule, written clarification, past outcome or Loni's inference.</li><li>Eligibility comes from lender rules, never from past outcomes alone.</li></ul></div>
    <div><h4>Your data</h4><ul><li>Borrower documents always come through your POS.</li><li>Borrower contact details come from your POS and CRM and are read-only in Loni.</li><li>Your notes on a file stay internal unless you include one in a cover letter.</li><li>Your Playbook belongs to your brokerage and is never shared with others.</li><li>Lender-portal passwords are never stored.</li></ul></div>
    <div class="hsteps"><h4>The 7 steps, for non-QM and agency loans</h4><ol>
-     <li><b>Import</b>: the application and documents come from your POS. Loni checks purpose and occupancy, then the paths back to agency, cheapest first.</li>
-     <li><b>Integrity check</b> (optional): signs of editing, statement math, business lookups.</li>
-     <li><b>Pre-select</b>: one list across non-QM and agency lenders, ranked by borrower cost. The room-left meter shows how far the file sits inside each lender's limits; each lender's own income math is one click away.</li>
+     <li><b>Import</b>: the application and documents come from your POS. Loni checks purpose and occupancy, then the paths back to agency, cheapest first. <b>Force import</b> syncs from the POS now or takes an updated MISMO file, and shows what changed.</li>
+     <li><b>Integrity check</b> (optional): signs of editing, statement math, business lookups. You pick the checks; checks from a partner show their cost before you run them.</li>
+     <li><b>Pre-select</b>: one list across non-QM and agency lenders, ranked by borrower cost. The room-left meter shows how far the file sits inside each lender's limits; each lender's own income math is one click away. On a file that's further along, <b>start over at step 03</b> to add or change lenders; the earlier work is kept, read-only.</li>
      <li><b>Pre-underwrite</b>: income, DTI and reserves per lender. On the agency track: AUS readiness (DU or LPA).</li>
      <li><b>Solve for yes</b> (optional): fixes and exceptions. On the agency track: the cure plan, each cure with its cost.</li>
      <li><b>Package &amp; submit</b>: the borrower options sheet with the Regulation Z disclosure, the lender-choice record, and the package in the lender's page order.</li>
-     <li><b>Manage to closing</b>: rate locks and expiry dates, conditions, deadlines; one-click outcomes feed your Playbook.</li></ol>
+     <li><b>Manage to closing</b>: rate locks and expiry dates, conditions, deadlines; one-click outcomes feed your Playbook. Set the loan status yourself, on the screen or in the chat; the latest update wins, manual or automatic.</li></ol>
      <div class="small muted">Alongside every file: contact details, history with the borrower, your notes, the Not yet pipeline and the past-borrower watch.</div></div>
    <div><h4>Contact us</h4><ul><li>Email the Loni team: <a href="mailto:contact@hiloni.xyz">contact@hiloni.xyz</a> <a href="#" data-act="copyContact" class="small">copy</a></li><li>We answer within one business day</li><li><a href="#" data-act="helpTour">Replay the 2-minute tour</a></li></ul></div>
   </div></div></div>
@@ -1704,14 +1732,14 @@ body.dark .kvl div{border-color:#3A2350}
   <div class="fbbody">
     <div class="small muted">This screen</div><div class="fbscr" id="fbScr"></div>
     <div class="fbr"><button data-fbr="1"><span>👎</span>Don't like</button><button data-fbr="2"><span>👍</span>Like</button><button data-fbr="3"><span>❤️</span>Love</button></div>
-    <textarea id="fbTxt" rows="7" placeholder="What works, what's missing, what you'd change…"></textarea>
+    <textarea id="fbTxt" class="ph-no-capture" rows="7" placeholder="What works, what's missing, what you'd change…"></textarea>
     <div class="fbsaved small" id="fbSaved"></div>
     <div class="fbact"><button class="ghost" data-act="fbReview">Review all</button><button class="ghost" data-act="fbPdf">⇩ Save as PDF</button><button class="btn" data-act="fbMail">✉ Send to Loni's team</button></div>
   </div>
 </div>
-<div id="fbReviewM" class="ovl" hidden><div class="imc"><div class="hh"><strong>Your feedback</strong><span class="sp"></span><button class="ghost" data-act="fbRevClose">✕</button></div><div id="fbRevBody"></div>
+<div id="fbReviewM" class="ovl" hidden><div class="imc"><div class="hh"><strong>Your feedback</strong><span class="sp"></span><button class="ghost" data-act="fbRevClose">✕</button></div><div id="fbRevBody" class="ph-no-capture"></div>
 <div class="imfoot"><span class="sp"></span><button class="ghost" data-act="fbPdf">⇩ Save as PDF</button><button class="btn" data-act="fbMail">✉ Send to Loni's team</button></div></div></div>
-<div id="fbPrint"></div>
+<div id="fbPrint" class="ph-no-capture"></div>
 <div id="fbOffM" class="ovl" hidden><div class="imc" style="width:min(480px,94vw)"><div class="hh"><strong>Turn feedback off?</strong></div>
 <p style="margin:4px 0 12px;font-size:14px">You rated <b id="fbOffN"></b>. Feedback is not kept unless you save it as a PDF or send it to Loni's team.</p>
 <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button class="ghost" data-act="fbKeep">Keep feedback on</button><button class="ghost" data-act="fbDiscard">Discard and turn off</button><button class="ghost" data-act="fbPdf">⇩ Save as PDF</button><button class="btn" data-act="fbMail">✉ Send to Loni's team</button></div></div></div>
@@ -2122,7 +2150,7 @@ body.dark .kvl div{border-color:#3A2350}
       <div class="canvas-head">
         <div><h1>01 · Import</h1><div class="sub">Marquez · from the POS · MISMO 3.4 snapshot v3 · Nov 25, 2026, 8:58 AM PT · borrower data only</div></div>
         <div class="sp"></div>
-        <button class="ghost" data-act="reimport">↻ Re-import from the POS</button>
+        <button class="ghost" data-act="x40Imp">↻ Force import</button>
         <button class="btn" data-act="resume">Back to step 04 →</button>
       </div>
 
@@ -2613,7 +2641,9 @@ body.dark .kvl div{border-color:#3A2350}
           <div class="sg"><i></i><b>Closing docs</b>—</div>
           <div class="sg"><i></i><b>Funded</b>target Nov 30</div>
         </div>
-        <div class="ids"><span>SL-I-069</span><span>D-021</span></div>
+        <div class="x40st"><span class="small muted">Status</span> <b id="x40St">Conditions · 3 of 6 cleared</b> <span class="x40b au" id="x40Src">Automatic · LOS sync, 9:02 AM</span><span class="sp"></span><button class="ghost" data-act="x40SetSt">Set status manually</button></div>
+        <div class="small muted" style="margin-top:4px">The latest update wins, manual or automatic. You can also tell Loni in the chat, e.g. “Okafor is clear to close”.</div>
+        <div class="ids"><span>SL-I-069</span><span>D-021</span><span>SL-I-177</span></div>
       </div>
       <div class="card" id="lockCard"><div class="ids"><span>SL-I-069</span><span>SL-I-072</span></div><div class="hrow"><h2>Rate lock · and what expires before closing</h2><span class="sp"></span><span class="st exc">◆ Expires in 6 days</span></div>
 <div class="g2"><div><table class="hist"><tr><th>Lock</th><th></th></tr><tr><td>Locked</td><td>Nov 1 · 30 days · 6.875%</td></tr><tr><td>Expires</td><td><strong>Dec 1</strong> · 1 day after the target closing</td></tr><tr><td>Extensions used</td><td>None</td></tr>
@@ -4381,12 +4411,12 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
    sel.options[0].textContent='Today · '+fmtS(D0);sel.options[1].textContent=(isY?'Yesterday · ':'')+fmtS(p1);sel.options[2].textContent=fmtS(p2);sel.options[3].textContent=fmtS(p3);
    PASTB[1].d=fmtS(p1);PASTB[2].d=fmtS(p2);PASTB[3].d=fmtS(p3)}
 
-  // sign-in: first name must start with a vowel; a name that passed is remembered in this browser
+  // sign-in: accepted user names (jean, mark, greg) or a first name starting with a vowel; a name that passed is remembered in this browser
   {const f=$('#fname'),er=$('#nameErr');try{const k=localStorage.getItem('loniName');if(k)f.value=k}catch(e){}
    f.addEventListener('input',()=>{er.hidden=true});
    document.addEventListener('submit',e=>{if(!e.target||e.target.id!=='loginForm')return;const n=f.value.trim();
-     if(!/^[aeiou]/i.test(n)){e.preventDefault();e.stopImmediatePropagation();er.textContent=n?"This name isn't recognized for the demo.":'Enter your first name.';er.hidden=false;f.focus();return}
-     try{localStorage.setItem('loniName',n)}catch(err){}},true)}
+     if(!(/^[aeiou]/i.test(n)||['jean','mark','greg'].includes(n.toLowerCase()))){e.preventDefault();e.stopImmediatePropagation();er.textContent=n?"This name isn't recognized for the demo.":'Enter your first name.';er.hidden=false;f.focus();return}
+     try{localStorage.setItem('loniName',n)}catch(err){}if(window.T40in)window.T40in(n)},true)}
 
   // rates ticker (illustrative, fictional values)
   {const R=[['30-yr conforming',6.74,0.03],['15-yr conforming',5.98,-0.02],['30-yr jumbo',6.91,0.01],['30-yr FHA',6.42,-0.04],['30-yr VA',6.31,0],['Non-QM DSCR',7.62,0.05],['Non-QM bank statement',7.48,-0.01],['10-yr Treasury',4.31,0.02]];
@@ -5020,7 +5050,7 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
       <div class="small muted" style="margin-top:8px">Figures are kept exactly as calculated, with the rate sheets, guides and documents of that date, for reference and audit. Viewing never recalculates.</div><span class="inline-ids">SL-I-155 · SL-I-171</span></div>`}
   function snapOpen(fn){$('#snTitle').textContent='Step 04 · calculation snapshot · '+fn;$('#snBody').innerHTML=snapHtml(fn).replace('<div class="card snapc">','<div class="snapc">');$('#snM').hidden=false}
   acts.snClose=()=>{$('#snM').hidden=true};
-  // ---- BA 2026-12-06 (Jean): frozen step 04 calculation panels for snapshots, same layout as step 04 "click to check" ----
+  // ---- BA 2026-12-06: frozen step 04 calculation panels for snapshots, same layout as step 04 "click to check" ----
   function snInc(c){const i=c.indexOf(' · ');return i<0?c:`<div class="sninc"><b>${c.slice(0,i)}</b><span>${c.slice(i+3)}</span></div>`}
   const _ms=BASE_SUM, _mav=_ms/12, _mT=_ms+T1+T2+1240, _mEX=T1+T2+1240; // Marquez at snapshot: Oct 14 wire counted, transfers excluded
   function _mq(k,ef,mx,score,flags,status){const inc=_mav*(1-ef),q=Math.min(inc,21000),pit=L[k].pitia,dti=(pit+DEBTS)/q;
@@ -5162,10 +5192,174 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
     box.closest('.pc2').querySelector('[data-psres]').innerHTML=pcCalc(k,pi)}
   document.addEventListener('change',pcUpd);document.addEventListener('input',e=>{if(e.target.dataset&&e.target.dataset.pv==='a')pcUpd(e)});
 
+
+  // ================= v0.40 =================
+  // ---- B-8: usage tracking (PostHog), only on the live site ----
+  const PH_ON=location.hostname==='demo.hiloni.xyz';
+  window.__T=[];
+  function T(ev,p){p=Object.assign({},p||{});window.__T.push([ev,p]);try{if(PH_ON&&window.posthog&&posthog.capture)posthog.capture(ev,p)}catch(e){}}
+  if(PH_ON){
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_zCbayUdNnyMKb2uxXH9FuZpCDFNMXtfbWzknKe2CJy5s',{api_host:'https://us.i.posthog.com',person_profiles:'identified_only',capture_pageview:false,capture_pageleave:false,autocapture:false,
+      session_recording:{maskAllInputs:true,maskTextSelector:'[data-noshift], .ph-no-capture'}});
+    posthog.register({app:'loni-mockup',version:'v0.40'});
+    const nt=document.getElementById('x40Notice');if(nt)nt.hidden=false}
+  window.T40in=function(n){const id=String(n||'').trim().toLowerCase();if(!id)return;
+    try{if(PH_ON&&window.posthog){posthog.identify(id,{user_name:id,internal:id==='jean',$internal_or_test_user:id==='jean'});posthog.register({internal:id==='jean'})}}catch(e){}
+    T('signed_in',{user_name:id})};
+  $('#signOut').addEventListener('click',()=>{T('signed_out');try{if(PH_ON&&window.posthog)posthog.reset()}catch(e){}});
+  // screens
+  const SCRN={home:'Home',brief:'Briefing',files:'Files',lenders:'Lenders',lcard:'Lender card',lfind:'Find lenders',gsearch:'Search',profile:'Profile',adminl:'Admin · Manage lenders',playbook:'Playbook',activity:'Outbox',billing:'Billing',intel:'Intelligence',notyet:'Not yet',team:'Admin · Team activity',hist:'File'};
+  const SIDX={s01:0,file:3,mqpack:5,mqclose:6,ngtrack:2};
+  let T40last=null,T40t=Date.now();
+  function T40screen(v,extra){const fn=VFILE[v];let step=null;
+    if(v==='hist')step=HI;else if(fn)step=(v in SIDX)?SIDX[v]:STEPS[fn].indexOf('c');
+    const p={screen:fn?'File':(SCRN[v]||v),file:fn||null,step:step!=null&&step>=0?String(step+1).padStart(2,'0'):null,view:v==='hist'?'history':'live'};Object.assign(p,extra||{});
+    const key=JSON.stringify(p);if(key===T40last)return;
+    if(T40last){const q=JSON.parse(T40last);q.seconds=Math.round((Date.now()-T40t)/1000);T('screen_left',q)}
+    T40last=key;T40t=Date.now();T('screen_viewed',p)}
+  {const _sv40=showView;showView=function(v){_sv40(v);T40screen(v)}}
+  {const _oh40=openHist;openHist=function(fn,i){_oh40(fn,i);T40screen('hist')}}
+  {const _so40=snapOpen;snapOpen=function(fn){_so40(fn);T('screen_viewed',{screen:'File',file:fn,step:'04',view:'snapshot'})}}
+  // what the broker types never goes into replays
+  {const _sy40=say;say=function(h,w){const m=_sy40(h,w);if(w==='me'&&m)m.classList.add('ph-no-capture');return m}}
+  // key actions
+  let T40fill=null;
+  document.addEventListener('click',e=>{const t=e.target;
+    const f=t.closest('[data-fill]');if(f)T40fill=f.dataset.fill;
+    const a=t.closest('[data-act]');if(a){const k=a.dataset.act;T('action_clicked',{act:k,screen:SCRN[curView]||'File',file:VFILE[curView]||null});
+      if(k==='cmLetter')T('use_in_cover_letter',{file:VFILE[curView]||null});
+      if(k==='fbMail')T('feedback_sent',{screens:Object.keys(FBK).length})}
+    const c=t.closest('[data-snc]');if(c){const z=c.dataset.snc.split(':');T('view_calculation',{file:z[0],row:+z[1],mode:'snapshot'})}
+    const m=t.closest('[data-cm]');if(m)T('view_calculation',{file:VFILE[curView]||null,lender:m.dataset.cm,mode:'live'});
+    const r=t.closest('[data-fbr]');if(r)T('feedback_rating',{screen:fbKey(),rating:RL[+r.dataset.fbr]});
+    if(t.closest('#vBtn')&&!VOICE)T('voice_on')},true);
+  {let pl=0;$('#tourV').addEventListener('play',()=>{if(!pl){pl=1;T('tour_video_played')}})}
+  {const _ig=acts.impGo;acts.impGo=()=>{const up=!$('#impUp').hidden;const n=up?1:Object.keys(isel).filter(k=>isel[k]&&iack[k]).length;T('file_imported',{source:up?'upload':'pos',count:n});_ig()}}
+
+  // ---- shared modal ----
+  document.body.insertAdjacentHTML('beforeend','<div id="x40M" class="ovl" hidden><div class="imc" id="x40Body" style="width:min(720px,94vw)"></div></div>');
+  const x40open=h=>{$('#x40Body').innerHTML=h;$('#x40M').hidden=false};
+  acts.x40Close=()=>{$('#x40M').hidden=true};
+  $('#x40M').addEventListener('click',e=>{if(e.target.id==='x40M')acts.x40Close()});
+  const x40now=()=>new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
+
+  // ---- SL-I-174: step 02 checks, with partner costs ----
+  const CHK=[
+    {k:'basic',n:'Basic consistency',d:'Names, dates and amounts agree across the 1003 and the documents',who:'Loni',cost:0,lock:1,ran:'at import'},
+    {k:'math',n:'Statement math and continuity',d:'Balances roll forward, no missing months or pages',who:'Loni',cost:0},
+    {k:'edit',n:'Signs of document editing',d:'Looks for PDFs that were edited or re-saved',who:'Document verification partner',cost:12},
+    {k:'biz',n:'Business and CPA lookups',d:'Business is active; the CPA or tax preparer is licensed',who:'Business records partner',cost:6},
+    {k:'bank',n:'Bank data straight from the source',d:'Statements pulled from the bank, with the borrower\'s consent through the POS',who:'Bank data partner',cost:15}];
+  const CHREC={Marquez:{edit:'Two statements are scans, not bank downloads',math:'Bank statement income: every month counts'},
+    Nguyen:{biz:'1099 income: confirm the payers and the business'},Chen:{edit:'The lease came in as a scan'},
+    Haddad:{edit:'Cash-out: the statements drive the reserves'},Patel:{biz:'P&L income: the CPA must be licensed',math:'Bank statements back the P&L'},
+    Okafor:{bank:'Asset depletion: $2.65M in balances, straight from the bank is safest'},Brooks:{edit:'Re-saved PDFs were flagged'}};
+  function x40ChkPaint(){let tot=0,n=0;$$('#x40Body [data-chk]').forEach(b=>{if(b.checked){n++;tot+=+b.dataset.cost}});
+    $('#x40Tot').innerHTML=`<b>${n}</b> check${n===1?'':'s'} selected · partner cost <b>$${tot}</b>`;$('#x40Run').disabled=!n}
+  function x40Checks(fn){fn=fn||curFile;const rec=CHREC[fn]||{};
+    x40open(`<div class="hh"><strong>Run the integrity check · ${fn}</strong><span class="sp"></span><button class="ghost" data-act="x40Close">✕</button></div>
+      <div class="small muted" style="margin-bottom:8px">Choose the checks to run. Loni ticked the ones she recommends for this file. Checks from a partner have a cost.</div>
+      <div class="tscroll"><table class="x40tb"><tr><th>Check</th><th>Run by</th><th>Last run</th><th style="text-align:right">Cost</th></tr>
+      ${CHK.map(c=>`<tr><td><label><input type="checkbox" data-chk="${c.k}" data-cost="${c.cost}" ${c.lock||rec[c.k]?'checked':''} ${c.lock?'disabled':''}><span><b>${c.n}</b>${rec[c.k]?'<span class="x40rec">Recommended</span>':''}<br><span class="small muted">${rec[c.k]?'Why: '+rec[c.k]:c.d}</span></span></label></td>
+        <td class="small">${c.who}</td><td class="small">${c.ran?'Ran '+c.ran+' · re-run included':'Not run'}</td><td class="x40c">${c.cost?'$'+c.cost:'Included'}</td></tr>`).join('')}</table></div>
+      <div class="x40tot"><span id="x40Tot"></span><span class="sp"></span><button class="ghost" data-act="x40Close">Cancel</button><button class="btn" id="x40Run" data-act="x40RunGo">Run the checks</button></div>
+      <div class="small muted" style="margin-top:8px">Mockup: partners are fictional and prices are illustrative. Partner costs are billed by the partner, not by Loni. About 2 minutes.</div>
+      <div class="ids"><span>SL-I-174</span><span>D-014</span></div>`);
+    $('#x40Body').dataset.file=fn;$$('#x40Body [data-chk]').forEach(b=>b.addEventListener('change',x40ChkPaint));x40ChkPaint()}
+  acts.x40RunGo=()=>{const fn=$('#x40Body').dataset.file;const sel=$$('#x40Body [data-chk]').filter(b=>b.checked);
+    const names=sel.map(b=>CHK.find(c=>c.k===b.dataset.chk).n),cost=sel.reduce((a,b)=>a+ +b.dataset.cost,0);acts.x40Close();
+    toast(`${sel.length} check${sel.length===1?'':'s'} running on ${fn} · about 2 minutes`);
+    say(`Running ${sel.length} check${sel.length===1?'':'s'} on <strong>${fn}</strong>: ${names.join(', ')}. Partner cost <strong>$${cost}</strong>. I'll flag anything that needs you; to see a finished check, open <strong>Brooks</strong>.<div class="chips"><button class="chip" data-act="brooks">Open Brooks</button></div><div class="why">Mockup: the checks don't actually run here.</div>`);
+    taLog(`Ran the integrity check (${names.length} check${names.length===1?'':'s'}, partner cost $${cost})`,fn,'action',cost?1:0);
+    T('checks_run',{file:fn,checks:sel.map(b=>b.dataset.chk),cost})};
+  acts.histRun=()=>x40Checks(curFile);
+  acts.ngRun=()=>x40Checks('Nguyen');
+
+  // ---- SL-I-175: step 01 force import (sync from the POS, or an updated MISMO file) ----
+  const IMPD={Marquez:{last:'8:58 AM · snapshot v3',rows:[['Homeowner\'s insurance','$120 a month','$135 a month','Payment +$15 a month · step 04 needs review'],['Loan officer note in the POS','—','1 new note','No effect on the numbers']],keep:'Your overrides are kept: the fields they apply to didn\'t change.',rev:['04 Pre-underwrite']},
+    Nguyen:{last:'7:42 AM · snapshot v1',rows:[['Documents','—','Gift letter from Minh\'s parents ($66,000)','Funds to close now reconcile']],keep:'No overrides on this file yet.',rev:[]}};
+  const IMPG=fn=>IMPD[fn]||{last:'last import · snapshot v2',rows:[['Loan data','—','No change','—']],keep:'Your overrides are kept: the fields they apply to didn\'t change.',rev:[]};
+  function x40Imp(fn){fn=fn||curFile;const d=IMPG(fn);
+    x40open(`<div class="hh"><strong>Force import · ${fn}</strong><span class="sp"></span><button class="ghost" data-act="x40Close">✕</button></div>
+      <div class="small muted">Last import: ${d.last}. Loni syncs on her own; use this when you know the file changed.</div>
+      <div class="x40opts"><div class="x40opt"><div class="t">↻ Sync from the POS now</div><div class="d">Pulls the latest application data (MISMO 3.4) and new documents from the POS.</div><button class="btn" data-act="x40ImpPos">Sync now</button></div>
+      <div class="x40opt"><div class="t">⇧ Upload an updated MISMO file</div><div class="d">A MISMO 3.4 export (.xml) from your LOS or POS. Loan data only: borrower documents still come through the POS.</div>
+        <input type="file" id="x40Mf" accept=".xml" hidden><button class="ghost" data-act="x40ImpPick">Choose a file</button> <a href="#" data-act="x40ImpUp" class="small">or use the sample (mockup)</a></div></div>
+      <div id="x40ImpRes"></div><div class="ids"><span>SL-I-175</span><span>D-028</span></div>`);
+    $('#x40Body').dataset.file=fn;$('#x40Mf').addEventListener('change',()=>{if($('#x40Mf').files.length)x40ImpDiff('upload')})}
+  function x40ImpDiff(src){const fn=$('#x40Body').dataset.file,d=IMPG(fn);$('#x40Body').dataset.src=src;
+    $('#x40ImpRes').innerHTML=`<div class="card" style="margin-top:10px"><h2>What changed since the last import</h2>
+      <div class="tscroll"><table class="x40tb"><tr><th>Field</th><th>Before</th><th>Now</th><th>Effect</th></tr>${d.rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>
+      <div class="small" style="margin-top:8px">${d.keep}${d.rev.length?' Marked <b>needs review</b>: '+d.rev.join(', ')+'.':''}</div>
+      <div class="small muted" style="margin-top:4px">For now the latest import is taken as the right one. Your earlier values stay in the import history.</div>
+      <div class="x40tot"><span class="sp"></span><button class="ghost" data-act="x40Close">Cancel</button><button class="btn" data-act="x40ImpApply">Apply the update</button></div></div>`}
+  acts.x40Imp=()=>x40Imp(curView==='hist'?VFILE.hist:curFile);
+  acts.reimport=acts.x40Imp;
+  acts.x40ImpPos=()=>x40ImpDiff('pos');
+  acts.x40ImpPick=()=>$('#x40Mf').click();
+  acts.x40ImpUp=()=>x40ImpDiff('upload');
+  acts.x40ImpApply=()=>{const fn=$('#x40Body').dataset.file,src=$('#x40Body').dataset.src,d=IMPG(fn);acts.x40Close();
+    toast(`${fn} updated from ${src==='pos'?'the POS':'the MISMO file'}`);
+    say(`<strong>${fn}</strong> is updated from ${src==='pos'?'the POS':'your MISMO file'}. ${d.rows.length} change${d.rows.length===1?'':'s'}; ${d.keep.charAt(0).toLowerCase()+d.keep.slice(1)}${d.rev.length?' Step '+d.rev.join(', ')+' needs a quick review before you go on.':''}<div class="why">Mockup: the screens keep their numbers.</div>`);
+    taLog(`Forced an import (${src==='pos'?'sync from the POS':'MISMO file uploaded'})`,fn,'action',0);
+    T('force_import',{file:fn,source:src})};
+  function x40ImpBtn(root){const ch=root&&root.querySelector('.canvas-head');if(!ch||ch.querySelector('[data-act="x40Imp"]'))return;
+    if(!ch.querySelector('.sp'))ch.insertAdjacentHTML('beforeend','<div class="sp"></div>');ch.insertAdjacentHTML('beforeend','<button class="ghost" data-act="x40Imp">↻ Force import</button>')}
+  x40ImpBtn(document.getElementById('v-nguyen'));
+
+  // ---- SL-I-176: start over at step 03 (for design-partner reaction; go-back not specified) ----
+  const SOLN={Okafor:'Crestview',Patel:'Summit Ridge Capital'};
+  function x40Restart(fn){fn=fn||curFile;const c=STEPS[fn].indexOf('c');const ln=SOLN[fn]||'the lender';
+    const warn=c>=6?`<div class="x40warn"><b>${fn} was already submitted to ${ln}.</b> Starting over doesn't withdraw it: tell ${ln} yourself if you change lenders. Conditions and any exceptions already granted may not carry over.</div>`
+      :c===5?`<div class="x40warn"><b>The package for ${ln} is in progress.</b> It is kept as part of version 1 and won't be sent.</div>`:'';
+    x40open(`<div class="hh"><strong>Start over at step 03 · ${fn}</strong><span class="sp"></span><button class="ghost" data-act="x40Close">✕</button></div>
+      <p style="margin:0 0 8px;font-size:13.5px">You go back to <b>Pre-select lenders</b> to add a lender or change your selection. Everything done after step 03 is kept as <b>version 1</b>, read-only, with its dates: results, calculation snapshot${c>=5?', package':''}${c>=6?', submission and conditions':''}.</p>${warn}
+      <div class="x40f"><label class="small muted" for="x40Why">Reason (kept in the file's record)</label><select id="x40Why"><option>Add a backup lender</option><option>Change the lender selection</option><option>Lender declined or suspended the file</option><option>Pricing changed</option><option>The borrower's situation changed</option><option>Other</option></select>
+      <input type="text" id="x40WhyT" placeholder="Details (optional)"></div>
+      <div class="x40tot"><span class="sp"></span><button class="ghost" data-act="x40Close">Cancel</button><button class="btn" data-act="x40RestartGo">Start over at step 03</button></div>
+      <div class="small muted" style="margin-top:8px">Mockup: shown for your reaction. How going back works is still open, and we'd like your view.</div><div class="ids"><span>SL-I-176</span><span>SL-I-160</span></div>`);
+    $('#x40Body').dataset.file=fn}
+  acts.x40Restart=()=>x40Restart(curView==='hist'?VFILE.hist:curFile);
+  acts.x40RestartGo=()=>{const fn=$('#x40Body').dataset.file,why=$('#x40Why').value;acts.x40Close();
+    toast(`${fn}: back at step 03 · version 1 kept`);
+    say(`<strong>${fn}</strong> is back at step 03 (<em>${why.toLowerCase()}</em>). Version 1, everything after step 03, is kept read-only with its dates. Pick the lenders to add or change, and I'll pre-underwrite only what's new.<div class="chips"><button class="chip rec" data-act="x40Go03">★ Open step 03</button></div><div class="why">Mockup: the file stays where it was so you can keep exploring.</div>`);
+    taLog(`Started over at step 03 · reason: ${why}`,fn,'action',1);
+    T('start_over',{file:fn,reason:why})};
+  acts.x40Go03=()=>openHist(curFile,2);
+  {const _oh41=openHist;openHist=function(fn,i){_oh41(fn,i);const ch=$('#histBody .canvas-head');if(!ch)return;
+    if(i===0)x40ImpBtn($('#histBody'));
+    if(i===2&&STEPS[fn][2]==='d'&&STEPS[fn].indexOf('c')>2&&!ch.querySelector('[data-act="x40Restart"]')){if(!ch.querySelector('.sp'))ch.insertAdjacentHTML('beforeend','<div class="sp"></div>');ch.insertAdjacentHTML('beforeend','<button class="ghost" data-act="x40Restart">↺ Start over at step 03</button>')}}}
+
+  // ---- SL-I-177: step 07 manual status (also from the chat) ----
+  const STL=['Submitted','In underwriting','Conditional approval','Conditions','Clear to close','Closing docs out','Funded','Suspended','Declined','Withdrawn'];
+  let x40Prev=null;
+  const STG=['Submitted','In underwriting','Conditional approval','Conditions','Clear to close','Closing docs out','Funded'];
+  function x40Stages(st){const k=STG.indexOf(st);if(k<0)return;$$('#v-okafor .stages .sg').forEach((g,i)=>{g.className='sg'+(i<k?' d':i===k?' c':'');g.querySelector('i').textContent=i<k?'✓':i===k?String(i+1):''})}
+  function x40StSet(fn,st,src){const el=$('#x40St'),sc=$('#x40Src'),sg=$('#v-okafor .stages');const prev={st:el.textContent,src:sc.textContent,cls:sc.className,sg:sg.innerHTML};x40Stages(st);
+    el.textContent=st;sc.className='x40b '+(src==='auto'?'au':'ma');sc.textContent=(src==='auto'?'Automatic · LOS sync, ':src==='chat'?'Manual · from the chat, ':'Manual · ')+x40now();
+    taLog(`Set the loan status to “${st}” (${src==='auto'?'automatic':'manual'})`,fn,'action',0);T('status_set',{file:fn,status:st,source:src});return prev}
+  acts.x40SetSt=()=>{x40open(`<div class="hh"><strong>Set the loan status · Okafor</strong><span class="sp"></span><button class="ghost" data-act="x40Close">✕</button></div>
+      <div class="small muted">Use this to check the LOS sync, or when the file has no LOS sync. The latest update wins, manual or automatic.</div>
+      <div class="x40f"><label class="small muted" for="x40StS">Where the loan is</label><select id="x40StS">${STL.map(x=>`<option${x==='Clear to close'?' selected':''}>${x}</option>`).join('')}</select></div>
+      <div class="x40tot"><span class="sp"></span><button class="ghost" data-act="x40Close">Cancel</button><button class="btn" data-act="x40StGo">Save</button></div><div class="ids"><span>SL-I-177</span></div>`)};
+  acts.x40StGo=()=>{const st=$('#x40StS').value;acts.x40Close();x40Prev=x40StSet('Okafor',st,'manual');toast('Okafor · status set to '+st+' (manual)')};
+  acts.x40StUndo=()=>{if(!x40Prev)return;$('#x40St').textContent=x40Prev.st;$('#x40Src').className=x40Prev.cls;$('#x40Src').textContent=x40Prev.src;$('#v-okafor .stages').innerHTML=x40Prev.sg;x40Prev=null;toast('Status change undone');T('status_undo',{file:'Okafor'})};
+  const STRX=[[/clear(ed)? to close|\bctc\b/,'Clear to close'],[/conditional(ly)? approv/,'Conditional approval'],[/closing docs|docs out/,'Closing docs out'],[/\bfunded\b/,'Funded'],[/\bsuspended\b/,'Suspended'],[/\bdeclined\b/,'Declined'],[/\bwithdrawn\b/,'Withdrawn'],[/in underwriting/,'In underwriting'],[/\bsubmitted\b/,'Submitted']];
+  // chat: tracking first (window capture runs before the other chat handlers), then status updates
+  window.addEventListener('submit',e=>{if(!e.target||e.target.id!=='composer')return;const v=$('#ask').value.trim();if(!v)return;
+    T('chat_sent',{screen:SCRN[curView]||'File',file:VFILE[curView]||null,suggested:T40fill!==null&&v===T40fill});T40fill=null;
+    const t=v.toLowerCase();if(t.includes('?'))return;
+    const fm=['okafor','marquez','patel','haddad','chen','brooks','nguyen'].find(n=>t.includes(n));const fn=fm?fm[0].toUpperCase()+fm.slice(1):curFile;
+    const verb=/\b(is|are|got|now|mark|set|moved|went|status|update)\b/.test(t);const hit=STRX.find(x=>x[0].test(t));
+    if(!hit||!verb)return;e.preventDefault();e.stopImmediatePropagation();say(v.replace(/</g,'&lt;'),'me');$('#ask').value='';
+    if(fn!=='Okafor'){say(`I can set the status on files at step 07. <strong>${fn}</strong> isn't there yet; in this mockup, try it on <strong>Okafor</strong>.`);return}
+    if(curView!=='okafor')showView('okafor');x40Prev=x40StSet('Okafor',hit[1],'chat');
+    say(`<div class="x40card"><div class="r"><b>Status updated · Okafor</b><span class="x40b ma">Manual · from the chat</span></div><div class="small" style="margin-top:4px">${x40Prev.st} → <b>${hit[1]}</b> · ${x40now()}</div><div class="small muted" style="margin-top:2px">The latest update wins: a newer LOS sync would replace it.</div><div class="chips"><button class="chip" data-act="x40StUndo">Undo</button></div></div>`)},true);
   $('#signOut').addEventListener('click',()=>location.reload());
 })();
 </script>
 <!-- Release banner (added by Release Manager to the published copy only) -->
-<div id="sl-release-banner" aria-label="Release label" style="position:fixed;right:12px;bottom:8px;z-index:2147483647;pointer-events:none;font:500 11px/1.4 Inter,-apple-system,BlinkMacSystemFont,sans-serif;color:#5b3a63;background:rgba(255,255,255,.82);border:1px solid rgba(91,58,99,.18);border-radius:999px;padding:2px 9px;letter-spacing:.01em">v0.39 · Prototype — fictional data</div>
+<div id="sl-release-banner" aria-label="Release label" style="position:fixed;right:12px;bottom:8px;z-index:2147483647;pointer-events:none;font:500 11px/1.4 Inter,-apple-system,BlinkMacSystemFont,sans-serif;color:#5b3a63;background:rgba(255,255,255,.82);border:1px solid rgba(91,58,99,.18);border-radius:999px;padding:2px 9px;letter-spacing:.01em">v0.40 · Prototype — fictional data</div>
 </body>
 </html>
