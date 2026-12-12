@@ -1,0 +1,11 @@
+{
+ "note": "Loni mockup users: SHA-256 of the lower-case first name. Password = the same first name. Managed by the Release Manager.",
+ "users": [
+  "4ff17bc8ee5f240c792b8a41bfa2c58af726d83b925cf696af0c811627714c85",
+  "cd0b9452fc376fc4c35a60087b366f70d883fc901524daf1f122fbd319384f6a",
+  "6201eb4dccc956cc4fa3a78dca0c2888177ec52efd48f125df214f046eb43138",
+  "21297e6e966afbd06e8f08c4525ae2edcbd3696cc6bc436037e278d4b1e67b4d",
+  "cde48537ca2c28084ff560826d0e6388b7c57a51497a6cb56f397289e52ff41b",
+  "0d2c690e7dd5f94780383e9dfa1f4def044319104ad16ab15e45eeb2a8dfc81b"
+ ]
+}
