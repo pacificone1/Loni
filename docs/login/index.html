@@ -1779,6 +1779,75 @@ body.dark .x47lx dd{color:#E9DDF0}
 #x48sp[hidden],#x48b[hidden],#x48pill[hidden],#x48menu[hidden]{display:none}
 body.dark #x48b,body.dark #x48menu{background:#231432}
 @media (max-width:700px){#x48sp{display:none}#x48b{left:12px!important;right:12px;bottom:12px;top:auto!important;width:auto;transform:none!important}}
+
+/* ---- v0.41 · references, spoken feedback, coverage ---- */
+.xrefp{position:relative}
+.xref{position:absolute;top:-8px;left:8px;z-index:6;font:600 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em;background:#5A4A5C;color:#fff;border-radius:6px;padding:3px 6px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.18);white-space:nowrap}
+.xref:hover{background:#C42A8E}
+.xref.scr{background:#7E1463;font-size:11.5px;padding:4px 7px;top:-6px}
+.xref.scr.root{left:auto;right:14px;top:6px}
+#thread>.xref{position:sticky;top:2px;left:auto;display:inline-block;margin:0 0 4px 6px;z-index:7;align-self:flex-start;width:auto!important;max-width:max-content;flex:none}
+.xfbtools{display:flex;align-items:center;gap:8px;margin:8px 0 2px;flex-wrap:wrap}
+.xmic{font-size:12px;padding:5px 9px;user-select:none;-webkit-user-select:none;touch-action:none}
+.xmic.on{background:#C42A8E;color:#fff;border-color:#C42A8E}
+.xlisten{font-size:12px;font-weight:700;color:#C42A8E}
+.xlisten.wait{color:var(--muted);font-weight:500}
+.xrefsw{font-size:12px;display:flex;align-items:center;gap:4px;margin-left:auto;cursor:pointer}
+.xhint{margin:0 0 6px;font-size:11.5px}
+.xfilehint{margin:-2px 0 6px;font-size:11.5px;color:#8A6100}
+#helpView .hgrid>div>.xref{position:static;display:inline-block;margin:0 0 4px}
+#helpView .hcard>.xref{top:6px;left:auto;right:180px}
+#xRefHelp.on{background:#F6ECF3;border-color:#C42A8E;color:#7E1463}
+.xrefhelp{margin-top:6px;font-size:12px}
+.xrefcard{background:#F6ECF3;border:1px solid #E7C6DA;border-radius:10px;padding:9px 11px;font-size:12.5px;margin:8px 0 2px}
+.xrefline{margin:4px 0 0;font-size:11.5px}
+.xrefdemo{font:600 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;background:#5A4A5C;color:#fff;border-radius:5px;padding:2px 5px}
+body.dark .xrefcard{background:#2C1A3E;border-color:#4A3460}
+#xInterim{background:#FBF6FA;border-radius:8px;padding:6px 8px;margin:4px 0;font-style:italic}
+.xmode{font-size:11.5px;display:flex;align-items:center;gap:5px;margin:6px 0 2px}
+.xmode select{font:inherit;font-size:11.5px;border:1px solid var(--line);border-radius:6px;padding:2px 4px;background:#fff}
+#xPtt{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:130;display:flex;align-items:center;gap:12px;background:#fff;border:2px solid #C42A8E;border-radius:16px;padding:10px 16px 10px 10px;min-width:300px;max-width:min(560px,92vw);box-shadow:0 14px 40px rgba(30,10,40,.28);font-size:14px}
+#xPtt .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--avimg,#F2B8DA) center/cover;box-shadow:0 0 0 3px #fff,0 0 0 6px #C42A8E;animation:xpulse 1.1s ease-in-out infinite}
+#xPtt .hd{font-weight:700;color:#7E1463}#xPtt .hd b{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#5A4A5C;color:#fff;border-radius:5px;padding:1px 6px;font-size:12px}
+#xPtt .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#E0245E;margin-right:7px;animation:xblink 1s infinite}
+#xPtt .live{color:var(--ink2,#3b2a3a);font-size:13px;margin-top:2px;max-height:3.2em;overflow:hidden}
+#xPtt.wait{border-color:#9A8A98}#xPtt.wait .av{animation:none;box-shadow:0 0 0 3px #fff,0 0 0 6px #C9BCC7}#xPtt.wait .hd{color:#5A4A5C}
+#xPtt.done{border-color:#2E7A57}#xPtt.done .av{animation:none;box-shadow:0 0 0 3px #fff,0 0 0 6px #2E7A57}#xPtt.done .hd{color:#2E7A57}
+#xPtt.none{border-color:#B8860B}#xPtt.none .av{animation:none;box-shadow:0 0 0 3px #fff,0 0 0 6px #E0B36A}#xPtt.none .hd{color:#8A6100}
+@keyframes xpulse{0%,100%{box-shadow:0 0 0 3px #fff,0 0 0 6px #C42A8E}50%{box-shadow:0 0 0 3px #fff,0 0 0 11px rgba(196,42,142,.35)}}
+@keyframes xblink{50%{opacity:.25}}
+.xtalk{outline:3px dashed #E0245E!important;outline-offset:4px;border-radius:10px}
+.xlis{box-shadow:0 0 0 3px #E0245E!important;border-radius:50%}
+#fbTxt.xflash{animation:xflash 1.6s ease}
+@keyframes xflash{0%{background:#E9F4EE;border-color:#2E7A57}100%{background:#fff}}
+body.dark #xPtt{background:#231432}body.dark #xPtt .live{color:#E9DDEA}
+.xcov{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 12px;background:#FBF7F5}
+.xbar{display:flex;height:8px;border-radius:999px;background:#EEE6EC;overflow:hidden;margin:8px 0}
+.xbar i{display:block;height:100%;background:#2E7A57}.xbar i.s{background:#E9C46A}
+.xcovl{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 12px;font-size:12.5px;margin-top:6px}
+.xcovl .f{color:#2E7A57}.xcovl .s{color:#8A6100}.xcovl .n{color:var(--muted)}
+.xwant{margin-top:10px}.xwant .w{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line);font-size:13px}.xwant .w .sp{flex:1}
+.xq{border-top:1px solid var(--line);padding:10px 0;font-size:13.5px}
+.xq select,.xq input,.xq textarea{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:8px;padding:6px 8px;margin-top:6px;width:100%;box-sizing:border-box;background:#fff}
+.xq .row{display:flex;gap:8px;align-items:center;margin-top:6px}
+.xchg{border:1px solid #E9C46A;background:#FFFBF0;border-radius:12px;padding:12px 14px;margin:0 0 14px}
+.xchg .it{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid #F1E3B8;font-size:13px}.xchg .it:first-of-type{border-top:0}.xchg .it .sp{flex:1}
+/* SL-I-184: no greyed switches outside scenario mode */
+body:not(.scenario) #deciding .switch{display:none}
+body:not(.scenario) #deciding .dep{grid-template-columns:1fr auto auto}
+#deciding .dep>.xpill{font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 10px;background:#EFEAF0;color:#5A4A5C}
+#deciding .dep>.xpill.in{background:#E9F4EE;color:#2E7A57}
+body.scenario .canvas{box-shadow:inset 0 5px 0 #E0B36A;background:#FFFCF4}
+/* SL-I-187: dark mode */
+body.dark .xcov,body.dark .xq select,body.dark .xq input,body.dark .xq textarea,body.dark .xmode select{background:#1B0F28;color:#F6EDF3;border-color:#4A3460}
+body.dark .xchg{background:#2A2112;border-color:#6B5524}
+body.dark #xInterim{background:#2C1A3E}
+body.dark.scenario .canvas{background:#221830}
+body.dark #v-okafor [style*="color:#9A6208"]{color:#F0C36A!important}
+body.dark #v-okafor .card,body.dark #v-patel .card,body.dark #v-ngtrack .card{background:var(--card)}
+body.dark #v-okafor table td,body.dark #v-patel table td,body.dark #v-ngtrack table td,body.dark #v-okafor table th,body.dark #v-patel table th,body.dark #v-ngtrack table th{border-color:#3E2A52}
+body.dark #v-ngtrack tr[style*="background"],body.dark #v-ngtrack td[style*="background"]{background:#2C1A3E!important}
+body.dark #v-ngtrack [class*="ev"],body.dark #v-ngtrack .pill{filter:none}
 @media print{
   body.fbprint .app,body.fbprint #fbPanel,body.fbprint .ovl,body.fbprint #toast,body.fbprint .mtabs{display:none!important}
   body.fbprint #fbPrint{display:block!important;font-family:Inter,system-ui,sans-serif;color:#311847}
@@ -1859,6 +1928,7 @@ body.dark #x48b,body.dark #x48menu{background:#231432}
   <div class="hh"><strong>Help</strong><span class="sp"></span><button class="ghost" data-act="helpClose">✕ Close</button></div>
   <div id="x42help"></div>
   <div class="hgrid">
+ <div><h4>Giving feedback</h4><ul><li><b>☆ Feedback</b> (top right): rate each screen and comment as you go</li><li><b>Talk instead of typing</b>: hold <b>Space</b> or the 🎙 button, talk, then let go. Loni keeps only the text, never the audio. Please use no real borrower names</li><li><b>Screen references</b>: every screen and panel has a tag such as S04.2 (step 04, panel 2). They show automatically while Feedback is on; click one to add it to your comment. You can also turn them on here or in your avatar menu</li><li><b>Send</b>: review, then send in one go, or send as you go</li></ul><button class="ghost xrefhelp" data-xrefhelp="1">Turn screen references on</button></div>
    <div><h4>Getting around</h4><ul><li><b>Home</b>: your day, your numbers, where to start</li><li><b>Files</b>: open files and the history of closed files</li><li><b>Loni</b> (left): ask anything or tell her what to do</li><li><b>Steps bar</b> (top): click any finished step to see what happened</li><li>Quick search: press <kbd>⌘</kbd> <kbd>K</kbd></li></ul></div>
    <div><h4>How Loni works</h4><ul><li>Loni prepares; <b>you decide and you send</b>. Nothing goes out on its own.</li><li>Every result shows its source: published rule, written clarification, past outcome or Loni's inference.</li><li>Eligibility comes from lender rules, never from past outcomes alone.</li></ul></div>
    <div><h4>Your data</h4><ul><li>Borrower documents always come through your POS.</li><li>Borrower contact details come from your POS and CRM and are read-only in Loni.</li><li>Your notes on a file stay internal unless you include one in a cover letter.</li><li>Your Playbook belongs to your brokerage and is never shared with others.</li><li>Lender-portal passwords are never stored.</li></ul></div>
@@ -1921,7 +1991,7 @@ body.dark #x48b,body.dark #x48menu{background:#231432}
 <div id="fbPrint" class="ph-no-capture"></div>
 <div id="fbOffM" class="ovl" hidden><div class="imc" style="width:min(480px,94vw)"><div class="hh"><strong>Turn feedback off?</strong></div>
 <p style="margin:4px 0 12px;font-size:14px">You rated <b id="fbOffN"></b>. Feedback is not kept unless you save it as a PDF or send it to Loni's team.</p>
-<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button class="ghost" data-act="fbKeep">Keep feedback on</button><button class="ghost" data-act="fbDiscard">Discard and turn off</button><button class="ghost" data-act="fbPdf">⇩ Save as PDF</button><button class="btn" data-act="fbMail">✉ Send to Loni's team</button></div></div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button class="ghost" data-act="fbKeep">← Resume feedback</button><button class="ghost" data-act="fbDiscard">Discard and turn off</button><button class="ghost" data-act="fbPdf">⇩ Save as PDF</button><button class="btn" data-act="fbMail">✉ Send to Loni's team</button></div></div></div>
 <div id="rlM" class="ovl" hidden><div class="imc" style="max-width:640px"><div class="hh"><strong>Room left · what it means and how it is calculated</strong><span class="sp"></span><button class="ghost" data-act="rlClose">✕</button></div><div id="rlBody"></div></div></div>
 <div id="optM" class="ovl" hidden><div class="imc optc"><div class="hh"><strong>Borrower options sheet · Marquez</strong><span class="sp"></span><button class="ghost" data-act="optPrint">⇩ Print / PDF</button><button class="ghost" data-act="optClose">✕</button></div><div id="optBody"></div></div></div>
 <div id="cmM" class="ovl" hidden><div class="imc"><div class="hh"><strong id="cmT"></strong><span class="sp"></span><button class="ghost" data-act="cmClose">✕</button></div><div id="cmBody"></div></div></div>
@@ -1951,7 +2021,7 @@ body.dark #x48b,body.dark #x48menu{background:#231432}
       <button class="ghost" id="helpBtn" title="Help">? Help</button>
       <button class="ghost owneronly" id="adminBtn" aria-haspopup="true">⚙ Admin</button>
       <span class="org" id="orgName">Pacific Brokerage</span><div class="avatar" id="avatar" title="Your account">JB</div>
-      <div id="userMenu" hidden><div class="who" id="umWho"></div><div class="umorg">Pacific Brokerage · NMLS #000000</div><div class="umcred"><b>730</b> credits left</div><button data-act="profile" id="umProfile">My profile</button><button id="umAdmin" class="owneronly">⚙ Admin ›</button><button id="umDark">☾ Dark mode</button><button id="umTk">Show the rates ticker</button><button id="umIds">Review annotations: off</button><button data-act="billing" id="umBilling" class="owneronly">Billing &amp; credits</button><div class="umrole"><div class="small muted">View as (mockup)</div><div class="roles"><button data-role="owner">Administrator</button><button data-role="lo">Loan officer</button></div></div><button id="signOut">Sign out</button></div>
+      <div id="userMenu" hidden><div class="who" id="umWho"></div><div class="umorg">Pacific Brokerage · NMLS #000000</div><div class="umcred"><b>730</b> credits left</div><button data-act="profile" id="umProfile">My profile</button><button id="umAdmin" class="owneronly">⚙ Admin ›</button><button id="umDark">☾ Dark mode</button><button id="umTk">Show the rates ticker</button><button id="umIds">Review annotations: off</button><button id="umRefs">Screen references: off</button><button data-act="billing" id="umBilling" class="owneronly">Billing &amp; credits</button><div class="umrole"><div class="small muted">View as (mockup)</div><div class="roles"><button data-role="owner">Administrator</button><button data-role="lo">Loan officer</button></div></div><button id="signOut">Sign out</button></div>
     </div>
     <div class="fmenu" id="fileMenu" role="menu">
       <input id="fileSearch" placeholder="Search files (name, lender, status…)">
@@ -2145,7 +2215,7 @@ body.dark #x48b,body.dark #x48menu{background:#231432}
         <div class="small muted" style="margin:8px 0 6px">Everything else is accepted as classified. To see what happens if a transaction is treated differently, start a scenario: the working file stays unchanged.</div>
         <div class="scen"><strong>Scenario only · working file unchanged.</strong>&nbsp;Every figure on this screen reflects the scenario. <span style="flex:1"></span><button class="btn sec" data-act="scenario">Discard scenario</button></div>
         <div class="dep"><button class="switch on locked" data-dep="big" aria-label="Include Oct 14 deposit"></button>
-          <div><strong>Oct 14 · Wire from Studio Nine LLC · $46,200</strong> <a href="#" data-act="evidence" class="small" style="color:var(--plum-deep)">Evidence</a><div class="impact">Over 150% of the average deposit. Crestview counts it (invoice on file); Summit Ridge requires a letter of explanation.</div></div>
+          <div><strong>Oct 14 · Wire from Studio Nine LLC · $46,200</strong> <a href="#" data-act="evidence" class="small" style="color:var(--plum-deep)" title="Opens the October business statement (page 2) and the matching invoice">📄 October statement p. 2 · Invoice SN-104</a><div class="impact">Over 150% of the average deposit. Crestview counts it (invoice on file); Summit Ridge requires a letter of explanation.</div></div>
           <div class="small muted">Counted</div><div class="small" data-live="dep-big">Decides Summit Ridge</div></div>
         <div class="dep"><button class="switch locked" data-dep="t1" aria-label="Include Mar 3 transfer"></button>
           <div><strong>Mar 3 · Transfer from personal savings · $3,800</strong><div class="impact">Transfers between own accounts are excluded by every selected lender.</div></div>
@@ -4272,11 +4342,11 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   let FBK={};try{FBK=JSON.parse(localStorage.getItem('loniFB')||'{}')}catch(e){}
   const fbStore=()=>{try{localStorage.setItem('loniFB',JSON.stringify(FBK))}catch(e){}};
   const RL={1:"Don't like",2:'Like',3:'Love'},RE={1:'👎',2:'👍',3:'❤️'};
-  const fbKey=()=>{const f=VFILE[curView];const t=($('#viewTitle').textContent||curView).trim();return f?f+' · '+t:t};
+  const fbKey=()=>{const f=VFILE[curView];const t=($('#viewTitle').textContent||curView).trim();const c=window.__xcode?window.__xcode():'';const nm=window.__xname?window.__xname(c):'';return c?(c+' · '+(f?f+' · ':'')+(nm||t)):(f?f+' · '+t:t)};
   function fbSync(){if($('#fbPanel').hidden)return;const k=fbKey(),r=FBK[k]||{};$('#fbScr').textContent=k;
     $$('.fbr button').forEach(b=>b.classList.toggle('on',+b.dataset.fbr===r.r));$('#fbTxt').value=r.t||'';
     $('#fbSaved').textContent=r.at?'Saved '+r.at:'';const n=Object.keys(FBK).length;$('#fbCount').textContent=n?'· '+n+' screen'+(n>1?'s':''):''}
-  function fbSave(){const k=fbKey(),r=FBK[k]||{};r.t=$('#fbTxt').value.trim();if(!r.r&&!r.t){delete FBK[k]}else{r.at=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});FBK[k]=r}fbStore();fbSync()}
+  function fbSave(){const k=fbKey(),r=FBK[k]||{};r.t=$('#fbTxt').value.trim();if(!r.r&&!r.t){delete FBK[k]}else{r.at=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});r.v='v0.41';FBK[k]=r}fbStore();fbSync()}
   new MutationObserver(fbSync).observe($('#viewTitle'),{childList:true,characterData:true,subtree:true});
   const _sv2=showView;showView=function(v){_sv2(v);fbSync()};
   $('#fbBtn').addEventListener('click',()=>{const on=$('#fbPanel').hidden;if(!on){acts.fbOff();return}$('#fbPanel').hidden=false;$('#fbBtn').classList.add('on');$('#fbPanel').classList.remove('min');fbSync();toast('Feedback on: rate any screen as you go')});
@@ -4289,12 +4359,12 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   let fbT;$('#fbTxt').addEventListener('input',()=>{clearTimeout(fbT);fbT=setTimeout(fbSave,500)});
   const esc=t=>String(t).replace(/[<>&]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;'})[c]);
   const fbRows=()=>Object.entries(FBK).filter(([k,r])=>r.r||r.t);
-  acts.fbReview=()=>{const rows=fbRows();$('#fbRevBody').innerHTML=rows.length?`<div class="small muted">${rows.length} screen${rows.length>1?'s':''} · ${['1','2','3'].map(x=>RE[x]+' '+rows.filter(([k,r])=>r.r==x).length).join(' · ')}</div>`+rows.map(([k,r])=>`<div class="fbrow"><strong>${esc(k)}</strong><span>${r.r?RE[r.r]+' '+RL[r.r]:'<span class="muted">not rated</span>'}</span>${r.t?`<div class="q">${esc(r.t)}</div>`:''}</div>`).join(''):'<div class="small muted">No feedback yet. Rate a screen with the panel at the bottom right.</div>';$('#fbReviewM').hidden=false};
+  acts.fbReview=()=>{const rows=fbRows();$('#fbRevBody').innerHTML=rows.length?`<div class="small muted">${rows.length} screen${rows.length>1?'s':''} · ${['1','2','3'].map(x=>RE[x]+' '+rows.filter(([k,r])=>r.r==x).length).join(' · ')}</div>`+rows.map(([k,r])=>`<div class="fbrow"><strong>${esc((r.v||'v0.41')+' · '+k)}</strong><span>${r.r?RE[r.r]+' '+RL[r.r]:'<span class="muted">not rated</span>'}</span>${r.t?`<div class="q">${esc(r.t)}</div>`:''}</div>`).join(''):'<div class="small muted">No feedback yet. Rate a screen with the panel at the bottom right.</div>';$('#fbReviewM').hidden=false};
   acts.fbRevClose=()=>{$('#fbReviewM').hidden=true};
   acts.fbPdf=()=>{const rows=fbRows();if(!rows.length){toast('Rate at least one screen first.');return}
     const d=new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
-    $('#fbPrint').innerHTML=`<div class="ph"><h1>Loni mockup v0.29 · design partner feedback</h1><div>${esc(USER||'Design partner')} · Pacific Brokerage · ${d} · ${rows.length} screens</div></div>
-      <table><tr><th>Screen</th><th>Rating</th><th>Comments</th></tr>${rows.map(([k,r])=>`<tr><td>${esc(k)}</td><td>${r.r?RL[r.r]:'—'}</td><td style="white-space:pre-wrap">${esc(r.t||'')}</td></tr>`).join('')}</table>`;
+    $('#fbPrint').innerHTML=`<div class="ph"><h1>Loni mockup v0.41 · design partner feedback</h1><div>${esc(USER||'Design partner')} · Pacific Brokerage · ${d} · ${rows.length} screens</div></div>
+      <table><tr><th>Screen</th><th>Rating</th><th>Comments</th></tr>${rows.map(([k,r])=>`<tr><td>${esc((r.v||'v0.41')+' · '+k)}</td><td>${r.r?RL[r.r]:'—'}</td><td style="white-space:pre-wrap">${esc(r.t||'')}</td></tr>`).join('')}</table>${window.__xPdfExtra?window.__xPdfExtra():''}`;
     fbDone=true;document.body.classList.add('fbprint');toast('Choose "Save as PDF" in the print window');setTimeout(()=>{try{window.print()}catch(e){}document.body.classList.remove('fbprint')},300)};
   acts.fbMail=()=>{const rows=fbRows();const sum=rows.map(([k,r])=>`- ${k}: ${r.r?RL[r.r]:'not rated'}${r.t?' / '+r.t.replace(/\n/g,' '):''}`).join('\n');
     const body=`Hi Loni team,\n\nHere is my feedback on the Loni mockup (PDF attached).\n\n${sum}\n\n${USER||''}`;
@@ -6144,6 +6214,203 @@ $('#helpBtn').addEventListener('click',()=>{$('#helpView').hidden=false;$('#admi
   function x48Gift(){const me=U()==='me'?'Your loan officer':U();return `Here's the draft for <strong>Minh</strong>. It goes out through the POS, with the gift letter template attached; I never send it, you do.<div class="card" style="margin:8px 0;padding:10px 12px;font-size:13px" data-noshift><div class="small muted">To: Minh Nguyen · via the POS · Nguyen file</div><div style="margin-top:6px">Hi Minh,<br><br>To move your file forward, we need two documents for the $66,000 gift from your parents: the signed gift letter (template attached) and the bank statement showing the funds leaving their account. You can upload both in the portal.<br><br>Thanks,<br>${me}</div></div><div class="chips"><button class="chip" data-x48c="send">Open in the POS to send</button></div>`}
   document.addEventListener('click',e=>{const c=e.target.closest('[data-x48c]');if(!c)return;if(c.dataset.x48c==='gift'){say('Draft the gift letter request to Minh','me');setTimeout(()=>say(x48Gift()),250)}else toast('In the product, this opens the message in your POS, ready for you to send.')});
   window.__TOUR={n:TOUR.length,go:i=>{X48.i=i;x48Start(i)},el:i=>!!x48El(TOUR[i]),rect:i=>{const e=x48El(TOUR[i]);return e?x48Rect(e):null},end:()=>x48End(false),mode:()=>MODE,i:()=>X48.i,on:()=>X48.on};
+
+  // ================= v0.41 · screen references (SL-I-188), spoken feedback (189), coverage (190), version (191), changes (192), keep-one (193), real file (194) =================
+  const XVER='v0.41';
+  const XSCR={home:'H',brief:'BR',files:'FI',lenders:'LE',lcard:'LC',lfind:'LF',gsearch:'SR',profile:'PR',adminl:'AL',playbook:'PB',activity:'OB',billing:'BI',intel:'IN',notyet:'NY',team:'TM',ov:'BC',hist:'HX',ngtrack:'S01-T',s01:'S01',nguyen:'S01',brooks:'S02',chen:'S03',file:'S04',haddad:'S05',patel:'S06',mqpack:'S06',okafor:'S07',mqclose:'S07'};
+  const XNAME={"S01": "Step 01 \u00b7 Import", "S01-T": "Step 01 \u00b7 Compare both tracks", "S02": "Step 02 \u00b7 Integrity check", "S03": "Step 03 \u00b7 Pre-select lenders", "S04": "Step 04 \u00b7 Pre-underwrite", "S05": "Step 05 \u00b7 Solve for yes", "S06": "Step 06 \u00b7 Package and submit", "S07": "Step 07 \u00b7 Manage to closing", "H": "Home", "BR": "Briefing", "FI": "Files", "LE": "Lenders", "LC": "Lender card", "LF": "Find lenders", "AL": "Manage lenders", "PB": "Playbook", "OB": "Outbox", "IN": "Loan intelligence", "NY": "Not yet", "TM": "Team activity", "BC": "Borrower card", "HX": "Earlier file (history)", "HE": "Help", "SR": "Search", "PR": "Profile", "BI": "Billing", "SI": "Sign-in", "L": "Loni's panel"};
+  const XMAP={"H": {".hero": 1, ".resume": 2, ".choices": 3, ".since": 4, ".perf": 5, "#wfTile": 6}, "BR": {"needs you today": 1, "#brReq": 2, "changed since yesterday": 3, "pipeline": 4, "#brLocks": 5, "#brOpp": 6, "not yet on loni": 7}, "FI": {"#impAlert": 1, "#pbwCard": 2, "#closedCard": 3}, "LE": {"your panel": 1, "#agPanel": 2, "waiting for your review": 3}, "LF": {"scenario": 1, "#fCompare": 2, "results": 3}, "AL": {".banner": 1, "lenders": 2, "change log": 3}, "PB": {"entries": 1, "how loni uses what": 2, "grow the playbook": 3, "who sees what": 4}, "OB": {".banner": 1, ".card": 2, "gone quiet": 3, "how loni writes": 4}, "IN": {"outcomes": 1, "#pscCard": 2, "where files go": 3, "lender scorecard": 4, "lessons learned": 5}, "NY": {".impalert": 1, "#nyList": 2}, "TM": {"persontypeall actionsoverridescr": 1}, "SR": {"all my lenderscrestview lendingh": 1, "results": 2}, "PR": {"you": 1, "emails": 2, "preferences": 3, "briefing and notifications": 4}, "BI": {"how credits are used": 1, "usage this month by": 2, "credit packs": 3, "purchases": 4}, "S01": {".x41sum": 1, ".agcy": 2, "reported vs supported": 3, "evidence": 4, "notes": 5, "history and notes": 6}, "S01-T": {".banner": 1, "one list": 2, "aus readiness": 3, "income under agency rules": 4, "cure plan": 5, "checklist": 6, "options sheet": 7}, "S02": {".banner": 1, "result": 2, "to review": 3, "passed": 4, "checks on this file": 5}, "S03": {"the file in one": 1, "pre selection": 2, "against each hard limit": 3}, "S04": {".banner": 1, "#reco": 2, "#blockers": 3, "#deciding": 4, "#lenders": 5, "evidence and calculations": 6, "other paths to explore": 7, "history and notes": 8}, "S05": {"#evCard": 1, ".banner": 2, "why no lender fits": 3, "what wants": 4, "paths to yes": 5, "improve the rate": 6, "considered and set aside": 7, "confirm with before going": 8}, "S06": {".banner": 1, "before it goes out": 2, "package": 3, "cover letter": 4, "package against checklist": 5, "pre flight": 6, "what gets shared with": 7, "how it goes out": 8, "#dr-patel": 9, "borrower options sheet": 10, "#lcrCard": 11, "#dr-mqpack": 12}, "S07": {".banner": 1, "where the loan is": 2, "#lockCard": 3, "conditions": 4, "evidence": 5, "history and lessons": 6, "record": 7}, "BC": {".x41ov": 1}, "HX": {".x41sum": 1, ".x46hxc": 2, "reported vs supported": 3, "evidence": 4, "history and notes": 5}, "LC": {"your mental map": 1, "contacts and channel": 2, "compensation and where the": 3, "#lcPrice": 4, "track record on your": 5, "do s and don": 6, "what the playbook knows": 7, "programs and data": 8, "files with": 9}, "HE": {"giving feedback": 1, "getting around": 2, "how loni works": 3, "your data": 4, "the steps for non qm and agency ": 5, "contact us": 6}};
+  const XMOD={ctM:'M-CONT',agM:'M-AGY',snM:'M-SNAP',prM:'M-PROP',impModal:'M-IMP',fbReviewM:'M-FB',fbOffM:'M-FBOFF',rlM:'M-ROOM',optM:'M-OPT',cmM:'M-CALC',ccM:'M-CRED',upM:'M-UPL',tourM:'M-VID',x43pop:'M-NOTE',x44cf:'M-CONF',xSentM:'M-SENT'};
+  const XMOD40=[[/^Run the integrity/,'M-INTEG'],[/^Force import/,'M-POS'],[/^Start over/,'M-RESET'],[/^Set the loan status/,'M-STAT'],[/^Add a lender alongside/,'M-ALONG'],[/^Request another check/,'M-CHK']];
+  const XSEL='.card,section,details,.banner,.hero,.resume,.agcy,.x41sum,.x46hxc,.x41ov,.choices,.since,.perf,.wft,.impalert,.nyg';
+  const XCLS=['banner','hero','resume','agcy','x41sum','x46hxc','x41ov','choices','since','perf','wft','impalert','nyg'];
+  window.__xcode=()=>XSCR[curView]||'';window.__xname=c=>XNAME[c]||'';
+  const xU=()=>((typeof USER!=='undefined'&&USER)||'me');
+  const xLS=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}};
+  const xSS=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+  const XSTRIP=/\b(crestview|harborline|summit ridge|pacific arch|northgate|larkmoor|ridgefold|brightmoor|samir|elena|minh|wei|grace|marquez|nguyen|haddad|brooks|patel|okafor|chen)('?s)?\b/g;
+  function xNorm(t){return String(t||'').toLowerCase().replace(XSTRIP,' ').replace(/[0-9$,.%·:()\-–—•★✓○◆!?"'’]+/g,' ').replace(/\s+/g,' ').trim().slice(0,32)}
+  function xKeyOf(e){if(e.id)return '#'+e.id;const c=XCLS.find(x=>e.classList.contains(x));if(c)return '.'+c;const h=e.matches('details')?e.querySelector('summary'):e.querySelector('h1,h2,h3,h4,summary,strong');let raw=(h?h.textContent:e.textContent)||'';raw=raw.split('·').map(xNorm).find(x=>x)||'';const t=raw.split(' ').slice(0,4).join(' ');return t||('.'+(e.className||'x').split(' ')[0])}
+  function xPanels(root){return [...root.querySelectorAll(XSEL)].filter(e=>{if(e.classList.contains('canvas-head'))return false;const p=e.parentElement&&e.parentElement.closest(XSEL);return !p||p===root||!root.contains(p)})}
+  function xKeys(root){const seen={};return xPanels(root).map(e=>{let k=xKeyOf(e);seen[k]=(seen[k]||0)+1;if(seen[k]>1)k+='~'+seen[k];return [e,k]})}
+  window.__xcollect=()=>{const v=curView,root=$('#v-'+v);return {v,code:XSCR[v]||null,keys:root?xKeys(root).map(x=>x[1]):[]}};
+  window.__xcollectHelp=()=>[...$$('#helpView .hgrid > div')].map(d=>xNorm((d.querySelector('h4')||d).textContent));
+  function xRefOfEl(el){const code=XSCR[curView];const root=$('#v-'+curView);if(!code||!root||!root.contains(el))return null;for(const [e,k] of xKeys(root)){if(e.contains(el)){const n=(XMAP[code]||{})[k];return n?code+'.'+n:code}}return code}
+  let XREFS=false;
+  function xTag(el,ref,cls){if(!el)return;let t=null;for(const c of el.children)if(c.classList&&c.classList.contains('xref')){t=c;break}
+    if(!t){t=document.createElement('span');t.className='xref'+(cls?' '+cls:'');t.setAttribute('data-noshift','');t.title='Screen reference · click to '+(xfbOpen()?'add it to your feedback':'copy');if(getComputedStyle(el).position==='static')el.classList.add('xrefp');el.prepend(t)}
+    if(t.textContent!==ref){t.textContent=ref;t.dataset.xref=ref}}
+  function xClear(){$$('.xref').forEach(t=>{const p=t.parentElement;t.remove();if(p)p.classList.remove('xrefp')})}
+  function xPaint(){if(!XREFS)return;const v=curView,code=XSCR[v],root=$('#v-'+v);
+    if(root&&code){const ch=root.querySelector('.canvas-head');xTag(ch||root,code,ch?'scr':'scr root');const m=XMAP[code]||{};xKeys(root).forEach(([e,k])=>{const n=m[k];if(n)xTag(e,code+'.'+n)})}
+    const ln=$('aside.loni');if(ln){xTag(thread,'L.1');xTag($('#composer'),'L.2');const hd=ln.querySelector('.lhead')||ln.firstElementChild;xTag(hd,'L.3')}
+    const hv=$('#helpView');if(hv&&!hv.hidden){const hc=hv.querySelector('.hcard');xTag(hc,'HE','scr');const hm=XMAP.HE||{};$$('#helpView .hgrid > div').forEach(d=>{const n=hm[xNorm((d.querySelector('h4')||d).textContent)];if(n)xTag(d,'HE.'+n)})}
+    Object.entries(XMOD).forEach(([id,c])=>{const o=document.getElementById(id);if(o&&!o.hidden&&o.offsetParent!==null)xTag(o.querySelector('.imc,.hh')?.closest('.imc')||o.firstElementChild||o,c,'scr')});
+    const xm=$('#x40M');if(xm&&!xm.hidden){const box=xm.firstElementChild||xm;const tt=(xm.querySelector('.hh strong')||{}).textContent||'';let c='M-DIALOG';if(xm.querySelector('.x46mail'))c='M-MAIL';else for(const [re,cc] of XMOD40)if(re.test(tt.trim())){c=cc;break}xTag(box,c,'scr')}
+    const dr=$('.drawer.open .dpanel');if(dr)xTag(dr,'M-EVD','scr')}
+  let xPT;const xObs=new MutationObserver(()=>{if(!XREFS)return;clearTimeout(xPT);xPT=setTimeout(xPaint,120)});
+  function xRefsSet(on,quiet,nosave){XREFS=!!on;if(!nosave){xSS('loniRefs2:'+xU(),XREFS);xSS('loniRefsLast',XREFS)}document.body.classList.toggle('xrefs-on',XREFS);
+    const um=$('#umRefs');if(um)um.textContent='Screen references: '+(XREFS?'on':'off');const hb=$('#xRefHelp');if(hb){hb.textContent='Screen references: '+(XREFS?'on':'off');hb.classList.toggle('on',XREFS)}$$('.xrefhelp').forEach(b=>b.textContent=XREFS?'Turn screen references off':'Turn screen references on');const ck=$('#xRefChk');if(ck)ck.checked=XREFS;
+    if(XREFS){xPaint();xObs.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']})}else{xObs.disconnect();xClear()}
+    if(!quiet)T('screen_refs',{on:XREFS})}
+  $('#umRefs').addEventListener('click',e=>{e.stopPropagation();xRefsSet(!XREFS)});
+  {const hh=$('#helpView .hh');const cl=hh&&hh.querySelector('[data-act=helpClose]');if(cl)cl.insertAdjacentHTML('beforebegin','<button class="ghost" id="xRefHelp" title="Show a reference such as S04.2 on every screen and panel">Screen references: off</button>')}
+  document.addEventListener('click',e=>{const b=e.target.closest('#xRefHelp,[data-xrefhelp]');if(!b)return;e.preventDefault();e.stopPropagation();xRefsSet(!XREFS);if(XREFS){xPaint();toast('Screen references on · close Help to see them on every screen')}},true);
+  document.addEventListener('click',e=>{const t=e.target.closest('.xref');if(!t)return;e.preventDefault();e.stopPropagation();const ref=t.dataset.xref;
+    if(xfbOpen()){const ta=$('#fbTxt');const a=ta.selectionStart??ta.value.length;const ins=(a&&!/\s$/.test(ta.value.slice(0,a))?' ':'')+ref+' ';ta.value=ta.value.slice(0,a)+ins+ta.value.slice(ta.selectionEnd??a);fbSave();ta.focus();try{ta.setSelectionRange(a+ins.length,a+ins.length)}catch(x){}toast(ref+' added to your feedback')}
+    else{try{navigator.clipboard.writeText(ref)}catch(x){}toast('Copied '+ref)}},true);
+
+  // ---------- spoken feedback: push-to-talk (hold Space or hold 🎙) ----------
+  const XSR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  const XFB={on:false,rec:null,target:'fb',ref:'',warned:false,lastRef:'',lastLbl:'',lastAt:0,reviewed:false,ptt:false};
+  let XMODE=xLS('loniFbMode:'+xU(),'review');
+  function xfbOpen(){const p=$('#fbPanel');return p&&!p.hidden}
+  $('#fbScr').insertAdjacentHTML('afterend',`<div class="xfbtools"><button class="ghost xmic" data-xmic="fb" title="Hold to talk · or hold the Space bar">🎙 Hold to talk</button><span class="xlisten" id="xListen" hidden></span></div><div class="small muted xhint">Hold <b>Space</b> or 🎙, talk, let go · Loni keeps only the text · please use no real borrower names</div><div id="xInterim" class="small" hidden></div>`);
+  $('#fbScr').insertAdjacentHTML('afterend',`<div class="xrefcard" id="xRefCard" hidden><b>What are these tags?</b> Every screen and panel has a reference, like <span class="xrefdemo">S04.2</span> = step 04, panel 2. Click a tag to add it to your comment, so we know exactly what you mean.<div style="text-align:right;margin-top:6px"><button class="ghost" data-xrefok="1">Got it</button></div></div><div class="small muted xrefline" id="xRefLine" hidden>Tags like <span class="xrefdemo">S04.2</span> point to a panel · click one to add it</div>`);
+  function xRefIntro(){const seen=xLS('loniRefsIntro:'+xU(),false);$('#xRefCard').hidden=seen;$('#xRefLine').hidden=!seen}
+  document.addEventListener('click',e=>{if(!e.target.closest('[data-xrefok]'))return;e.preventDefault();xSS('loniRefsIntro:'+xU(),true);xRefIntro();T('screen_refs_intro_ok',{})});
+  $('#fbSaved').insertAdjacentHTML('afterend',`<label class="xmode">Send <select id="xMode"><option value="review">Review, then send</option><option value="go">As I go (each screen when I move on)</option></select></label>`);
+  $('#xMode').value=XMODE;
+  $('#xMode').addEventListener('change',e=>{XMODE=e.target.value;xSS('loniFbMode:'+xU(),XMODE);T('feedback_mode',{mode:XMODE});toast(XMODE==='go'?'Each screen is sent when you move on':'Review everything, then send')});
+  
+  const XFILE=location.protocol==='file:';
+  if(matchMedia('(pointer:coarse)').matches)$('.xhint').innerHTML='Hold 🎙, talk, let go · Loni keeps only the text · please use no real borrower names';
+  $('.xhint').insertAdjacentHTML('afterend','<div class="small xfilehint" id="xMicHint" hidden>The first time, Chrome asks to use your microphone: choose <b>Allow while visiting the site</b>.</div>');
+  function xMicHint(){const h=$('#xMicHint');if(h)h.hidden=!(XSR&&location.hostname==='demo.hiloni.xyz'&&XPERM!=='granted')}
+  let XPERM='unknown';try{navigator.permissions&&navigator.permissions.query({name:'microphone'}).then(st=>{XPERM=st.state;xMicHint();st.onchange=()=>{XPERM=st.state;xMicHint()}}).catch(()=>{})}catch(e){}
+  if(!XSR){$$('.xmic').forEach(b=>{b.disabled=true;b.title='Talking needs Chrome, Edge or Safari. You can type instead.'});$('.xhint').textContent='Talking needs Chrome, Edge or Safari · you can type instead'}
+  function xElOfRef(ref){const code=XSCR[curView],root=$('#v-'+curView);if(!ref||!root||!code)return null;const n=+String(ref).split('.')[1];if(!n)return null;for(const [e,k] of xKeys(root))if((XMAP[code]||{})[k]===n)return e;return null}
+  let XPT=null;
+  function xUI(state,txt){const L=$('#xListen'),I=$('#xInterim');let P=$('#xPtt');clearTimeout(XPT);
+    const ring=on=>{const a=document.querySelector('.loni-head .loni-av');if(a)a.classList.toggle('xlis',on)};
+    const outline=on=>{$$('.xtalk').forEach(e=>e.classList.remove('xtalk'));if(on){const e=xElOfRef(XFB.ref);if(e)e.classList.add('xtalk')}};
+    if(!P){document.body.insertAdjacentHTML('beforeend','<div id="xPtt" role="status" aria-live="polite"><span class="av"></span><div class="tx"><div class="hd"></div><div class="live"></div></div></div>');P=$('#xPtt')}
+    const hd=P.querySelector('.hd'),lv=P.querySelector('.live');const where=XFB.ref||XSCR[curView]||'';
+    if(state==='idle'||state==='done'||state==='none'){L.hidden=true;I.hidden=true;ring(false);outline(false);$$('.xmic').forEach(b=>b.classList.remove('on'));
+      if(state==='idle'){P.remove();return}
+      P.className=state;if(state==='done'){hd.innerHTML='Captured ✓ · added to <b>'+esc(txt||where)+'</b>';lv.textContent=''}else{hd.innerHTML='Nothing heard';lv.textContent=txt||'Hold, wait for the red dot, then talk.'}
+      XPT=setTimeout(()=>{const p=$('#xPtt');if(p)p.remove()},state==='done'?2200:3200);return}
+    $$('.xmic').forEach(b=>b.classList.toggle('on',b.dataset.xmic===XFB.target));
+    if(state==='wait'){L.hidden=false;L.className='xlisten wait';L.textContent='Getting ready…';P.className='wait';hd.innerHTML='Getting ready… keep holding';lv.textContent='';ring(false);outline(true)}
+    else{L.hidden=false;L.className='xlisten';L.textContent='● Listening · let go to stop';P.className='on';hd.innerHTML='<span class="dot"></span>Loni is listening'+(XFB.target==='real'?'':' · <b>'+esc(where)+'</b>');lv.textContent=txt||'Talk now, let go when you are done';ring(true);outline(true);if(txt){I.hidden=false;I.textContent=txt}}}
+  function xMicStart(target){if(!XSR){toast('Talking needs Chrome, Edge or Safari. You can type instead.');return}if(XFB.on)return;
+    XFB.on=true;XFB.heard=false;XFB.t0=Date.now();XFB.perm0=XPERM;XFB.target=target||'fb';XFB.code=XSCR[curView]||'';XFB.ref=(XFB.lastRef&&Date.now()-XFB.lastAt<90000&&XFB.lastRef.split('.')[0]===XFB.code)?XFB.lastRef:XFB.code;XFB.lbl=(Date.now()-XFB.lastAt<90000)?XFB.lastLbl:'';
+    try{stopVoice()}catch(e){}try{if(typeof X48!=='undefined'&&X48.on)x48Pause()}catch(e){}
+    let fin='';const r=new XSR();r.lang='en-US';r.interimResults=true;r.continuous=true;XFB.rec=r;
+    r.onaudiostart=()=>{XFB.heard=true;if(XFB.on)xUI('on')};r.onstart=()=>{if(XFB.on)setTimeout(()=>{if(XFB.on&&$('#xPtt')&&$('#xPtt').className==='wait')xUI('on')},700)};
+    r.onresult=e=>{let it='';for(let i=e.resultIndex;i<e.results.length;i++){const x=e.results[i];if(x.isFinal)fin+=x[0].transcript+' ';else it+=x[0].transcript}xUI('on',(fin+it).trim())};
+    r.onerror=e=>{XFB.err=e.error;if(e.error==='not-allowed'||e.error==='service-not-allowed')toast(XFILE?'Chrome needs your OK each time from a file: choose Allow, then hold Space again.':'The microphone is blocked. Allow it in your browser (the icon in the address bar), or type instead.');else if(e.error==='no-speech')toast('No speech heard. Hold, wait for the dot, then talk.')};
+    r.onend=()=>{const was=XFB.target;XFB.on=false;XFB.rec=null;const t=fin.trim();if(t){xAddLine(t,was);xUI('done',was==='real'?'your answer':(XFB.ref||'')+' · '+(XNAME[XSCR[curView]]||''))}else if(/not-allowed/.test(XFB.err||'')){xUI('idle')}else{xUI('none',(!XFB.heard&&(XFB.perm0==='prompt'||XFB.perm0==='unknown'&&XFILE))?'Allow the microphone, then hold Space again.':'Hold, wait for the red dot, then talk.')}XFB.err=''};
+    xUI('wait');try{r.start()}catch(e){XFB.on=false;xUI('idle')}
+    if(!XFB.warned){XFB.warned=true;toast('Talking: please use no real borrower names')}T('feedback_voice_start',{target:XFB.target,screen:XFB.code})}
+  function xMicStop(){if(XFB.rec){try{XFB.rec.stop()}catch(e){}}else if(XFB.on){XFB.on=false;xUI('idle')}}
+  window.__xAddLine=(t,w)=>xAddLine(t,w||'fb');
+  function xAddLine(t,where){t=t.charAt(0).toUpperCase()+t.slice(1);
+    if(where==='real'){const ta=$('#xReal');if(ta){ta.value=(ta.value?ta.value.replace(/\s+$/,'')+' ':'')+t;xSS('loniFbReal:'+xU(),ta.value)}return}
+    const tm=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
+    const line=`🎙 ${tm} · ${XFB.ref||XSCR[curView]||''}${XFB.lbl?' · after “'+XFB.lbl+'”':''} · ${t}`;
+    const ta=$('#fbTxt');ta.value=(ta.value?ta.value.replace(/\s+$/,'')+'\n':'')+line;fbSave();ta.scrollTop=ta.scrollHeight;ta.classList.remove('xflash');void ta.offsetWidth;ta.classList.add('xflash');T('feedback_voice_line',{screen:XSCR[curView]||'',words:t.split(/\s+/).length})}
+  document.addEventListener('pointerdown',e=>{const b=e.target.closest('.xmic');if(!b||b.disabled)return;e.preventDefault();try{b.setPointerCapture(e.pointerId)}catch(x){}xMicStart(b.dataset.xmic)});
+  ['pointerup','pointercancel'].forEach(ev=>document.addEventListener(ev,e=>{if(XFB.on&&!XFB.ptt)xMicStop()}));
+  document.addEventListener('contextmenu',e=>{if(e.target.closest('.xmic'))e.preventDefault()});
+  document.addEventListener('click',e=>{if(e.target.closest('.xmic'))e.preventDefault()},true);
+  const xTyping=t=>t&&t.closest&&t.closest('input,textarea,select,[contenteditable="true"],[contenteditable=""]');
+  document.addEventListener('keydown',e=>{if(e.code!=='Space'||!xfbOpen()||xTyping(e.target))return;e.preventDefault();e.stopPropagation();if(e.repeat||XFB.on)return;XFB.ptt=true;xMicStart('fb')},true);
+  document.addEventListener('keyup',e=>{if(e.code!=='Space'||!XFB.ptt)return;e.preventDefault();e.stopPropagation();XFB.ptt=false;xMicStop()},true);
+  addEventListener('blur',()=>{if(XFB.on){XFB.ptt=false;xMicStop()}});
+  // remember which panel and button the partner touched last (for the spoken line)
+  document.addEventListener('click',e=>{if(e.target.closest('#fbPanel,#xPtt,.xref'))return;const r=xRefOfEl(e.target);if(r){XFB.lastRef=r;XFB.lastAt=Date.now();const b=e.target.closest('button,a,[data-act],.tab');XFB.lastLbl=b?(b.textContent||'').replace(/\s+/g,' ').trim().slice(0,40):''}},true);
+  // Loni stays quiet while the partner talks
+  {const _xsp=speakText;speakText=function(t,f){if(XFB.on)return;return _xsp(t,f)}}
+
+  let XFBWAS=null;
+  new MutationObserver(()=>{const open=xfbOpen();if(open&&XFBWAS===null){XFBWAS=xLS('loniRefs2:'+xU(),false);xRefIntro();xMicHint();if(!XREFS)xRefsSet(true,true,true)}else if(!open&&XFBWAS!==null){XFBWAS=null;if(XREFS)xRefsSet(false,true,true)}}).observe($('#fbPanel'),{attributes:true,attributeFilter:['hidden']});
+  // ---------- resume feedback from any window opened from the panel ----------
+  function xResume(){['fbReviewM','xSentM','fbOffM'].forEach(id=>{const m=document.getElementById(id);if(m)m.hidden=true});const p=$('#fbPanel');p.hidden=false;p.classList.remove('min');$('#fbBtn').classList.add('on');if(!XREFS)xRefsSet(true,true,true);try{fbSync()}catch(e){}T('feedback_resume',{})}
+  document.addEventListener('click',e=>{if(!e.target.closest('[data-xresume]'))return;e.preventDefault();e.stopPropagation();xResume()},true);
+  {const hh=$('#fbReviewM .hh');const cl=hh&&hh.querySelector('[data-act=fbRevClose]');if(cl)cl.insertAdjacentHTML('beforebegin','<button class="ghost" data-xresume="1">← Resume feedback</button>');const ft=$('#fbReviewM .imfoot');if(ft)ft.insertAdjacentHTML('afterbegin','<button class="ghost" data-xresume="1">← Resume feedback</button>')}
+  // ---------- seen screens, history, sending ----------
+  const XCOV=['S01','S01-T','S02','S03','S04','S05','S06','S07','H','BR','FI','LE','LC','LF','AL','PB','OB','IN','NY','BC','HX','TM'];
+  let XSEEN=new Set(xLS('loniSeen:'+xU(),[]));
+  function xSeen(c){if(c&&!XSEEN.has(c)){XSEEN.add(c);xSS('loniSeen:'+xU(),[...XSEEN])}}
+  const xCodeOfKey=k=>{const m=String(k).match(/^([A-Z]{1,3}\d{0,2}(?:-T)?) · /);return m?m[1]:''};
+  const xHash=r=>JSON.stringify([r.r||0,r.t||'']);
+  function xPH(){if(window.__phTest)return window.__phTest;try{if(PH_ON&&window.posthog&&posthog.__loaded&&posthog.capture)return posthog}catch(e){}return null}
+  function xEntryProps(k,r){const t=r.t||'';return {ref:xCodeOfKey(k),screen:k,version:r.v||XVER,rating:r.r?RL[r.r]:null,text:t,spoken_lines:(t.match(/^🎙/gm)||[]).length,typed:t.replace(/^🎙.*$/gm,'').trim().length>0,mode:XMODE,user:xU()}}
+  function xHistAdd(k,r){const h=xLS('loniFbHist:'+xU(),[]);h.push({ref:xCodeOfKey(k),v:r.v||XVER,at:new Date().toISOString().slice(0,10)});xSS('loniFbHist:'+xU(),h.slice(-200))}
+  function xSendEntry(k){const r=FBK[k];if(!r||(!r.r&&!r.t)||r.sentH===xHash(r))return true;const ph=xPH();if(!ph)return false;
+    try{ph.capture('feedback_entry',xEntryProps(k,r))}catch(e){return false}r.sentH=xHash(r);xHistAdd(k,r);fbStore();return true}
+  let XGOWARN=false;
+  function xOnLeave(k0){if(XMODE!=='go'||!k0||!FBK[k0])return;if(!xSendEntry(k0)&&!XGOWARN){XGOWARN=true;toast("Couldn't send automatically from this browser. Use Send at the end to copy or download your feedback.")}else if(FBK[k0]&&FBK[k0].sentH)xGoBadge()}
+  function xGoBadge(){const n=Object.values(FBK).filter(r=>r.sentH).length;const el=$('#fbSaved');if(el&&n)el.textContent=(el.textContent?el.textContent+' · ':'')+n+' sent'}
+  {const _xsv=showView;showView=function(v){const k0=xfbOpen()?fbKey():null;_xsv(v);xSeen(XSCR[v]);if(k0&&k0!==fbKey())xOnLeave(k0);if(v==='home')setTimeout(xChgPaint,60);if(XREFS)setTimeout(xPaint,60)}}
+  {const _xoh=openHist;openHist=function(fn,i){const k0=xfbOpen()?fbKey():null;_xoh(fn,i);xSeen('HX');if(k0&&k0!==fbKey())xOnLeave(k0);if(XREFS)setTimeout(xPaint,60)}}
+
+  // ---------- coverage + final questions inside "Review all" (shown once before Send) ----------
+  const XKEEP=['The path back to agency check (step 01)','The borrower summary and borrower card','The integrity check (step 02)','Pre-selecting lenders across my panel (step 03)',"Each lender's own underwriting and calculation (step 04)",'The recommendation and what could block closing','Solve for yes: ranked paths (step 05)','The package and cover letter (step 06)','Rate locks and conditions to closing (step 07)','The Playbook: what I learned about each lender','Find lenders: the catalog of 203','Talking to Loni and letting her drive','Something else'];
+  function xWant(){const lr=(XMAP.S04||{})['#lenders'];return [
+    {c:'PB',ref:'PB',n:'Your Playbook',why:'what you learned about each lender, reused on every file',go:()=>showView('playbook')},
+    {c:'S04',ref:'S04'+(lr?'.'+lr:''),n:"Crestview's underwriting and calculation",why:'each lender\'s own math, line by line',go:()=>{switchTo('Marquez');setTimeout(()=>{showTab('crestview');const b=[...$$('#lenders [data-pane="crestview"] .box')].find(x=>x.textContent.includes('Income worksheet'));(b||$('#lenders')).scrollIntoView({block:'center'})},250)}},
+    {c:'LF',ref:'LF',n:'Find lenders',why:'searching the catalog for a new lender',go:()=>acts.lfind('Marquez')}]}
+  function xFbCodes(){return new Set(fbRows().map(([k])=>xCodeOfKey(k)).filter(Boolean))}
+  function xCovHTML(){const fb=xFbCodes(),N=XCOV.length,f=XCOV.filter(c=>fb.has(c)).length,sn=XCOV.filter(c=>XSEEN.has(c)||fb.has(c)).length;
+    const want=xWant().filter(w=>!fb.has(w.c));
+    return `<div class="xcov"><div><b>You've covered ${f} of ${N} screens</b> <span class="small muted">· ${sn} seen · thank you!</span></div><div class="xbar"><i style="width:${f/N*100}%"></i><i class="s" style="width:${(sn-f)/N*100}%"></i></div>
+      <details><summary class="small">See all ${N} screens</summary><div class="xcovl">${XCOV.map(c=>{const st=fb.has(c)?'f':(XSEEN.has(c)?'s':'n');return `<div class="${st}">${st==='f'?'✓':st==='s'?'○':'·'} ${c} · ${XNAME[c]}<span class="muted">${st==='f'?'':st==='s'?' · seen, no feedback':' · not seen yet'}</span></div>`}).join('')}</div></details>
+      ${want.length?`<div class="xwant"><div class="small"><b>${want.length===3?'Three screens':want.length===2?'Two screens':'One screen'} we'd most like your view on</b>${f<N?' · if you have 5 more minutes':''}</div>${want.map((w,i)=>`<div class="w"><span><b>${w.n}</b> <span class="muted">(${w.ref})</span> · <span class="small muted">${w.why}</span></span><span class="sp"></span><button class="ghost" data-xwant="${xWant().indexOf(xWant().find(x=>x.c===w.c))}">Take me there</button></div>`).join('')}</div>`:''}</div>
+      <div class="xq"><b>If you could keep only one thing in Loni, which would it be?</b> <span class="small muted">Optional</span><select id="xKeep"><option value="">Choose one</option>${XKEEP.map(o=>`<option>${o}</option>`).join('')}</select><input id="xKeepOther" placeholder="What would you keep?" hidden></div>
+      <div class="xq"><b>Think of a recent file where a lender surprised you. What happened?</b> <span class="small muted">Optional · please no real names</span><textarea id="xReal" rows="3" class="ph-no-capture" placeholder="Type, or hold 🎙 and talk"></textarea><div class="row"><button class="ghost xmic" data-xmic="real"${XSR?'':' disabled'}>🎙 Hold to talk</button><span class="small muted">Loni keeps only the text</span></div></div>`}
+  {const _xrv=acts.fbReview;acts.fbReview=()=>{_xrv();const body=$('#fbRevBody');body.insertAdjacentHTML('afterbegin',xCovHTML());
+    const k=xLS('loniFbKeep:'+xU(),{v:'',o:''});$('#xKeep').value=k.v;$('#xKeepOther').value=k.o;$('#xKeepOther').hidden=k.v!=='Something else';$('#xReal').value=xLS('loniFbReal:'+xU(),'');
+    XFB.reviewed=true;if(XREFS)xPaint();T('feedback_review',{covered:xFbCodes().size,seen:XSEEN.size})}}
+  document.addEventListener('change',e=>{if(e.target.id==='xKeep'||e.target.id==='xKeepOther'){const v=$('#xKeep').value;$('#xKeepOther').hidden=v!=='Something else';xSS('loniFbKeep:'+xU(),{v,o:$('#xKeepOther').value})}});
+  document.addEventListener('input',e=>{if(e.target.id==='xReal')xSS('loniFbReal:'+xU(),e.target.value);if(e.target.id==='xKeepOther')xSS('loniFbKeep:'+xU(),{v:$('#xKeep').value,o:e.target.value})});
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-xwant]');if(!b)return;e.preventDefault();$('#fbReviewM').hidden=true;const w=xWant()[+b.dataset.xwant];if(w){w.go();T('feedback_take_me_there',{ref:w.ref});toast('Here it is: '+w.n+'. Rate it in the Feedback panel.')}});
+  function xKeepVal(){const k=xLS('loniFbKeep:'+xU(),{v:'',o:''});return k.v==='Something else'?(k.o?'Something else: '+k.o:''):k.v}
+  window.__xPdfExtra=()=>{const k=xKeepVal(),r=xLS('loniFbReal:'+xU(),'');return (k||r)?`<table style="margin-top:14px">${k?`<tr><th>Keep only one thing</th><td>${esc(k)}</td></tr>`:''}${r?`<tr><th>A file where a lender surprised me</th><td style="white-space:pre-wrap">${esc(r)}</td></tr>`:''}</table>`:''};
+  function xText(){const rows=fbRows(),k=xKeepVal(),r=xLS('loniFbReal:'+xU(),'');const d=new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+    return `Loni mockup ${XVER} · design partner feedback\n${xU()} · ${d} · ${rows.length} screens\n\n`+rows.map(([kk,rr])=>`${rr.v||XVER} · ${kk}\n  Rating: ${rr.r?RL[rr.r]:'not rated'}${rr.t?'\n  '+rr.t.replace(/\n/g,'\n  '):''}`).join('\n\n')+(k?`\n\nKeep only one thing: ${k}`:'')+(r?`\n\nA file where a lender surprised me: ${r}`:'')+'\n'}
+  const _xMail=acts.fbMail;
+  function xSentModal(ok){let m=$('#xSentM');if(!m){document.body.insertAdjacentHTML('beforeend','<div id="xSentM" class="ovl" hidden><div class="imc" style="width:min(520px,94vw)"><div class="hh"><strong id="xSentT"></strong><span class="sp"></span><button class="ghost" data-xs="close">✕</button></div><div id="xSentB" style="font-size:14px;margin:4px 0 12px"></div><div id="xSentF" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"></div></div></div>');m=$('#xSentM')}
+    $('#fbReviewM').hidden=true;
+    if(ok){$('#xSentT').textContent='Sent to the Loni team · thank you!';$('#xSentB').innerHTML=`Your feedback on ${fbRows().length} screen${fbRows().length>1?'s':''} reached the team. Want a copy for yourself?`;$('#xSentF').innerHTML='<button class="ghost" data-xresume="1">← Resume feedback</button><button class="ghost" data-xs="pdf">⇩ Save as PDF</button><button class="ghost" data-xs="mail">✉ Email me a copy</button><button class="btn" data-xs="close">Done</button>'}
+    else{$('#xSentT').textContent="Couldn't send automatically";$('#xSentB').innerHTML='This browser blocks the connection to the Loni team (an ad blocker, or a copy of the mockup opened from a file). Nothing is lost: copy or download your feedback, or send it by email.';$('#xSentF').innerHTML='<button class="ghost" data-xresume="1">← Resume feedback</button><button class="ghost" data-xs="copy">Copy</button><button class="ghost" data-xs="dl">⇩ Download</button><button class="btn" data-xs="mail">✉ Open in my email</button>'}
+    m.hidden=false;if(XREFS)xPaint()}
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-xs]');if(!b)return;const k=b.dataset.xs;
+    if(k==='close')$('#xSentM').hidden=true;else if(k==='pdf'){$('#xSentM').hidden=true;acts.fbPdf()}else if(k==='mail'){_xMail()}
+    else if(k==='copy'){try{navigator.clipboard.writeText(xText());toast('Copied. Paste it into an email to contact@hiloni.xyz')}catch(x){toast('Copy is blocked here: use Download')}}
+    else if(k==='dl'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([xText()],{type:'text/plain'}));a.download='Loni_feedback_'+xU()+'_'+XVER+'.txt';document.body.appendChild(a);a.click();a.remove()}});
+  function xSend(){const rows=fbRows(),k=xKeepVal(),r=xLS('loniFbReal:'+xU(),'');if(!rows.length&&!k&&!r){toast('Rate or comment on at least one screen first.');return}
+    const ph=xPH();if(!ph){T('feedback_send_blocked',{screens:rows.length});xSentModal(false);return}
+    let ok=true;rows.forEach(([kk])=>{if(!xSendEntry(kk))ok=false});
+    const fb=xFbCodes();try{ph.capture('feedback_submitted',{version:XVER,user:xU(),screens:rows.length,covered:XCOV.filter(c=>fb.has(c)).length,seen:XCOV.filter(c=>XSEEN.has(c)).length,total:XCOV.length,keep_one:k||null,real_file:r||null,mode:XMODE})}catch(x){ok=false}
+    if(ok){fbDone=true;T('feedback_sent_ok',{screens:rows.length})}xSentModal(ok)}
+  acts.fbMail=()=>{if(!XFB.reviewed){acts.fbReview();toast('One last look before you send');return}xSend()};
+
+  // ---------- changed since your feedback (SL-I-192) ----------
+  const XCHG={S04:{v:'v0.41',w:"The lender comparison now opens right after the 3 deciding transactions, and the recommendation opens Crestview's calculation."},S01:{v:'v0.41',w:'Borrower history now shows at import, and Compare both tracks has a way back to step 01.'},S02:{v:'v0.41',w:"'Request another check' opens the list of checks with their cost; income by lender moved to step 04."},OB:{v:'v0.41',w:'Messages open to read, and drafts can be edited before you send them.'},IN:{v:'v0.41',w:'Outcomes are read-only and updated at step 07.'},BC:{v:'v0.41',w:"The borrower card adds Loni's summary of the borrower's story and the file's memory."}};
+  const XGO={S01:()=>switchTo('Nguyen'),'S01-T':()=>{switchTo('Nguyen');acts.ngTrack()},S02:()=>switchTo('Brooks'),S03:()=>switchTo('Chen'),S04:()=>switchTo('Marquez'),S05:()=>switchTo('Haddad'),S06:()=>{switchTo('Marquez');acts.toPackage()},S07:()=>switchTo('Okafor'),OB:()=>acts.activity(),IN:()=>showView('intel'),BC:()=>{switchTo('Marquez');setTimeout(()=>x41Ov(),200)},PB:()=>showView('playbook'),LF:()=>acts.lfind('Marquez'),LE:()=>showView('lenders'),H:()=>showView('home'),BR:()=>acts.brief(),FI:()=>acts.files()};
+  const xVn=v=>parseFloat(String(v||'0').replace(/^v/,''))||0;
+  function xChgItems(){const h=xLS('loniFbHist:'+xU(),[]),dis=new Set(xLS('loniChgSeen:'+xU(),[]));const out=[];
+    Object.entries(XCHG).forEach(([c,ch])=>{const mine=h.filter(x=>x.ref===c&&xVn(x.v)<xVn(ch.v));if(mine.length&&!dis.has(c+'@'+ch.v))out.push({c,ch,last:mine[mine.length-1]})});return out}
+  function xChgPaint(){const old=$('#xChg');if(old)old.remove();const it=xChgItems();if(!it.length)return;const home=$('#v-home');if(!home)return;
+    const html=`<div class="xchg" id="xChg"><div><b>Changed since your feedback · ${it.length} screen${it.length>1?'s':''}</b> <span class="small muted">You told us, we changed it. A second look?</span></div>${it.map(x=>`<div class="it"><span><b>${x.c} · ${XNAME[x.c]}</b><br>${x.ch.w}<br><span class="small muted">Your feedback was on ${x.last.v} · changed in ${x.ch.v}</span></span><span class="sp"></span>${XGO[x.c]?`<button class="ghost" data-xchg="${x.c}">Take me there</button>`:''}</div>`).join('')}<div style="text-align:right;margin-top:6px"><button class="ghost" data-xchg="__ok">Got it</button></div></div>`;
+    const anchor=home.querySelector('.hero');if(anchor)anchor.insertAdjacentHTML('afterend',html);else home.insertAdjacentHTML('afterbegin',html)}
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-xchg]');if(!b)return;const c=b.dataset.xchg,it=xChgItems();
+    const mark=list=>{const d=new Set(xLS('loniChgSeen:'+xU(),[]));list.forEach(x=>d.add(x.c+'@'+x.ch.v));xSS('loniChgSeen:'+xU(),[...d])};
+    if(c==='__ok'){mark(it);$('#xChg')&&$('#xChg').remove();return}const x=it.find(y=>y.c===c);if(x)mark([x]);T('changed_since_feedback_open',{ref:c});XGO[c]&&XGO[c]()});
+
+  // ---------- SL-I-184 scenario pills ----------
+  function xPills(){$$('#deciding .dep').forEach(d=>{const st=d.children[2];if(!st)return;st.classList.add('xpill');st.classList.toggle('in',/Counted/.test(st.textContent))})}
+  xPills();new MutationObserver(xPills).observe($('#deciding'),{subtree:true,characterData:true,childList:true});
+  // ---------- SL-I-186 phone back closes the chat ----------
+  {const _xml=acts.mLoni;acts.mLoni=()=>{_xml();try{if(isM()&&!(history.state&&history.state.xloni))history.pushState({xloni:1},'')}catch(e){}}}
+  {const _xmc=acts.mLoniClose;acts.mLoniClose=()=>{if(history.state&&history.state.xloni){history.back();return}_xmc()}}
+  addEventListener('popstate',()=>{if(document.body.classList.contains('loni-open'))document.body.classList.remove('loni-open')});
+  // ---------- start ----------
+  xSeen(XSCR[curView]);
+  setTimeout(()=>{XREFS=false;if(xLS('loniRefs2:'+xU(),false))xRefsSet(true,true);xChgPaint()},400);
+  window.__xfb={refs:on=>xRefsSet(on),paint:()=>xPaint(),send:()=>xSend(),mode:()=>XMODE,seen:()=>[...XSEEN],start:t=>xMicStart(t),stop:()=>xMicStop(),state:()=>({on:XFB.on,reviewed:XFB.reviewed}),chg:()=>xChgItems(),paintChg:()=>xChgPaint(),nav:{sv:v=>showView(v),sw:f=>switchTo(f),hist:(f,i)=>openHist(f,i),ov:()=>x41Ov(),acts}};
   $('#signOut').addEventListener('click',()=>location.reload());
 })();
 </script>
